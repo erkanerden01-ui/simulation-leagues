@@ -146,7 +146,9 @@
           "goalEvents": [],
           "goalEventsComplete": false,
           "assists": 2,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "9BQMeRuNtok",
+          "videoTitle": "Galatasaray - Çorum FK | FC 27 Süper Lig Simülasyonu | Hafta 1"
         },
         {
           "id": "sl-1-2",
@@ -180,7 +182,9 @@
           "goalEvents": [],
           "goalEventsComplete": false,
           "assists": 3,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "aUuefJm9D6Y",
+          "videoTitle": "Gençlerbirliği - Fenerbahçe | FC 27 Süper Lig Simülasyonu | Hafta 1"
         },
         {
           "id": "sl-1-3",
@@ -208,7 +212,9 @@
           "goalEvents": [],
           "goalEventsComplete": false,
           "assists": 1,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "_O4suINZFOs",
+          "videoTitle": "Kasımpaşa - Trabzonspor | FC 27 Simülasyon | Süper Lig | Week 1"
         },
         {
           "id": "sl-1-4",
@@ -223,7 +229,9 @@
           "goalEvents": [],
           "goalEventsComplete": true,
           "assists": 0,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "YsOyhkFZsmE",
+          "videoTitle": "Beşiktaş - Eyüpspor | FC 27 Süper Lig Simülasyonu | Hafta 1"
         },
         {
           "id": "sl-1-5",
@@ -251,7 +259,9 @@
           "goalEvents": [],
           "goalEventsComplete": false,
           "assists": 1,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "cevDs2vyTks",
+          "videoTitle": "Amed SK - Erzurum FK | FC 27 Süper Lig Simülasyonu | Hafta 1"
         },
         {
           "id": "sl-1-6",
@@ -5513,14 +5523,20 @@
           "week": 13,
           "home": "Samsunspor",
           "away": "Gençlerbirliği",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "KAFVfpwrhGo",
+          "videoTitle": "Samsunspor - Gençlerbirliği | FC 27 Süper Lig Simülasyonu | 13. Hafta",
+          "videoUpcoming": true
         },
         {
           "id": "sl-13-4",
           "week": 13,
           "home": "Gaziantep FK",
           "away": "Amed SK",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "DBjePvqYip0",
+          "videoTitle": "Gaziantep FK - Amed SK | FC 27 Süper Lig Simülasyonu | 13. Hafta",
+          "videoUpcoming": true
         }
       ],
       "goals": [
@@ -7478,7 +7494,9 @@
           "week": 5,
           "home": "Lille",
           "away": "Bayern Münih",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "4XOMGwtCJq0",
+          "videoTitle": "Lille - Bayern Münih | FC 27 Şampiyonlar Ligi Simülasyonu | 5. Hafta"
         },
         {
           "id": "ucl-5-6",
@@ -7520,7 +7538,10 @@
           "week": 5,
           "home": "Slavia Prag",
           "away": "Villarreal",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "_eGAWPvdCXw",
+          "videoTitle": "Slavia Prag - Villarreal | FC 27 Şampiyonlar Ligi Simülasyonu | 5. Hafta",
+          "videoUpcoming": true
         },
         {
           "id": "ucl-5-12",
@@ -7555,7 +7576,9 @@
           "week": 5,
           "home": "Slovan Bratislava",
           "away": "Real Betis",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "0BZ44UXoKsI",
+          "videoTitle": "Slovan Bratislava - Real Betis | FC 27 Şampiyonlar Ligi Simülasyonu | 5. Hafta"
         },
         {
           "id": "ucl-5-17",
