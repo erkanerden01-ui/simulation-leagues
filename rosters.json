@@ -1,0 +1,625 @@
+{
+  "season": "2026/27",
+  "checked": "2026-11-29",
+  "selectionSize": 18,
+  "teams": {
+    "AEK Athens": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Alanyaspor": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Amed SK": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Arsenal": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "AS Roma": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Aston Villa": {
+      "status": "club-source",
+      "source": "https://www.avfc.co.uk/teams",
+      "sourceChecked": "2026-11-29",
+      "players": [
+        "Zion Suzuki",
+        "Marco Bizot",
+        "James Wright",
+        "Matty Cash",
+        "Victor Lindelöf",
+        "Taylor Harwood-Bellis",
+        "Tyrone Mings",
+        "Matteo Ruggeri",
+        "Pau Torres",
+        "Ian Maatsen",
+        "Aaron Wan-Bissaka",
+        "Modou Kéba Cissé",
+        "Ross Barkley",
+        "John McGinn",
+        "Boubacar Kamara",
+        "Emiliano Buendía",
+        "Alejandro Garnacho",
+        "Mbaye",
+        "Amadou Onana",
+        "Lamare Bogarde",
+        "Leon Goretzka",
+        "João Gomes",
+        "Johan Manzambi",
+        "Alysson",
+        "George Hemmings",
+        "Nicolas Jackson",
+        "Tammy Abraham",
+        "Brian Madjo"
+      ],
+      "suggested18": [
+        "Nicolas Jackson",
+        "Emiliano Buendía",
+        "Ross Barkley",
+        "Alysson",
+        "Boubacar Kamara",
+        "Mbaye",
+        "Zion Suzuki",
+        "Marco Bizot",
+        "James Wright",
+        "Matty Cash",
+        "Victor Lindelöf",
+        "Taylor Harwood-Bellis",
+        "Tyrone Mings",
+        "Matteo Ruggeri",
+        "Pau Torres",
+        "Ian Maatsen",
+        "Aaron Wan-Bissaka",
+        "Modou Kéba Cissé"
+      ],
+      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+    },
+    "Atlético Madrid": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Barcelona": {
+      "status": "club-source",
+      "source": "https://www.fcbarcelona.com/en/news/4570894/202627-first-team-jersey-numbers-confirmed/amp",
+      "sourceChecked": "2026-11-29",
+      "players": [
+        "Joan Garcia",
+        "João Cancelo",
+        "Alejandro Balde",
+        "Brian Fariñas",
+        "Pau Cubarsí",
+        "Gavi",
+        "Fermín López",
+        "Pedri",
+        "Gabriel Jesus",
+        "Lamine Yamal",
+        "Raphinha",
+        "Xavi Espart",
+        "Szczęsny",
+        "Karim Adeyemi",
+        "Christensen",
+        "Rodri",
+        "Anthony Gordon",
+        "Gerard Martín",
+        "Roony Bardghji",
+        "Dani Olmo",
+        "Frenkie de Jong",
+        "Marc Bernal",
+        "Jules Kounde",
+        "Eric Garcia",
+        "Dominik Livaković",
+        "Jesse Bisiwu",
+        "Hamza Abdelkarim"
+      ],
+      "suggested18": [
+        "Lamine Yamal",
+        "Anthony Gordon",
+        "Raphinha",
+        "Karim Adeyemi",
+        "Dani Olmo",
+        "Fermín López",
+        "Pedri",
+        "Rodri",
+        "Joan Garcia",
+        "João Cancelo",
+        "Alejandro Balde",
+        "Brian Fariñas",
+        "Pau Cubarsí",
+        "Gavi",
+        "Gabriel Jesus",
+        "Xavi Espart",
+        "Szczęsny",
+        "Christensen"
+      ],
+      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+    },
+    "Başakşehir": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Bayern Münih": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Beşiktaş": {
+      "status": "club-source",
+      "source": "https://www.bjk.com.tr/tr/brans/1/futbol.html",
+      "sourceChecked": "2026-11-29",
+      "players": [
+        "Emir Yaşar",
+        "Doğan Alemdar",
+        "Alexander Nübel",
+        "Amir Murillo",
+        "Rıdvan Yılmaz",
+        "Yasin Özcan",
+        "Tiago Djalo",
+        "Emirhan Topçu",
+        "Mustafa Azem Yortaç",
+        "Ümit Akdağ",
+        "Kassoum Ouattara",
+        "Emmanuel Agbadou",
+        "Taylan Bulut",
+        "Cumali Gürsel",
+        "Leandro Trossard",
+        "Ozan Sevim",
+        "Junior Olaitan",
+        "Orkun Kökçü",
+        "Salih Özcan",
+        "Milot Rashica",
+        "Wilfred Onyinye Ndidi",
+        "Ernest Poku",
+        "Fabio Miretti",
+        "Václav Černý",
+        "İlhan Fakılı",
+        "Kartal Kayra Yılmaz",
+        "Mustafa Erhan Hekimoğlu",
+        "Oh Hyeon Gyu",
+        "Dušan Vlahović",
+        "Ahmet Sami Bircan",
+        "Semih Kılıçsoy"
+      ],
+      "suggested18": [
+        "Dušan Vlahović",
+        "Leandro Trossard",
+        "Václav Černý",
+        "Oh Hyeon Gyu",
+        "Orkun Kökçü",
+        "Ernest Poku",
+        "Emirhan Topçu",
+        "Emir Yaşar",
+        "Doğan Alemdar",
+        "Alexander Nübel",
+        "Amir Murillo",
+        "Rıdvan Yılmaz",
+        "Yasin Özcan",
+        "Tiago Djalo",
+        "Mustafa Azem Yortaç",
+        "Ümit Akdağ",
+        "Kassoum Ouattara",
+        "Emmanuel Agbadou"
+      ],
+      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+    },
+    "Bodø/Glimt": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Borussia Dortmund": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Club Brugge": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Como": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Çaykur Rizespor": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Çorum FK": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Erzurum FK": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Eyüpspor": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Fenerbahçe": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Feyenoord": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Galatasaray": {
+      "status": "club-source",
+      "source": "https://www.galatasaray.org/pl/futbol-takim-kadrosu/9",
+      "sourceChecked": "2026-11-29",
+      "players": [
+        "Uğurcan Çakır",
+        "Günay Güvenç",
+        "Jankat Yılmaz",
+        "Arda Yılmaz",
+        "Enes Emre Büyük",
+        "El-Chadaille Bitshiabu",
+        "Ismail Jakobs",
+        "Davinson Sánchez",
+        "Eren Elmalı",
+        "Kaan Ayhan",
+        "Abdülkerim Bardakcı",
+        "Kazımcan Karataş",
+        "Wilfried Singo",
+        "Arda Ünyay",
+        "Eyüp Aydın",
+        "Gabriel Sara",
+        "Lucas Torreira",
+        "Mario Lemina",
+        "Lesley Ugochukwu",
+        "İlkay Gündoğan",
+        "Berat Luş",
+        "Renato Nhaga",
+        "Aleksey Batrakov",
+        "Roland Sallai",
+        "Leroy Sané",
+        "Yunus Akgün",
+        "Deniz Gül",
+        "Rafael Leão",
+        "Can Armando Güner",
+        "Victor Osimhen",
+        "Barış Alper Yılmaz",
+        "Ada Yüzgeç"
+      ],
+      "suggested18": [
+        "Victor Osimhen",
+        "Aleksey Batrakov",
+        "Barış Alper Yılmaz",
+        "Yunus Akgün",
+        "Rafael Leão",
+        "Leroy Sané",
+        "Deniz Gül",
+        "Roland Sallai",
+        "Gabriel Sara",
+        "Davinson Sánchez",
+        "İlkay Gündoğan",
+        "Ismail Jakobs",
+        "Uğurcan Çakır",
+        "Günay Güvenç",
+        "Jankat Yılmaz",
+        "Arda Yılmaz",
+        "Enes Emre Büyük",
+        "El-Chadaille Bitshiabu"
+      ],
+      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+    },
+    "Gaziantep FK": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Gençlerbirliği": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Göztepe": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Inter": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Kasımpaşa": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Kocaelispor": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Konyaspor": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "LASK": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Lille": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Liverpool": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Manchester City": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Manchester United": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Napoli": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Porto": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "PSG": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "PSV": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "RB Leipzig": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "RC Lens": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Real Betis": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Real Madrid": {
+      "status": "club-source",
+      "source": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/dorsales-del-real-madrid-para-la-temporada-2026-27-10-08-2026",
+      "sourceChecked": "2026-11-29",
+      "players": [
+        "Thibaut Courtois",
+        "Andriy Lunin",
+        "Asencio",
+        "Éder Militão",
+        "Huijsen",
+        "Trent",
+        "Konaté",
+        "Cucurella",
+        "Á. Carreras",
+        "Rüdiger",
+        "F. Mendy",
+        "Dumfries",
+        "Jude Bellingham",
+        "Eduardo Camavinga",
+        "Valverde",
+        "Aurélien Tchouaméni",
+        "Arda Güler",
+        "Bernardo Silva",
+        "Thiago",
+        "Vinícius Júnior",
+        "Endrick",
+        "Kylian Mbappé",
+        "Rodrygo",
+        "C. Espí",
+        "Brahim",
+        "Yan Diomande"
+      ],
+      "suggested18": [
+        "Kylian Mbappé",
+        "Jude Bellingham",
+        "Vinícius Júnior",
+        "Yan Diomande",
+        "Eduardo Camavinga",
+        "Aurélien Tchouaméni",
+        "Arda Güler",
+        "Bernardo Silva",
+        "Thibaut Courtois",
+        "Andriy Lunin",
+        "Asencio",
+        "Éder Militão",
+        "Huijsen",
+        "Trent",
+        "Konaté",
+        "Cucurella",
+        "Á. Carreras",
+        "Rüdiger"
+      ],
+      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+    },
+    "Sabah FK": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Samsunspor": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Shakhtar Donetsk": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Slavia Prag": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Slovan Bratislava": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Sporting CP": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Trabzonspor": {
+      "status": "club-source",
+      "source": "https://www.trabzonspor.org.tr/tr/branslar/futbol/a-takimi-5?tab=oyuncu",
+      "sourceChecked": "2026-11-29",
+      "players": [
+        "Ahmet Doğan Yıldırım",
+        "Andre Onana",
+        "Onuralp Çevikkan",
+        "Erol Can Çolak",
+        "Samet Akaydin",
+        "Stefan Savic",
+        "Mustafa Eskihellaç",
+        "Wagner Pina",
+        "Chibuike Nwaiwu",
+        "Cenk Özkacar",
+        "Arseniy Batagov",
+        "Sidny Lopes Cabral",
+        "Batista Mendy",
+        "Okay Yokuşlu",
+        "Fabinho Tavares",
+        "Ernest Muçi",
+        "Benjamin Bouchouari",
+        "Ozan Tufan",
+        "Ruslan Malinovskyi",
+        "Tim Jabol-Folcarelli",
+        "Melih Kabasakal",
+        "Aral Şimşir",
+        "Cihan Çanak",
+        "Noah Saviolo",
+        "Franculino Dju",
+        "Mohamed Salah",
+        "Umut Nayir",
+        "Paul Onuachu",
+        "Metehan Mimaroğlu",
+        "Ali Habeşoğlu"
+      ],
+      "suggested18": [
+        "Ernest Muçi",
+        "Paul Onuachu",
+        "Mohamed Salah",
+        "Aral Şimşir",
+        "Noah Saviolo",
+        "Mustafa Eskihellaç",
+        "Ozan Tufan",
+        "Metehan Mimaroğlu",
+        "Ahmet Doğan Yıldırım",
+        "Andre Onana",
+        "Onuralp Çevikkan",
+        "Erol Can Çolak",
+        "Samet Akaydin",
+        "Stefan Savic",
+        "Wagner Pina",
+        "Chibuike Nwaiwu",
+        "Cenk Özkacar",
+        "Arseniy Batagov"
+      ],
+      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+    },
+    "VfB Stuttgart": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Viking FK": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    },
+    "Villarreal": {
+      "status": "pending",
+      "source": null,
+      "players": [],
+      "suggested18": []
+    }
+  }
+}
