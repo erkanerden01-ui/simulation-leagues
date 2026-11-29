@@ -1,8 +1,15 @@
-# Match entry preparation
+# Simulation Leagues — passwordless match entry
 
-- Public static preview: editor.html. It does NOT write to production.
-- rosters.json: 52 distinct clubs, 6 verified official club sources as of 2026-11-29; other clubs pending.
-- Selected 18 are suggestions from official A-team membership, prioritized by historical simulation goal/assist involvement, not official match-day lineups. Match staff can adjust within the official list.
-- No goal minute field. Match score derived from events. Own goals count for the benefiting team, not the scorer ranking. Non-normal goals have no assist.
-- Next step: isolated authenticated backend, server-side role and match validation, immutable audit trail, approved publishing. Do not expose admin credentials in static files.
-- Keep historic data unchanged; use roster snapshots per match. 
+Cloudflare Worker + GitHub Pages. No Supabase, no additional database. The editor is disabled until deployment is configured.
+
+1. Create a free Worker named simulation-leagues-editor in the Cloudflare dashboard. Paste worker.js (ES module) into its editor.
+2. Create a GitHub fine-grained personal access token restricted to erkanerden01-ui/simulation-leagues, Contents: Read and write. Use an expiry; renew before expiry. Do not put it in a URL, source file or browser.
+3. On your Mac run: openssl rand -hex 32
+4. In Worker Settings > Variables and Secrets, set two Secret bindings: GITHUB_TOKEN (fine-grained PAT) and EDITOR_KEY (the random 64-character hex value).
+5. Deploy. Copy the assigned HTTPS workers.dev address. Set endpoint in editor-config.json to that exact Worker origin. Do not commit secrets.
+6. Bookmark https://erkanerden01-ui.github.io/simulation-leagues/editor.html#<EDITOR_KEY> on the editor's computer. The fragment is not sent to GitHub; the frontend sends it only to the configured Worker via Authorization. Keep the link private. To revoke, replace EDITOR_KEY.
+7. Verify no-key and incorrect-key rejection; verify valid-key access and then save a real, confirmed match (never invent a test result on production). GitHub Pages builds on the resulting personal-access-token commit. Existing completed matches cannot be overwritten through this endpoint.
+
+The Worker validates match identity, official selected rosters, scorer/assist, own goal rules and score consistency. It recomputes rankings, updates data.json and embedded index data in one Git commit, and uses a non-forced branch update to reject concurrent edits. No goal minute field. No writes to other repositories.
+
+Roster coverage is incomplete: only 6 of 52 clubs have club-source status as of the existing roster file. Missing rosters remain blocked. Local draft data may remain on the editor device. Worker deployment and actual HTTP testing require Cloudflare access; local validation alone is not an end-to-end test.
