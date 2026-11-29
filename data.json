@@ -1,0 +1,1021 @@
+{
+  "season": "2026/27",
+  "channel": "https://www.youtube.com/@simulationleagues",
+  "leagues": {
+    "sl": {
+      "name": "Trendyol Süper Lig",
+      "short": "Süper Lig",
+      "accent": "#54d8f3",
+      "teams": {
+        "Galatasaray": {
+          "colors": [
+            "#f7a51c",
+            "#b20f30"
+          ]
+        },
+        "Fenerbahçe": {
+          "colors": [
+            "#f5d625",
+            "#12235e"
+          ]
+        },
+        "Trabzonspor": {
+          "colors": [
+            "#7f2038",
+            "#49a3d9"
+          ]
+        },
+        "Başakşehir": {
+          "colors": [
+            "#f27422",
+            "#132a61"
+          ]
+        },
+        "Kasımpaşa": {
+          "colors": [
+            "#173d7b",
+            "#e6f1ff"
+          ]
+        },
+        "Konyaspor": {
+          "colors": [
+            "#15894a",
+            "#f5fff7"
+          ]
+        },
+        "Beşiktaş": {
+          "colors": [
+            "#eeeeee",
+            "#222b36"
+          ]
+        },
+        "Çaykur Rizespor": {
+          "colors": [
+            "#177c45",
+            "#1952b5"
+          ]
+        },
+        "Göztepe": {
+          "colors": [
+            "#f6cb28",
+            "#b9222c"
+          ]
+        },
+        "Kocaelispor": {
+          "colors": [
+            "#198d50",
+            "#20252b"
+          ]
+        },
+        "Çorum FK": {
+          "colors": [
+            "#ba222d",
+            "#20232b"
+          ]
+        },
+        "Eyüpspor": {
+          "colors": [
+            "#7440af",
+            "#f4c331"
+          ]
+        },
+        "Alanyaspor": {
+          "colors": [
+            "#f78427",
+            "#258253"
+          ]
+        },
+        "Gaziantep FK": {
+          "colors": [
+            "#bb2332",
+            "#15191e"
+          ]
+        },
+        "Erzurum FK": {
+          "colors": [
+            "#2c78c4",
+            "#edf6ff"
+          ]
+        },
+        "Samsunspor": {
+          "colors": [
+            "#e52b3b",
+            "#ffffff"
+          ]
+        },
+        "Amed SK": {
+          "colors": [
+            "#198a45",
+            "#e93635"
+          ]
+        },
+        "Gençlerbirliği": {
+          "colors": [
+            "#e42b36",
+            "#25252b"
+          ]
+        }
+      },
+      "expectedMatches": 9,
+      "snapshotWeek": 12,
+      "snapshot": [
+        {
+          "team": "Galatasaray",
+          "w": 10,
+          "d": 0,
+          "l": 2,
+          "gf": 35,
+          "ga": 10
+        },
+        {
+          "team": "Fenerbahçe",
+          "w": 8,
+          "d": 2,
+          "l": 2,
+          "gf": 30,
+          "ga": 15
+        },
+        {
+          "team": "Trabzonspor",
+          "w": 7,
+          "d": 3,
+          "l": 2,
+          "gf": 20,
+          "ga": 9
+        },
+        {
+          "team": "Başakşehir",
+          "w": 7,
+          "d": 2,
+          "l": 3,
+          "gf": 19,
+          "ga": 7
+        },
+        {
+          "team": "Kasımpaşa",
+          "w": 7,
+          "d": 2,
+          "l": 3,
+          "gf": 14,
+          "ga": 8
+        },
+        {
+          "team": "Konyaspor",
+          "w": 6,
+          "d": 3,
+          "l": 3,
+          "gf": 10,
+          "ga": 9
+        },
+        {
+          "team": "Beşiktaş",
+          "w": 5,
+          "d": 4,
+          "l": 3,
+          "gf": 16,
+          "ga": 10
+        },
+        {
+          "team": "Çaykur Rizespor",
+          "w": 5,
+          "d": 3,
+          "l": 4,
+          "gf": 15,
+          "ga": 10
+        },
+        {
+          "team": "Göztepe",
+          "w": 5,
+          "d": 3,
+          "l": 4,
+          "gf": 17,
+          "ga": 21
+        },
+        {
+          "team": "Kocaelispor",
+          "w": 4,
+          "d": 5,
+          "l": 3,
+          "gf": 12,
+          "ga": 9
+        },
+        {
+          "team": "Çorum FK",
+          "w": 5,
+          "d": 2,
+          "l": 5,
+          "gf": 16,
+          "ga": 18
+        },
+        {
+          "team": "Eyüpspor",
+          "w": 3,
+          "d": 3,
+          "l": 6,
+          "gf": 13,
+          "ga": 16
+        },
+        {
+          "team": "Alanyaspor",
+          "w": 3,
+          "d": 3,
+          "l": 6,
+          "gf": 9,
+          "ga": 21
+        },
+        {
+          "team": "Gaziantep FK",
+          "w": 2,
+          "d": 5,
+          "l": 5,
+          "gf": 9,
+          "ga": 12
+        },
+        {
+          "team": "Erzurum FK",
+          "w": 3,
+          "d": 2,
+          "l": 7,
+          "gf": 11,
+          "ga": 21
+        },
+        {
+          "team": "Samsunspor",
+          "w": 2,
+          "d": 3,
+          "l": 7,
+          "gf": 6,
+          "ga": 19
+        },
+        {
+          "team": "Amed SK",
+          "w": 2,
+          "d": 0,
+          "l": 10,
+          "gf": 9,
+          "ga": 33
+        },
+        {
+          "team": "Gençlerbirliği",
+          "w": 0,
+          "d": 3,
+          "l": 9,
+          "gf": 3,
+          "ga": 16
+        }
+      ],
+      "matches": [
+        {
+          "id": "sl-9-1",
+          "week": 9,
+          "home": "Galatasaray",
+          "away": "Fenerbahçe",
+          "homeGoals": 3,
+          "awayGoals": 4,
+          "status": "finished"
+        },
+        {
+          "id": "sl-9-2",
+          "week": 9,
+          "home": "Samsunspor",
+          "away": "Amed SK",
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-9-3",
+          "week": 9,
+          "home": "Gaziantep FK",
+          "away": "Erzurum FK",
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-9-4",
+          "week": 9,
+          "home": "Göztepe",
+          "away": "Çorum FK",
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "status": "finished"
+        },
+        {
+          "id": "sl-9-5",
+          "week": 9,
+          "home": "Alanyaspor",
+          "away": "Kocaelispor",
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "status": "finished"
+        },
+        {
+          "id": "sl-9-6",
+          "week": 9,
+          "home": "Konyaspor",
+          "away": "Gençlerbirliği",
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "status": "finished"
+        },
+        {
+          "id": "sl-9-7",
+          "week": 9,
+          "home": "Eyüpspor",
+          "away": "Kasımpaşa",
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "status": "finished"
+        },
+        {
+          "id": "sl-9-8",
+          "week": 9,
+          "home": "Çaykur Rizespor",
+          "away": "Trabzonspor",
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-9-9",
+          "week": 9,
+          "home": "Beşiktaş",
+          "away": "Başakşehir",
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-11-1",
+          "week": 11,
+          "home": "Alanyaspor",
+          "away": "Trabzonspor",
+          "homeGoals": 2,
+          "awayGoals": 7,
+          "status": "finished"
+        },
+        {
+          "id": "sl-11-2",
+          "week": 11,
+          "home": "Beşiktaş",
+          "away": "Gençlerbirliği",
+          "homeGoals": 3,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-11-3",
+          "week": 11,
+          "home": "Eyüpspor",
+          "away": "Kocaelispor",
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "status": "finished"
+        },
+        {
+          "id": "sl-11-4",
+          "week": 11,
+          "home": "Samsunspor",
+          "away": "Konyaspor",
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "status": "finished"
+        },
+        {
+          "id": "sl-11-5",
+          "week": 11,
+          "home": "Gaziantep FK",
+          "away": "Kasımpaşa",
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "status": "finished"
+        },
+        {
+          "id": "sl-11-6",
+          "week": 11,
+          "home": "Galatasaray",
+          "away": "Amed SK",
+          "homeGoals": 7,
+          "awayGoals": 0,
+          "status": "finished"
+        },
+        {
+          "id": "sl-11-7",
+          "week": 11,
+          "home": "Çaykur Rizespor",
+          "away": "Erzurum FK",
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "status": "finished"
+        },
+        {
+          "id": "sl-11-8",
+          "week": 11,
+          "home": "Çorum FK",
+          "away": "Fenerbahçe",
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "status": "finished"
+        },
+        {
+          "id": "sl-11-9",
+          "week": 11,
+          "home": "Göztepe",
+          "away": "Başakşehir",
+          "homeGoals": 3,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-12-1",
+          "week": 12,
+          "home": "Amed SK",
+          "away": "Çaykur Rizespor",
+          "homeGoals": 5,
+          "awayGoals": 4,
+          "status": "finished"
+        },
+        {
+          "id": "sl-12-2",
+          "week": 12,
+          "home": "Başakşehir",
+          "away": "Çorum FK",
+          "homeGoals": 6,
+          "awayGoals": 0,
+          "status": "finished"
+        },
+        {
+          "id": "sl-12-3",
+          "week": 12,
+          "home": "Galatasaray",
+          "away": "Samsunspor",
+          "homeGoals": 5,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-12-4",
+          "week": 12,
+          "home": "Kocaelispor",
+          "away": "Fenerbahçe",
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "status": "finished"
+        },
+        {
+          "id": "sl-12-5",
+          "week": 12,
+          "home": "Konyaspor",
+          "away": "Beşiktaş",
+          "homeGoals": 3,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-12-6",
+          "week": 12,
+          "home": "Trabzonspor",
+          "away": "Eyüpspor",
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-12-7",
+          "week": 12,
+          "home": "Erzurum FK",
+          "away": "Göztepe",
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-12-8",
+          "week": 12,
+          "home": "Kasımpaşa",
+          "away": "Alanyaspor",
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "status": "finished"
+        },
+        {
+          "id": "sl-12-9",
+          "week": 12,
+          "home": "Gençlerbirliği",
+          "away": "Gaziantep FK",
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "status": "finished"
+        },
+        {
+          "id": "sl-13-1",
+          "week": 13,
+          "home": "Çaykur Rizespor",
+          "away": "Kasımpaşa",
+          "status": "scheduled"
+        },
+        {
+          "id": "sl-13-2",
+          "week": 13,
+          "home": "Alanyaspor",
+          "away": "Konyaspor",
+          "status": "scheduled"
+        },
+        {
+          "id": "sl-13-3",
+          "week": 13,
+          "home": "Samsunspor",
+          "away": "Gençlerbirliği",
+          "status": "scheduled"
+        },
+        {
+          "id": "sl-13-4",
+          "week": 13,
+          "home": "Gaziantep FK",
+          "away": "Amed SK",
+          "status": "scheduled"
+        }
+      ],
+      "goals": [
+        {
+          "player": "Victor Osimhen",
+          "team": "Galatasaray",
+          "count": 11
+        },
+        {
+          "player": "Adrian Benedyczak",
+          "team": "Kasımpaşa",
+          "count": 10
+        },
+        {
+          "player": "Ali Sowe",
+          "team": "Çaykur Rizespor",
+          "count": 10
+        },
+        {
+          "player": "Jesús Andrés Ramírez",
+          "team": "Çorum FK",
+          "count": 9
+        },
+        {
+          "player": "Rafael Leão",
+          "team": "Galatasaray",
+          "count": 8
+        },
+        {
+          "player": "Eldor Shomurodov",
+          "team": "Başakşehir",
+          "count": 7
+        },
+        {
+          "player": "Mason Greenwood",
+          "team": "Fenerbahçe",
+          "count": 7
+        },
+        {
+          "player": "Dušan Vlahović",
+          "team": "Beşiktaş",
+          "count": 7
+        },
+        {
+          "player": "Ernest Muçi",
+          "team": "Trabzonspor",
+          "count": 6
+        },
+        {
+          "player": "Romelu Lukaku",
+          "team": "Fenerbahçe",
+          "count": 6
+        }
+      ],
+      "assists": [
+        {
+          "player": "Aleksey Batrakov",
+          "team": "Galatasaray",
+          "count": 8
+        },
+        {
+          "player": "İrfan Can Kahveci",
+          "team": "Fenerbahçe",
+          "count": 8
+        },
+        {
+          "player": "Juan",
+          "team": "Göztepe",
+          "count": 5
+        },
+        {
+          "player": "Oğuz Aydın",
+          "team": "Fenerbahçe",
+          "count": 5
+        },
+        {
+          "player": "Paul Onuachu",
+          "team": "Trabzonspor",
+          "count": 5
+        },
+        {
+          "player": "Yunus Akgün",
+          "team": "Galatasaray",
+          "count": 5
+        },
+        {
+          "player": "Victor Osimhen",
+          "team": "Galatasaray",
+          "count": 4
+        },
+        {
+          "player": "Jesús Andrés Ramírez",
+          "team": "Çorum FK",
+          "count": 4
+        },
+        {
+          "player": "Eldor Shomurodov",
+          "team": "Başakşehir",
+          "count": 4
+        },
+        {
+          "player": "Ernest Muçi",
+          "team": "Trabzonspor",
+          "count": 4
+        }
+      ],
+      "statsWeek": 12,
+      "statsComplete": false,
+      "weeklyAssists": {
+        "12": 37
+      },
+      "notes": "12. hafta puan tablosu ve ilk 10 oyuncu sıralamaları verilen rapordan aktarılmıştır. Maç arşivi henüz tamamlanmadı. Puan tablosu tarihsel kayıtlardan yeniden doğrulanacaktır."
+    },
+    "ucl": {
+      "name": "UEFA Şampiyonlar Ligi",
+      "short": "Şampiyonlar Ligi",
+      "accent": "#6588ff",
+      "teams": {
+        "Galatasaray": {
+          "colors": [
+            "#f7a51c",
+            "#b20f30"
+          ]
+        },
+        "Aston Villa": {
+          "colors": [
+            "#85263d",
+            "#75b4dd"
+          ]
+        },
+        "Shakhtar Donetsk": {
+          "colors": [
+            "#f47c21",
+            "#191d23"
+          ]
+        },
+        "Fenerbahçe": {
+          "colors": [
+            "#f5d625",
+            "#12235e"
+          ]
+        },
+        "Manchester City": {
+          "colors": [
+            "#69b5eb",
+            "#ffffff"
+          ]
+        },
+        "Napoli": {
+          "colors": [
+            "#36a6e9",
+            "#ffffff"
+          ]
+        },
+        "Sporting CP": {
+          "colors": [
+            "#14894d",
+            "#ffffff"
+          ]
+        },
+        "Manchester United": {
+          "colors": [
+            "#d92532",
+            "#22242b"
+          ]
+        },
+        "Lille": {
+          "colors": [
+            "#d52a3e",
+            "#192b50"
+          ]
+        },
+        "Bayern Münih": {
+          "colors": [
+            "#e5293e",
+            "#ffffff"
+          ]
+        },
+        "PSG": {
+          "colors": [
+            "#183e85",
+            "#e52d40"
+          ]
+        },
+        "AS Roma": {
+          "colors": [
+            "#a62a34",
+            "#f4ac32"
+          ]
+        },
+        "Sabah FK": {
+          "colors": [
+            "#ed79b1",
+            "#22242b"
+          ]
+        },
+        "Barcelona": {
+          "colors": [
+            "#a61f36",
+            "#2359ab"
+          ]
+        },
+        "Arsenal": {
+          "colors": [
+            "#e32a38",
+            "#ffffff"
+          ]
+        },
+        "Borussia Dortmund": {
+          "colors": [
+            "#f1d42b",
+            "#22242b"
+          ]
+        },
+        "RB Leipzig": {
+          "colors": [
+            "#d92c42",
+            "#ffffff"
+          ]
+        },
+        "RC Lens": {
+          "colors": [
+            "#d82533",
+            "#f5d326"
+          ]
+        },
+        "Inter": {
+          "colors": [
+            "#2351b0",
+            "#131922"
+          ]
+        },
+        "VfB Stuttgart": {
+          "colors": [
+            "#da2937",
+            "#ffffff"
+          ]
+        },
+        "Slavia Prag": {
+          "colors": [
+            "#e62d3b",
+            "#ffffff"
+          ]
+        },
+        "Villarreal": {
+          "colors": [
+            "#ebcf31",
+            "#2753a9"
+          ]
+        },
+        "Feyenoord": {
+          "colors": [
+            "#e32c3c",
+            "#ffffff"
+          ]
+        },
+        "Porto": {
+          "colors": [
+            "#2c67c7",
+            "#ffffff"
+          ]
+        },
+        "Real Madrid": {
+          "colors": [
+            "#f5f6ff",
+            "#d6b24a"
+          ]
+        },
+        "PSV": {
+          "colors": [
+            "#dc2637",
+            "#ffffff"
+          ]
+        },
+        "Atlético Madrid": {
+          "colors": [
+            "#da2c3e",
+            "#ffffff"
+          ]
+        },
+        "Viking FK": {
+          "colors": [
+            "#192946",
+            "#b43239"
+          ]
+        },
+        "Club Brugge": {
+          "colors": [
+            "#2367c8",
+            "#1c222b"
+          ]
+        },
+        "Liverpool": {
+          "colors": [
+            "#be2234",
+            "#ffffff"
+          ]
+        },
+        "Slovan Bratislava": {
+          "colors": [
+            "#65b7ef",
+            "#ffffff"
+          ]
+        },
+        "Real Betis": {
+          "colors": [
+            "#238b4b",
+            "#ffffff"
+          ]
+        },
+        "Bodø/Glimt": {
+          "colors": [
+            "#f2d42a",
+            "#171d25"
+          ]
+        },
+        "LASK": {
+          "colors": [
+            "#eeeeee",
+            "#25262a"
+          ]
+        },
+        "Como": {
+          "colors": [
+            "#247eaf",
+            "#ffffff"
+          ]
+        },
+        "AEK Athens": {
+          "colors": [
+            "#ecca31",
+            "#171d25"
+          ]
+        }
+      },
+      "expectedMatches": 18,
+      "matches": [
+        {
+          "id": "ucl-5-1",
+          "week": 5,
+          "home": "Galatasaray",
+          "away": "Aston Villa",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-2",
+          "week": 5,
+          "home": "Shakhtar Donetsk",
+          "away": "Fenerbahçe",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-3",
+          "week": 5,
+          "home": "Manchester City",
+          "away": "Napoli",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-4",
+          "week": 5,
+          "home": "Sporting CP",
+          "away": "Manchester United",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-5",
+          "week": 5,
+          "home": "Lille",
+          "away": "Bayern Münih",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-6",
+          "week": 5,
+          "home": "PSG",
+          "away": "AS Roma",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-7",
+          "week": 5,
+          "home": "Sabah FK",
+          "away": "Barcelona",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-8",
+          "week": 5,
+          "home": "Arsenal",
+          "away": "Borussia Dortmund",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-9",
+          "week": 5,
+          "home": "RB Leipzig",
+          "away": "RC Lens",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-10",
+          "week": 5,
+          "home": "Inter",
+          "away": "VfB Stuttgart",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-11",
+          "week": 5,
+          "home": "Slavia Prag",
+          "away": "Villarreal",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-12",
+          "week": 5,
+          "home": "Feyenoord",
+          "away": "Porto",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-13",
+          "week": 5,
+          "home": "Real Madrid",
+          "away": "PSV",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-14",
+          "week": 5,
+          "home": "Atlético Madrid",
+          "away": "Viking FK",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-15",
+          "week": 5,
+          "home": "Club Brugge",
+          "away": "Liverpool",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-16",
+          "week": 5,
+          "home": "Slovan Bratislava",
+          "away": "Real Betis",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-17",
+          "week": 5,
+          "home": "Bodø/Glimt",
+          "away": "LASK",
+          "status": "unverified"
+        },
+        {
+          "id": "ucl-5-18",
+          "week": 5,
+          "home": "Como",
+          "away": "AEK Athens",
+          "status": "unverified"
+        }
+      ],
+      "notes": "5. hafta eşleşmeleri oyun görüntüleri ve hazırlanan başlıklardan aktarılmıştır. Skor ve sıralama verileri henüz eklenmedi."
+    },
+    "uel": {
+      "name": "UEFA Avrupa Ligi",
+      "short": "Avrupa Ligi",
+      "accent": "#ff9843",
+      "teams": {},
+      "matches": [],
+      "notes": "Veriler henüz aktarılmadı."
+    },
+    "uecl": {
+      "name": "UEFA Konferans Ligi",
+      "short": "Konferans Ligi",
+      "accent": "#73df96",
+      "teams": {},
+      "matches": [],
+      "notes": "Veriler henüz aktarılmadı."
+    }
+  }
+}
