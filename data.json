@@ -339,7 +339,10 @@
           "goalEvents": [],
           "goalEventsComplete": true,
           "assists": 0,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "KdMYawnuLDo",
+          "videoTitle": "Çaykur Rizespor - Konyaspor | FC 27 Süper Lig Simülasyonu | Hafta 1",
+          "videoMatchNote": "YouTube başlığında ev sahibi ve deplasman sırası Excel kaydının tersidir. Aynı hafta ve benzersiz takım eşleşmesi; 0-0 skor korunmuştur."
         },
         {
           "id": "sl-1-9",
@@ -3120,7 +3123,9 @@
           ],
           "goalEventsComplete": true,
           "assists": 5,
-          "unassisted": 2
+          "unassisted": 2,
+          "videoId": "UehkJOI72c4",
+          "videoTitle": "Galatasaray - Fenerbahçe | FC 27 Süper Lig Simülasyonu | 9. Hafta"
         },
         {
           "id": "sl-9-2",
