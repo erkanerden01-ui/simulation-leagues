@@ -4187,7 +4187,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 4,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "185weE6qexg"
         },
         {
           "id": "sl-11-8",
@@ -4368,7 +4369,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 3,
-          "unassisted": 1
+          "unassisted": 1,
+          "videoId": "4XxjoLnUvgQ"
         },
         {
           "id": "sl-11-1",
@@ -4496,7 +4498,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 8,
-          "unassisted": 1
+          "unassisted": 1,
+          "videoId": "V_QbDOVJuHQ"
         },
         {
           "id": "sl-11-2",
@@ -4645,7 +4648,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 3,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "uQLqYvp4K0k"
         },
         {
           "id": "sl-11-4",
@@ -4660,7 +4664,8 @@
           "goalEvents": [],
           "goalEventsComplete": true,
           "assists": 0,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "VrHxXitGCt0"
         },
         {
           "id": "sl-11-5",
@@ -4754,7 +4759,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 4,
-          "unassisted": 1
+          "unassisted": 1,
+          "videoId": "rZuri2SbLZo"
         },
         {
           "id": "sl-12-4",
@@ -4855,7 +4861,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 3,
-          "unassisted": 3
+          "unassisted": 3,
+          "videoId": "A31M0rD1vbE"
         },
         {
           "id": "sl-12-3",
@@ -4950,7 +4957,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 5,
-          "unassisted": 1
+          "unassisted": 1,
+          "videoId": "srw6_yGp2eo"
         },
         {
           "id": "sl-12-7",
@@ -5038,7 +5046,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 5,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "dnPrrlwP7ys"
         },
         {
           "id": "sl-12-8",
@@ -5087,7 +5096,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 2,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "Mk-7GGFROxg"
         },
         {
           "id": "sl-12-2",
@@ -5182,7 +5192,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 6,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "ghTR7R2y0OE"
         },
         {
           "id": "sl-12-5",
@@ -5257,7 +5268,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 3,
-          "unassisted": 1
+          "unassisted": 1,
+          "videoId": "ltBhjKV9zh0"
         },
         {
           "id": "sl-12-9",
@@ -5312,7 +5324,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 2,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "lPQ2V9_TU9E"
         },
         {
           "id": "sl-12-1",
@@ -5440,7 +5453,8 @@
           ],
           "goalEventsComplete": true,
           "assists": 8,
-          "unassisted": 1
+          "unassisted": 1,
+          "videoId": "LW0p0DriOP0"
         },
         {
           "id": "sl-12-6",
@@ -5502,21 +5516,24 @@
           ],
           "goalEventsComplete": true,
           "assists": 3,
-          "unassisted": 0
+          "unassisted": 0,
+          "videoId": "8cx6FA2UvEU"
         },
         {
           "id": "sl-13-1",
           "week": 13,
           "home": "Çaykur Rizespor",
           "away": "Kasımpaşa",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "lFHUxjl8icg"
         },
         {
           "id": "sl-13-2",
           "week": 13,
           "home": "Alanyaspor",
           "away": "Konyaspor",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "bOJnodVXOwk"
         },
         {
           "id": "sl-13-3",
@@ -7466,28 +7483,32 @@
           "week": 5,
           "home": "Galatasaray",
           "away": "Aston Villa",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "eaoKGVs7PZk"
         },
         {
           "id": "ucl-5-2",
           "week": 5,
           "home": "Shakhtar Donetsk",
           "away": "Fenerbahçe",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "48m6UXCPo08"
         },
         {
           "id": "ucl-5-3",
           "week": 5,
           "home": "Manchester City",
           "away": "Napoli",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "KCZuKDrRHPQ"
         },
         {
           "id": "ucl-5-4",
           "week": 5,
           "home": "Sporting CP",
           "away": "Manchester United",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "EXc0V3YMcEA"
         },
         {
           "id": "ucl-5-5",
@@ -7503,35 +7524,40 @@
           "week": 5,
           "home": "PSG",
           "away": "AS Roma",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "veWk4-UbQv0"
         },
         {
           "id": "ucl-5-7",
           "week": 5,
           "home": "Sabah FK",
           "away": "Barcelona",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "1OxbJ7t3bsQ"
         },
         {
           "id": "ucl-5-8",
           "week": 5,
           "home": "Arsenal",
           "away": "Borussia Dortmund",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "T3TC4pHaDz8"
         },
         {
           "id": "ucl-5-9",
           "week": 5,
           "home": "RB Leipzig",
           "away": "RC Lens",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "Umq0Dgsp4t4"
         },
         {
           "id": "ucl-5-10",
           "week": 5,
           "home": "Inter",
           "away": "VfB Stuttgart",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "MxV4QDfL_rw"
         },
         {
           "id": "ucl-5-11",
@@ -7548,28 +7574,32 @@
           "week": 5,
           "home": "Feyenoord",
           "away": "Porto",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "oKrOAzREUUs"
         },
         {
           "id": "ucl-5-13",
           "week": 5,
           "home": "Real Madrid",
           "away": "PSV",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "l4v4bStvOXc"
         },
         {
           "id": "ucl-5-14",
           "week": 5,
           "home": "Atlético Madrid",
           "away": "Viking FK",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "5aCD0l9IvlI"
         },
         {
           "id": "ucl-5-15",
           "week": 5,
           "home": "Club Brugge",
           "away": "Liverpool",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "cpqThZ3_RvQ"
         },
         {
           "id": "ucl-5-16",
@@ -7585,14 +7615,16 @@
           "week": 5,
           "home": "Bodø/Glimt",
           "away": "LASK",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "lyXUvBLsfP0"
         },
         {
           "id": "ucl-5-18",
           "week": 5,
           "home": "Como",
           "away": "AEK Athens",
-          "status": "unverified"
+          "status": "unverified",
+          "videoId": "z15itohvA6w"
         }
       ],
       "notes": "5. hafta eşleşmeleri oyun görüntüleri ve hazırlanan başlıklardan aktarılmıştır. Skor ve sıralama verileri henüz eklenmedi."
