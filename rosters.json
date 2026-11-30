@@ -4,45 +4,70 @@
   "selectionSize": 18,
   "teams": {
     "AEK Athens": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50129--aek/squad/",
       "players": [
         "Aboubakary Koita",
-        "Barnabás Varga",
         "Luka Jović",
+        "Barnabás Varga",
+        "Kevin Arriaga",
         "Răzvan Marin",
         "Milan Vitális",
-        "Kevin Arriaga"
+        "Thomas Strakosha",
+        "Alberto Brignoli",
+        "Marios Balamotis",
+        "Harold Moukoudi",
+        "Stavros Pilios",
+        "Lazaros Rota",
+        "Domagoj Vida",
+        "Charalampos Lykogiannis",
+        "Filipe Relvas",
+        "Kaan Kairinen",
+        "Mijat Gaćinović",
+        "Lovro Majer",
+        "Petros Mantalos",
+        "Dereck Kutesa",
+        "João Mário",
+        "Zini"
       ],
       "suggested18": [
         "Aboubakary Koita",
-        "Barnabás Varga",
         "Luka Jović",
+        "Barnabás Varga",
+        "Kevin Arriaga",
         "Răzvan Marin",
         "Milan Vitális",
-        "Kevin Arriaga"
+        "Thomas Strakosha",
+        "Alberto Brignoli",
+        "Marios Balamotis",
+        "Harold Moukoudi",
+        "Stavros Pilios",
+        "Lazaros Rota",
+        "Domagoj Vida",
+        "Charalampos Lykogiannis",
+        "Filipe Relvas",
+        "Kaan Kairinen",
+        "Mijat Gaćinović",
+        "Lovro Majer"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Barnabás Varga",
-        "Răzvan Marin",
-        "Aboubakary Koita",
-        "Luka Jović",
-        "Milan Vitális",
-        "Kevin Arriaga"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Aboubakary Koita": {
           "goals": 3,
+          "assists": 1
+        },
+        "Luka Jović": {
+          "goals": 2,
           "assists": 1
         },
         "Barnabás Varga": {
           "goals": 2,
           "assists": 1
         },
-        "Luka Jović": {
-          "goals": 2,
+        "Kevin Arriaga": {
+          "goals": 0,
           "assists": 1
         },
         "Răzvan Marin": {
@@ -53,11 +78,72 @@
           "goals": 0,
           "assists": 1
         },
-        "Kevin Arriaga": {
+        "Thomas Strakosha": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Alberto Brignoli": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marios Balamotis": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Harold Moukoudi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Stavros Pilios": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lazaros Rota": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Domagoj Vida": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Charalampos Lykogiannis": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Filipe Relvas": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kaan Kairinen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mijat Gaćinović": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lovro Majer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Petros Mantalos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dereck Kutesa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "João Mário": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Zini": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Alanyaspor": {
       "status": "club-source",
@@ -396,15 +482,33 @@
       }
     },
     "Arsenal": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
       "players": [
         "Gabriel Magalhães",
         "Bukayo Saka",
         "Viktor Gyökeres",
         "Declan Rice",
         "Eberechi Eze",
-        "Myles Lewis-Skelly"
+        "Myles Lewis-Skelly",
+        "David Raya",
+        "Kepa Arrizabalaga",
+        "Illan Meslier",
+        "William Saliba",
+        "Cristhian Mosquera",
+        "Ben White",
+        "Piero Hincapié",
+        "Jurriën Timber",
+        "Ezri Konsa",
+        "Riccardo Calafiori",
+        "Martin Ødegaard",
+        "Noni Madueke",
+        "Mikel Merino",
+        "Kai Havertz",
+        "Martín Zubimendi",
+        "Bruno Guimarães",
+        "Max Dowman",
+        "Christos Tzolis"
       ],
       "suggested18": [
         "Gabriel Magalhães",
@@ -412,18 +516,23 @@
         "Viktor Gyökeres",
         "Declan Rice",
         "Eberechi Eze",
-        "Myles Lewis-Skelly"
+        "Myles Lewis-Skelly",
+        "David Raya",
+        "Kepa Arrizabalaga",
+        "Illan Meslier",
+        "William Saliba",
+        "Cristhian Mosquera",
+        "Ben White",
+        "Piero Hincapié",
+        "Jurriën Timber",
+        "Ezri Konsa",
+        "Riccardo Calafiori",
+        "Martin Ødegaard",
+        "Noni Madueke"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Gabriel Magalhães",
-        "Declan Rice",
-        "Bukayo Saka",
-        "Eberechi Eze",
-        "Viktor Gyökeres",
-        "Myles Lewis-Skelly"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Gabriel Magalhães": {
           "goals": 2,
@@ -448,53 +557,134 @@
         "Myles Lewis-Skelly": {
           "goals": 0,
           "assists": 1
+        },
+        "David Raya": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kepa Arrizabalaga": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Illan Meslier": {
+          "goals": 0,
+          "assists": 0
+        },
+        "William Saliba": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cristhian Mosquera": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ben White": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Piero Hincapié": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jurriën Timber": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ezri Konsa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Riccardo Calafiori": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Martin Ødegaard": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Noni Madueke": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mikel Merino": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kai Havertz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Martín Zubimendi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bruno Guimarães": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Max Dowman": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Christos Tzolis": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "AS Roma": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
       "players": [
         "Donyell Malen",
         "Matías Soulé",
         "Wesley",
-        "Manu Koné",
-        "Mario Hermoso",
         "Nahuel Molina",
+        "Mario Hermoso",
+        "Manu Koné",
         "Niccolò Pisilli",
         "Evan N'Dicka",
-        "Paulo Dybala",
+        "Daniele Ghilardi",
         "Lorenzo Pellegrini",
-        "Daniele Ghilardi"
+        "Paulo Dybala",
+        "Pierluigi Gollini",
+        "Mile Svilar",
+        "Giorgio De Marzi",
+        "Devyne Rensch",
+        "Konstantinos Koulierakis",
+        "Gianluca Mancini",
+        "Leonardo Balerdi",
+        "Emanuele Lulli",
+        "Bryan Cristante",
+        "Marten de Roon",
+        "Santiago Castro",
+        "Antonio Arena",
+        "Rodrigo Mora"
       ],
       "suggested18": [
         "Donyell Malen",
         "Matías Soulé",
         "Wesley",
-        "Manu Koné",
-        "Mario Hermoso",
         "Nahuel Molina",
+        "Mario Hermoso",
+        "Manu Koné",
         "Niccolò Pisilli",
         "Evan N'Dicka",
-        "Paulo Dybala",
-        "Lorenzo Pellegrini",
-        "Daniele Ghilardi"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Manu Koné",
-        "Evan N'Dicka",
-        "Donyell Malen",
-        "Wesley",
-        "Paulo Dybala",
-        "Matías Soulé",
-        "Lorenzo Pellegrini",
-        "Mario Hermoso",
         "Daniele Ghilardi",
-        "Nahuel Molina",
-        "Niccolò Pisilli"
+        "Lorenzo Pellegrini",
+        "Paulo Dybala",
+        "Pierluigi Gollini",
+        "Mile Svilar",
+        "Giorgio De Marzi",
+        "Devyne Rensch",
+        "Konstantinos Koulierakis",
+        "Gianluca Mancini",
+        "Leonardo Balerdi"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Donyell Malen": {
           "goals": 4,
@@ -508,7 +698,7 @@
           "goals": 2,
           "assists": 0
         },
-        "Manu Koné": {
+        "Nahuel Molina": {
           "goals": 1,
           "assists": 0
         },
@@ -516,7 +706,7 @@
           "goals": 1,
           "assists": 0
         },
-        "Nahuel Molina": {
+        "Manu Koné": {
           "goals": 1,
           "assists": 0
         },
@@ -528,7 +718,7 @@
           "goals": 0,
           "assists": 1
         },
-        "Paulo Dybala": {
+        "Daniele Ghilardi": {
           "goals": 0,
           "assists": 1
         },
@@ -536,11 +726,64 @@
           "goals": 0,
           "assists": 1
         },
-        "Daniele Ghilardi": {
+        "Paulo Dybala": {
           "goals": 0,
           "assists": 1
+        },
+        "Pierluigi Gollini": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mile Svilar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Giorgio De Marzi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Devyne Rensch": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Konstantinos Koulierakis": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gianluca Mancini": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Leonardo Balerdi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emanuele Lulli": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bryan Cristante": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marten de Roon": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Santiago Castro": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Antonio Arena": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rodrigo Mora": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Aston Villa": {
       "status": "club-source",
@@ -715,43 +958,58 @@
       }
     },
     "Atlético Madrid": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50124--atleti/squad/",
       "players": [
         "Julián Álvarez",
         "Giuliano Simeone",
         "Jonathan David",
-        "Marcos Llorente",
         "Kang-in Lee",
+        "Marcos Llorente",
+        "Alejandro Baena",
         "Morten Hjulmand",
-        "Ademola Lookman",
         "Alexander Sørloth",
-        "Alejandro Baena"
+        "Ademola Lookman",
+        "Juan Musso",
+        "Jan Oblak",
+        "Salvador Esquivel",
+        "Dávid Hancko",
+        "Marc Pubill",
+        "Cristian Romero",
+        "Alejandro Grimaldo",
+        "Robin Le Normand",
+        "Dani Martínez",
+        "Arnau Solà",
+        "Obed Vargas",
+        "Rodrigo Mendoza",
+        "Johnny Cardoso",
+        "Koke",
+        "Pablo Barrios",
+        "Arnau Ortiz"
       ],
       "suggested18": [
         "Julián Álvarez",
         "Giuliano Simeone",
         "Jonathan David",
-        "Marcos Llorente",
         "Kang-in Lee",
-        "Morten Hjulmand",
-        "Ademola Lookman",
-        "Alexander Sørloth",
-        "Alejandro Baena"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Julián Álvarez",
         "Marcos Llorente",
-        "Giuliano Simeone",
-        "Kang-in Lee",
-        "Jonathan David",
+        "Alejandro Baena",
         "Morten Hjulmand",
-        "Ademola Lookman",
         "Alexander Sørloth",
-        "Alejandro Baena"
+        "Ademola Lookman",
+        "Juan Musso",
+        "Jan Oblak",
+        "Salvador Esquivel",
+        "Dávid Hancko",
+        "Marc Pubill",
+        "Cristian Romero",
+        "Alejandro Grimaldo",
+        "Robin Le Normand",
+        "Dani Martínez"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Julián Álvarez": {
           "goals": 7,
@@ -765,19 +1023,19 @@
           "goals": 1,
           "assists": 2
         },
-        "Marcos Llorente": {
-          "goals": 1,
-          "assists": 1
-        },
         "Kang-in Lee": {
           "goals": 1,
           "assists": 1
         },
-        "Morten Hjulmand": {
+        "Marcos Llorente": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Alejandro Baena": {
           "goals": 0,
           "assists": 1
         },
-        "Ademola Lookman": {
+        "Morten Hjulmand": {
           "goals": 0,
           "assists": 1
         },
@@ -785,11 +1043,76 @@
           "goals": 0,
           "assists": 1
         },
-        "Alejandro Baena": {
+        "Ademola Lookman": {
           "goals": 0,
           "assists": 1
+        },
+        "Juan Musso": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jan Oblak": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Salvador Esquivel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dávid Hancko": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marc Pubill": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cristian Romero": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alejandro Grimaldo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Robin Le Normand": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dani Martínez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arnau Solà": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Obed Vargas": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rodrigo Mendoza": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Johnny Cardoso": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Koke": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Pablo Barrios": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arnau Ortiz": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Barcelona": {
       "status": "club-source",
@@ -1164,31 +1487,57 @@
       }
     },
     "Bayern Münih": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
       "players": [
         "Harry Kane",
         "Nathaniel Brown",
         "Lennart Karl",
         "Jamal Musiala",
-        "Michael Olise"
+        "Michael Olise",
+        "Manuel Neuer",
+        "Jonas Urbig",
+        "Sven Ulreich",
+        "Dayot Upamecano",
+        "Minjae Kim",
+        "Jonathan Tah",
+        "Hiroki Ito",
+        "Sacha Boey",
+        "Josip Stanišić",
+        "Joshua Kimmich",
+        "Tom Bischof",
+        "Alphonso Davies",
+        "Konrad Laimer",
+        "Ismael Saibari",
+        "Bara Sapoko Ndiaye",
+        "Aleksandar Pavlović",
+        "Serge Gnabry",
+        "Luis Díaz",
+        "Noah Codjo-Evora"
       ],
       "suggested18": [
         "Harry Kane",
         "Nathaniel Brown",
         "Lennart Karl",
         "Jamal Musiala",
-        "Michael Olise"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Harry Kane",
-        "Jamal Musiala",
-        "Nathaniel Brown",
         "Michael Olise",
-        "Lennart Karl"
+        "Manuel Neuer",
+        "Jonas Urbig",
+        "Sven Ulreich",
+        "Dayot Upamecano",
+        "Minjae Kim",
+        "Jonathan Tah",
+        "Hiroki Ito",
+        "Sacha Boey",
+        "Josip Stanišić",
+        "Joshua Kimmich",
+        "Tom Bischof",
+        "Alphonso Davies",
+        "Konrad Laimer"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Harry Kane": {
           "goals": 2,
@@ -1209,8 +1558,85 @@
         "Michael Olise": {
           "goals": 0,
           "assists": 1
+        },
+        "Manuel Neuer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jonas Urbig": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sven Ulreich": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dayot Upamecano": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Minjae Kim": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jonathan Tah": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hiroki Ito": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sacha Boey": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Josip Stanišić": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Joshua Kimmich": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tom Bischof": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alphonso Davies": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Konrad Laimer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ismael Saibari": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bara Sapoko Ndiaye": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Aleksandar Pavlović": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Serge Gnabry": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Luis Díaz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Noah Codjo-Evora": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Beşiktaş": {
       "status": "club-source",
@@ -1400,37 +1826,56 @@
       }
     },
     "Bodø/Glimt": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/59333--bodo-glimt/squad/",
       "players": [
         "Jens Petter Hauge",
         "Ola Brynhildsen",
-        "Ole Didrik Blomberg",
         "Andreas Helmersen",
+        "Ole Didrik Blomberg",
         "Joel Mvuka",
+        "Sondre Auklend",
         "Sondre Brunstad Fet",
-        "Sondre Auklend"
+        "Julian Faye Lund",
+        "Nikita Haikin",
+        "Villads Nielsen",
+        "Odin Bjørtuft",
+        "Haitam Aleesami",
+        "Jostein Gundersen",
+        "Fredrik Bjørkan",
+        "Patrick Berg",
+        "Ulrik Saltnes",
+        "Joshua Kitolano",
+        "Fredrik Sjøvold",
+        "Magnus Riisnæs",
+        "Håkon Evjen",
+        "Assan Sanyang",
+        "August Mikkelsen",
+        "Isak Määttä"
       ],
       "suggested18": [
         "Jens Petter Hauge",
         "Ola Brynhildsen",
-        "Ole Didrik Blomberg",
         "Andreas Helmersen",
+        "Ole Didrik Blomberg",
         "Joel Mvuka",
-        "Sondre Brunstad Fet",
-        "Sondre Auklend"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Ole Didrik Blomberg",
-        "Ola Brynhildsen",
-        "Jens Petter Hauge",
-        "Andreas Helmersen",
-        "Sondre Brunstad Fet",
         "Sondre Auklend",
-        "Joel Mvuka"
+        "Sondre Brunstad Fet",
+        "Julian Faye Lund",
+        "Nikita Haikin",
+        "Villads Nielsen",
+        "Odin Bjørtuft",
+        "Haitam Aleesami",
+        "Jostein Gundersen",
+        "Fredrik Bjørkan",
+        "Patrick Berg",
+        "Ulrik Saltnes",
+        "Joshua Kitolano",
+        "Fredrik Sjøvold"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Jens Petter Hauge": {
           "goals": 2,
@@ -1440,11 +1885,11 @@
           "goals": 1,
           "assists": 2
         },
-        "Ole Didrik Blomberg": {
+        "Andreas Helmersen": {
           "goals": 1,
           "assists": 0
         },
-        "Andreas Helmersen": {
+        "Ole Didrik Blomberg": {
           "goals": 1,
           "assists": 0
         },
@@ -1452,36 +1897,132 @@
           "goals": 1,
           "assists": 0
         },
+        "Sondre Auklend": {
+          "goals": 0,
+          "assists": 1
+        },
         "Sondre Brunstad Fet": {
           "goals": 0,
           "assists": 1
         },
-        "Sondre Auklend": {
+        "Julian Faye Lund": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Nikita Haikin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Villads Nielsen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Odin Bjørtuft": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Haitam Aleesami": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jostein Gundersen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fredrik Bjørkan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Patrick Berg": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ulrik Saltnes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Joshua Kitolano": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fredrik Sjøvold": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Magnus Riisnæs": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Håkon Evjen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Assan Sanyang": {
+          "goals": 0,
+          "assists": 0
+        },
+        "August Mikkelsen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Isak Määttä": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Borussia Dortmund": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
       "players": [
         "Serhou Guirassy",
         "Joey Veerman",
-        "Julian Ryerson"
+        "Julian Ryerson",
+        "Gregor Kobel",
+        "Patrick Drewes",
+        "Alexander Meyer",
+        "Waldemar Anton",
+        "Nico Schlotterbeck",
+        "Ramy Bensebaini",
+        "Joane Gadou",
+        "Daniel Svensson",
+        "Kauã Prates",
+        "Filippo Mane",
+        "Jobe Bellingham",
+        "Felix Nmecha",
+        "Carney Chukwuemeka",
+        "Ethan Nwaneri",
+        "Marcel Sabitzer",
+        "Enzo Dos Santos",
+        "Maximilian Beier",
+        "Konstantinos Karetsas",
+        "Fábio Silva",
+        "Samuele Inácio"
       ],
       "suggested18": [
         "Serhou Guirassy",
         "Joey Veerman",
-        "Julian Ryerson"
+        "Julian Ryerson",
+        "Gregor Kobel",
+        "Patrick Drewes",
+        "Alexander Meyer",
+        "Waldemar Anton",
+        "Nico Schlotterbeck",
+        "Ramy Bensebaini",
+        "Joane Gadou",
+        "Daniel Svensson",
+        "Kauã Prates",
+        "Filippo Mane",
+        "Jobe Bellingham",
+        "Felix Nmecha",
+        "Carney Chukwuemeka",
+        "Ethan Nwaneri",
+        "Marcel Sabitzer"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Serhou Guirassy",
-        "Joey Veerman",
-        "Julian Ryerson"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Serhou Guirassy": {
           "goals": 4,
@@ -1494,19 +2035,122 @@
         "Julian Ryerson": {
           "goals": 0,
           "assists": 2
+        },
+        "Gregor Kobel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Patrick Drewes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alexander Meyer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Waldemar Anton": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nico Schlotterbeck": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ramy Bensebaini": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Joane Gadou": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Daniel Svensson": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kauã Prates": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Filippo Mane": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jobe Bellingham": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Felix Nmecha": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Carney Chukwuemeka": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ethan Nwaneri": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marcel Sabitzer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Enzo Dos Santos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Maximilian Beier": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Konstantinos Karetsas": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fábio Silva": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samuele Inácio": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Club Brugge": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50043/squad/",
       "players": [
         "Carlos Forbs",
         "Nicolò Tresoldi",
         "Hans Vanaken",
         "Virgili",
         "Lee Han-beom",
-        "Kyriani Sabbe"
+        "Kyriani Sabbe",
+        "Yann Sommer",
+        "Nordin Jackers",
+        "Joel Ordóñez",
+        "Matteo Dams",
+        "Hugo Siquet",
+        "Brandon Mechele",
+        "Samba Coulibaly",
+        "Jorne Spileers",
+        "Samuel Van Hoogen",
+        "Andre Garcia",
+        "Freddie Potts",
+        "Hugo Vetlesen",
+        "Cheveyo Tsawa",
+        "Lynnt Audoor",
+        "Joaquin Seys",
+        "Félix Lemaréchal",
+        "Tian Koren",
+        "Romeo Vermant",
+        "Wisdom Mike",
+        "Milan Robberechts",
+        "Mamadou Diakhon",
+        "Andrej Vasović"
       ],
       "suggested18": [
         "Carlos Forbs",
@@ -1514,18 +2158,23 @@
         "Hans Vanaken",
         "Virgili",
         "Lee Han-beom",
-        "Kyriani Sabbe"
+        "Kyriani Sabbe",
+        "Yann Sommer",
+        "Nordin Jackers",
+        "Joel Ordóñez",
+        "Matteo Dams",
+        "Hugo Siquet",
+        "Brandon Mechele",
+        "Samba Coulibaly",
+        "Jorne Spileers",
+        "Samuel Van Hoogen",
+        "Andre Garcia",
+        "Freddie Potts",
+        "Hugo Vetlesen"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Lee Han-beom",
-        "Hans Vanaken",
-        "Nicolò Tresoldi",
-        "Carlos Forbs",
-        "Virgili",
-        "Kyriani Sabbe"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Carlos Forbs": {
           "goals": 0,
@@ -1550,19 +2199,123 @@
         "Kyriani Sabbe": {
           "goals": 0,
           "assists": 1
+        },
+        "Yann Sommer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nordin Jackers": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Joel Ordóñez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matteo Dams": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hugo Siquet": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Brandon Mechele": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samba Coulibaly": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jorne Spileers": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samuel Van Hoogen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andre Garcia": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Freddie Potts": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hugo Vetlesen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cheveyo Tsawa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lynnt Audoor": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Joaquin Seys": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Félix Lemaréchal": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tian Koren": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Romeo Vermant": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Wisdom Mike": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Milan Robberechts": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mamadou Diakhon": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andrej Vasović": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Como": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/79946--como/squad/",
       "players": [
         "Anastasios Douvikas",
         "Nico Paz",
         "Luis Milla",
         "Assane Diao",
         "Martin Baturina",
-        "Lucas Da Cunha"
+        "Lucas Da Cunha",
+        "Jean Butez",
+        "Robert Sánchez",
+        "Marc-Oliver Kempf",
+        "Àlex Valle",
+        "Jacobo Ramón",
+        "Alberto Dossena",
+        "Kaiki Bruno",
+        "Yan Couto",
+        "Ivan Smolčić",
+        "Trevoh Chalobah",
+        "Máximo Perrone",
+        "Maxence Caqueret",
+        "Samuele Ricci",
+        "Mattia Liberali",
+        "Moise Kean"
       ],
       "suggested18": [
         "Anastasios Douvikas",
@@ -1570,18 +2323,23 @@
         "Luis Milla",
         "Assane Diao",
         "Martin Baturina",
-        "Lucas Da Cunha"
+        "Lucas Da Cunha",
+        "Jean Butez",
+        "Robert Sánchez",
+        "Marc-Oliver Kempf",
+        "Àlex Valle",
+        "Jacobo Ramón",
+        "Alberto Dossena",
+        "Kaiki Bruno",
+        "Yan Couto",
+        "Ivan Smolčić",
+        "Trevoh Chalobah",
+        "Máximo Perrone",
+        "Maxence Caqueret"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Anastasios Douvikas",
-        "Assane Diao",
-        "Nico Paz",
-        "Luis Milla",
-        "Martin Baturina",
-        "Lucas Da Cunha"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Anastasios Douvikas": {
           "goals": 4,
@@ -1606,8 +2364,69 @@
         "Lucas Da Cunha": {
           "goals": 0,
           "assists": 2
+        },
+        "Jean Butez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Robert Sánchez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marc-Oliver Kempf": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Àlex Valle": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jacobo Ramón": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alberto Dossena": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kaiki Bruno": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yan Couto": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ivan Smolčić": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Trevoh Chalobah": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Máximo Perrone": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Maxence Caqueret": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samuele Ricci": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mattia Liberali": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Moise Kean": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Çaykur Rizespor": {
       "status": "club-source",
@@ -2452,34 +3271,61 @@
       }
     },
     "Feyenoord": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52749--feyenoord/squad/",
       "players": [
         "Anis Hadj Moussa",
         "Luciano Valente",
         "Sem Steijn",
         "Javier López",
+        "Gjivai Zechiël",
         "Ignacio Ferri",
-        "Gjivai Zechiël"
+        "Tjark Ernst",
+        "Florian Kastenmeier",
+        "Mannou Berger",
+        "Liam Bossin",
+        "Bart Nieuwkoop",
+        "Tsuyoshi Watanabe",
+        "Gijs Smal",
+        "Jerry St. Juste",
+        "Jordan Bos",
+        "Mats Deijl",
+        "Thijs Kraaijeveld",
+        "Givairo Read",
+        "Mika Mármol",
+        "Jakub Moder",
+        "Tobias van den Elshout",
+        "Oussama Targhalline",
+        "Charles Vanhoutte",
+        "Gonçalo Borges",
+        "Reiss Nelson",
+        "Gaoussou Diarra",
+        "Shaqueel van Persie",
+        "Jerayno Schaken"
       ],
       "suggested18": [
         "Anis Hadj Moussa",
         "Luciano Valente",
         "Sem Steijn",
         "Javier López",
+        "Gjivai Zechiël",
         "Ignacio Ferri",
-        "Gjivai Zechiël"
+        "Tjark Ernst",
+        "Florian Kastenmeier",
+        "Mannou Berger",
+        "Liam Bossin",
+        "Bart Nieuwkoop",
+        "Tsuyoshi Watanabe",
+        "Gijs Smal",
+        "Jerry St. Juste",
+        "Jordan Bos",
+        "Mats Deijl",
+        "Thijs Kraaijeveld",
+        "Givairo Read"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Luciano Valente",
-        "Sem Steijn",
-        "Anis Hadj Moussa",
-        "Javier López",
-        "Ignacio Ferri",
-        "Gjivai Zechiël"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Anis Hadj Moussa": {
           "goals": 4,
@@ -2497,15 +3343,104 @@
           "goals": 0,
           "assists": 1
         },
+        "Gjivai Zechiël": {
+          "goals": 0,
+          "assists": 1
+        },
         "Ignacio Ferri": {
           "goals": 0,
           "assists": 1
         },
-        "Gjivai Zechiël": {
+        "Tjark Ernst": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Florian Kastenmeier": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mannou Berger": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Liam Bossin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bart Nieuwkoop": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tsuyoshi Watanabe": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gijs Smal": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jerry St. Juste": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jordan Bos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mats Deijl": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Thijs Kraaijeveld": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Givairo Read": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mika Mármol": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jakub Moder": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tobias van den Elshout": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Oussama Targhalline": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Charles Vanhoutte": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gonçalo Borges": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Reiss Nelson": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gaoussou Diarra": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Shaqueel van Persie": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jerayno Schaken": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Galatasaray": {
       "status": "club-source",
@@ -3196,8 +4131,8 @@
       }
     },
     "Inter": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50138--inter/squad/",
       "players": [
         "Lautaro Martínez",
         "Andy Diouf",
@@ -3206,7 +4141,23 @@
         "Ange-Yoan Bonny",
         "Esposito",
         "Nicolò Barella",
-        "Marcus Thuram"
+        "Marcus Thuram",
+        "Josep Martínez",
+        "Raffaele Di Gennaro",
+        "Ivan Provedel",
+        "John Stones",
+        "Manuel Akanji",
+        "Benjamin Pavard",
+        "Carlos Augusto",
+        "Yann Bisseck",
+        "Alessandro Bastoni",
+        "Djed Spence",
+        "Aleksandar Stanković",
+        "Piotr Zieliński",
+        "Petar Sučić",
+        "Curtis Jones",
+        "Henrikh Mkhitaryan",
+        "Luis Henrique"
       ],
       "suggested18": [
         "Lautaro Martínez",
@@ -3216,20 +4167,21 @@
         "Ange-Yoan Bonny",
         "Esposito",
         "Nicolò Barella",
-        "Marcus Thuram"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Lautaro Martínez",
-        "Federico Dimarco",
-        "Andy Diouf",
-        "Nicolò Barella",
-        "Hakan Çalhanoğlu",
-        "Ange-Yoan Bonny",
         "Marcus Thuram",
-        "Esposito"
+        "Josep Martínez",
+        "Raffaele Di Gennaro",
+        "Ivan Provedel",
+        "John Stones",
+        "Manuel Akanji",
+        "Benjamin Pavard",
+        "Carlos Augusto",
+        "Yann Bisseck",
+        "Alessandro Bastoni",
+        "Djed Spence"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Lautaro Martínez": {
           "goals": 3,
@@ -3262,8 +4214,73 @@
         "Marcus Thuram": {
           "goals": 0,
           "assists": 1
+        },
+        "Josep Martínez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Raffaele Di Gennaro": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ivan Provedel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "John Stones": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Manuel Akanji": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Benjamin Pavard": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Carlos Augusto": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yann Bisseck": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alessandro Bastoni": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Djed Spence": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Aleksandar Stanković": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Piotr Zieliński": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Petar Sučić": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Curtis Jones": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Henrikh Mkhitaryan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Luis Henrique": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Kasımpaşa": {
       "status": "club-source",
@@ -3792,43 +4809,61 @@
       }
     },
     "LASK": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/63405--lask/squad/",
       "players": [
-        "Samuel Adeniran",
         "Kasper Jørgensen",
+        "Samuel Adeniran",
         "Sascha Horvath",
-        "Saša Kalajdžić",
         "Robert Ljubičić",
+        "Saša Kalajdžić",
         "Kryštof Daněk",
-        "Moses Usor"
+        "Moses Usor",
+        "Lukas Jungwirth",
+        "Tobias Schützenauer",
+        "George Bello",
+        "Miguel Freckleton",
+        "Xavier Mbuyamba",
+        "Andrés Andrade",
+        "Manoël Verhaeghe",
+        "Daniel Elfadli",
+        "Yvan Dibango",
+        "João Victor Tornich",
+        "Melayro Bogarde",
+        "Alessandro Schöpf",
+        "Christoph Lang",
+        "Florian Flecker",
+        "Nael Kane"
       ],
       "suggested18": [
-        "Samuel Adeniran",
         "Kasper Jørgensen",
+        "Samuel Adeniran",
         "Sascha Horvath",
-        "Saša Kalajdžić",
         "Robert Ljubičić",
-        "Kryštof Daněk",
-        "Moses Usor"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
         "Saša Kalajdžić",
-        "Sascha Horvath",
-        "Samuel Adeniran",
         "Kryštof Daněk",
-        "Kasper Jørgensen",
         "Moses Usor",
-        "Robert Ljubičić"
+        "Lukas Jungwirth",
+        "Tobias Schützenauer",
+        "George Bello",
+        "Miguel Freckleton",
+        "Xavier Mbuyamba",
+        "Andrés Andrade",
+        "Manoël Verhaeghe",
+        "Daniel Elfadli",
+        "Yvan Dibango",
+        "João Victor Tornich",
+        "Melayro Bogarde"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
-        "Samuel Adeniran": {
+        "Kasper Jørgensen": {
           "goals": 2,
           "assists": 0
         },
-        "Kasper Jørgensen": {
+        "Samuel Adeniran": {
           "goals": 2,
           "assists": 0
         },
@@ -3836,11 +4871,11 @@
           "goals": 0,
           "assists": 2
         },
-        "Saša Kalajdžić": {
+        "Robert Ljubičić": {
           "goals": 1,
           "assists": 0
         },
-        "Robert Ljubičić": {
+        "Saša Kalajdžić": {
           "goals": 1,
           "assists": 0
         },
@@ -3851,26 +4886,122 @@
         "Moses Usor": {
           "goals": 0,
           "assists": 1
+        },
+        "Lukas Jungwirth": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tobias Schützenauer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "George Bello": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Miguel Freckleton": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Xavier Mbuyamba": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andrés Andrade": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Manoël Verhaeghe": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Daniel Elfadli": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yvan Dibango": {
+          "goals": 0,
+          "assists": 0
+        },
+        "João Victor Tornich": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Melayro Bogarde": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alessandro Schöpf": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Christoph Lang": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Florian Flecker": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nael Kane": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Lille": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/75797/squad/",
       "players": [
         "Ayase Ueda",
-        "Gaëtan Perrin"
+        "Gaëtan Perrin",
+        "Berke Özer",
+        "Orlando Gill",
+        "Loun Srdanović",
+        "Nathan Ngoy",
+        "Alexsandro",
+        "Romain Perraud",
+        "Tiago Santos",
+        "Tanguy Nianzou",
+        "Calvin Verdonk",
+        "Isaac Cossier",
+        "Maxima Goffi",
+        "Nabil Bentaleb",
+        "Ethan Mbappé",
+        "Hákon Haraldsson",
+        "Osame Sahraoui",
+        "Maurits Kjærgaard",
+        "Ngal'Ayel Mukau",
+        "Başar Önal",
+        "Benjamin André",
+        "Dilane Bakwa",
+        "Olivier Giroud",
+        "Soriba Diaoune"
       ],
       "suggested18": [
         "Ayase Ueda",
-        "Gaëtan Perrin"
+        "Gaëtan Perrin",
+        "Berke Özer",
+        "Orlando Gill",
+        "Loun Srdanović",
+        "Nathan Ngoy",
+        "Alexsandro",
+        "Romain Perraud",
+        "Tiago Santos",
+        "Tanguy Nianzou",
+        "Calvin Verdonk",
+        "Isaac Cossier",
+        "Maxima Goffi",
+        "Nabil Bentaleb",
+        "Ethan Mbappé",
+        "Hákon Haraldsson",
+        "Osame Sahraoui",
+        "Maurits Kjærgaard"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Ayase Ueda",
-        "Gaëtan Perrin"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Ayase Ueda": {
           "goals": 1,
@@ -3879,50 +5010,152 @@
         "Gaëtan Perrin": {
           "goals": 0,
           "assists": 1
+        },
+        "Berke Özer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Orlando Gill": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Loun Srdanović": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nathan Ngoy": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alexsandro": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Romain Perraud": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tiago Santos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tanguy Nianzou": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Calvin Verdonk": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Isaac Cossier": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Maxima Goffi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nabil Bentaleb": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ethan Mbappé": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hákon Haraldsson": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Osame Sahraoui": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Maurits Kjærgaard": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ngal'Ayel Mukau": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Başar Önal": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Benjamin André": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dilane Bakwa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Olivier Giroud": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Soriba Diaoune": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Liverpool": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/",
       "players": [
         "Bradley Barcola",
         "Alexander Isak",
-        "Víctor Muñoz",
         "Alexis Mac Allister",
-        "Rio Ngumoha",
-        "Lewis Koumas",
+        "Víctor Muñoz",
         "Virgil van Dijk",
+        "Lewis Koumas",
+        "Rio Ngumoha",
+        "Dominik Szoboszlai",
         "Ryan Gravenberch",
         "Treymaurice Nyoni",
-        "Dominik Szoboszlai"
+        "Alisson Becker",
+        "Giorgi Mamardashvili",
+        "Freddie Woodman",
+        "Joe Gomez",
+        "Jérémy Jacquet",
+        "Milos Kerkez",
+        "Conor Bradley",
+        "Giovanni Leoni",
+        "Kostas Tsimikas",
+        "Jeremie Frimpong",
+        "Ronald Araújo",
+        "Luke Chambers",
+        "Florian Wirtz",
+        "James McConnell",
+        "Cody Gakpo",
+        "Hugo Ekitiké"
       ],
       "suggested18": [
         "Bradley Barcola",
         "Alexander Isak",
-        "Víctor Muñoz",
         "Alexis Mac Allister",
-        "Rio Ngumoha",
-        "Lewis Koumas",
+        "Víctor Muñoz",
         "Virgil van Dijk",
+        "Lewis Koumas",
+        "Rio Ngumoha",
+        "Dominik Szoboszlai",
         "Ryan Gravenberch",
         "Treymaurice Nyoni",
-        "Dominik Szoboszlai"
+        "Alisson Becker",
+        "Giorgi Mamardashvili",
+        "Freddie Woodman",
+        "Joe Gomez",
+        "Jérémy Jacquet",
+        "Milos Kerkez",
+        "Conor Bradley",
+        "Giovanni Leoni"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Alexander Isak",
-        "Víctor Muñoz",
-        "Bradley Barcola",
-        "Alexis Mac Allister",
-        "Rio Ngumoha",
-        "Ryan Gravenberch",
-        "Lewis Koumas",
-        "Treymaurice Nyoni",
-        "Virgil van Dijk",
-        "Dominik Szoboszlai"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Bradley Barcola": {
           "goals": 3,
@@ -3932,15 +5165,15 @@
           "goals": 2,
           "assists": 1
         },
-        "Víctor Muñoz": {
-          "goals": 0,
-          "assists": 2
-        },
         "Alexis Mac Allister": {
           "goals": 0,
           "assists": 2
         },
-        "Rio Ngumoha": {
+        "Víctor Muñoz": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Virgil van Dijk": {
           "goals": 1,
           "assists": 0
         },
@@ -3948,9 +5181,13 @@
           "goals": 1,
           "assists": 0
         },
-        "Virgil van Dijk": {
+        "Rio Ngumoha": {
           "goals": 1,
           "assists": 0
+        },
+        "Dominik Szoboszlai": {
+          "goals": 0,
+          "assists": 1
         },
         "Ryan Gravenberch": {
           "goals": 0,
@@ -3960,22 +5197,102 @@
           "goals": 0,
           "assists": 1
         },
-        "Dominik Szoboszlai": {
+        "Alisson Becker": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Giorgi Mamardashvili": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Freddie Woodman": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Joe Gomez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jérémy Jacquet": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Milos Kerkez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Conor Bradley": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Giovanni Leoni": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kostas Tsimikas": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jeremie Frimpong": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ronald Araújo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Luke Chambers": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Florian Wirtz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "James McConnell": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cody Gakpo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hugo Ekitiké": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Manchester City": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52919--man-city/squad/",
       "players": [
         "Erling Haaland",
         "Rayan Cherki",
         "Jérémy Doku",
         "Phil Foden",
         "Floyd Samba",
-        "Iliman Ndiaye"
+        "Iliman Ndiaye",
+        "Gianluigi Donnarumma",
+        "Marcus Bettinelli",
+        "Gerónimo Rulli",
+        "Rúben Dias",
+        "Marc Guéhi",
+        "Rayan Aït-Nouri",
+        "Vitor Reis",
+        "Joško Gvardiol",
+        "Abdukodir Khusanov",
+        "Rico Lewis",
+        "Elliot Anderson",
+        "Mateo Kovačić",
+        "Enzo Fernández",
+        "Matheus Nunes",
+        "Ayyoub Bouaddi",
+        "Nico O’Reilly",
+        "Allan Elias",
+        "Antoine Semenyo",
+        "Ryan McAidoo"
       ],
       "suggested18": [
         "Erling Haaland",
@@ -3983,18 +5300,23 @@
         "Jérémy Doku",
         "Phil Foden",
         "Floyd Samba",
-        "Iliman Ndiaye"
+        "Iliman Ndiaye",
+        "Gianluigi Donnarumma",
+        "Marcus Bettinelli",
+        "Gerónimo Rulli",
+        "Rúben Dias",
+        "Marc Guéhi",
+        "Rayan Aït-Nouri",
+        "Vitor Reis",
+        "Joško Gvardiol",
+        "Abdukodir Khusanov",
+        "Rico Lewis",
+        "Elliot Anderson",
+        "Mateo Kovačić"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Erling Haaland",
-        "Jérémy Doku",
-        "Rayan Cherki",
-        "Floyd Samba",
-        "Phil Foden",
-        "Iliman Ndiaye"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Erling Haaland": {
           "goals": 2,
@@ -4019,53 +5341,141 @@
         "Iliman Ndiaye": {
           "goals": 1,
           "assists": 0
+        },
+        "Gianluigi Donnarumma": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marcus Bettinelli": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gerónimo Rulli": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rúben Dias": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marc Guéhi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rayan Aït-Nouri": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Vitor Reis": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Joško Gvardiol": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Abdukodir Khusanov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rico Lewis": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Elliot Anderson": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mateo Kovačić": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Enzo Fernández": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matheus Nunes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ayyoub Bouaddi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nico O’Reilly": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Allan Elias": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Antoine Semenyo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ryan McAidoo": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Manchester United": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52682--man-united/squad/",
       "players": [
         "Bryan Mbeumo",
         "Matheus Cunha",
         "Marcus Rashford",
+        "Lisandro Martínez",
         "Bruno Fernandes",
         "Benjamin Šeško",
-        "Lisandro Martínez",
+        "Diogo Dalot",
+        "Noussair Mazraoui",
         "Patrick Dorgu",
         "Youri Tielemans",
         "Joshua Zirkzee",
-        "Noussair Mazraoui",
-        "Diogo Dalot"
+        "Senne Lammens",
+        "Karl Darlow",
+        "Tom Heaton",
+        "Matthijs de Ligt",
+        "Harry Maguire",
+        "Leny Yoro",
+        "Luke Shaw",
+        "Harry Amass",
+        "Mason Mount",
+        "Andrey Santos",
+        "Carlos Baleba",
+        "Manuel Ugarte",
+        "Ayden Heaven",
+        "Kobbie Mainoo",
+        "Amad Diallo",
+        "Shea Lacey"
       ],
       "suggested18": [
         "Bryan Mbeumo",
         "Matheus Cunha",
         "Marcus Rashford",
+        "Lisandro Martínez",
         "Bruno Fernandes",
         "Benjamin Šeško",
-        "Lisandro Martínez",
+        "Diogo Dalot",
+        "Noussair Mazraoui",
         "Patrick Dorgu",
         "Youri Tielemans",
         "Joshua Zirkzee",
-        "Noussair Mazraoui",
-        "Diogo Dalot"
+        "Senne Lammens",
+        "Karl Darlow",
+        "Tom Heaton",
+        "Matthijs de Ligt",
+        "Harry Maguire",
+        "Leny Yoro",
+        "Luke Shaw"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Matheus Cunha",
-        "Patrick Dorgu",
-        "Bruno Fernandes",
-        "Youri Tielemans",
-        "Benjamin Šeško",
-        "Bryan Mbeumo",
-        "Lisandro Martínez",
-        "Joshua Zirkzee",
-        "Marcus Rashford",
-        "Noussair Mazraoui",
-        "Diogo Dalot"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Bryan Mbeumo": {
           "goals": 5,
@@ -4079,6 +5489,10 @@
           "goals": 0,
           "assists": 2
         },
+        "Lisandro Martínez": {
+          "goals": 1,
+          "assists": 0
+        },
         "Bruno Fernandes": {
           "goals": 1,
           "assists": 0
@@ -4087,9 +5501,13 @@
           "goals": 1,
           "assists": 0
         },
-        "Lisandro Martínez": {
-          "goals": 1,
-          "assists": 0
+        "Diogo Dalot": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Noussair Mazraoui": {
+          "goals": 0,
+          "assists": 1
         },
         "Patrick Dorgu": {
           "goals": 0,
@@ -4103,36 +5521,124 @@
           "goals": 0,
           "assists": 1
         },
-        "Noussair Mazraoui": {
+        "Senne Lammens": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
         },
-        "Diogo Dalot": {
+        "Karl Darlow": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Tom Heaton": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matthijs de Ligt": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Harry Maguire": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Leny Yoro": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Luke Shaw": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Harry Amass": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mason Mount": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andrey Santos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Carlos Baleba": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Manuel Ugarte": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ayden Heaven": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kobbie Mainoo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Amad Diallo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Shea Lacey": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Napoli": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50136--napoli/squad/",
       "players": [
         "Rasmus Højlund",
         "Kevin De Bruyne",
-        "David Neres"
+        "David Neres",
+        "Alex Meret",
+        "Nikita Contini",
+        "Vanja Milinković-Savić",
+        "Benoît Badiashile",
+        "Amir Rrahmani",
+        "Rafa Marín",
+        "Mathías Olivera",
+        "Giovanni Di Lorenzo",
+        "Sam Beukema",
+        "Leonardo Spinazzola",
+        "Billy Gilmour",
+        "Scott McTominay",
+        "Stanislav Lobotka",
+        "Frank Anguissa",
+        "Lorenzo Lucca",
+        "Matteo Politano",
+        "Giovane",
+        "Antonio Vergara",
+        "Alisson Santos",
+        "Noa Lang"
       ],
       "suggested18": [
         "Rasmus Højlund",
         "Kevin De Bruyne",
-        "David Neres"
+        "David Neres",
+        "Alex Meret",
+        "Nikita Contini",
+        "Vanja Milinković-Savić",
+        "Benoît Badiashile",
+        "Amir Rrahmani",
+        "Rafa Marín",
+        "Mathías Olivera",
+        "Giovanni Di Lorenzo",
+        "Sam Beukema",
+        "Leonardo Spinazzola",
+        "Billy Gilmour",
+        "Scott McTominay",
+        "Stanislav Lobotka",
+        "Frank Anguissa",
+        "Lorenzo Lucca"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Rasmus Højlund",
-        "Kevin De Bruyne",
-        "David Neres"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Rasmus Højlund": {
           "goals": 2,
@@ -4145,47 +5651,143 @@
         "David Neres": {
           "goals": 1,
           "assists": 0
+        },
+        "Alex Meret": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nikita Contini": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Vanja Milinković-Savić": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Benoît Badiashile": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Amir Rrahmani": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rafa Marín": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mathías Olivera": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Giovanni Di Lorenzo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sam Beukema": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Leonardo Spinazzola": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Billy Gilmour": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Scott McTominay": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Stanislav Lobotka": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Frank Anguissa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lorenzo Lucca": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matteo Politano": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Giovane": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Antonio Vergara": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alisson Santos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Noa Lang": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Porto": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50064--porto/squad/",
       "players": [
         "Samu",
         "Borja Sainz",
         "Pepê",
-        "Santiago Giménez",
-        "Gabri Veiga",
         "Jakub Kiwior",
         "Victor Froholdt",
+        "Gabri Veiga",
+        "Santiago Giménez",
         "Luís Gomes",
-        "Pablo Rosario"
+        "Pablo Rosario",
+        "Cláudio Ramos",
+        "João Costa",
+        "Diogo Costa",
+        "Jan Bednarek",
+        "Zaidu Sanusi",
+        "Nehuén Pérez",
+        "Alberto Costa",
+        "Souza",
+        "Martim Fernandes",
+        "Francisco Moura",
+        "Inbeom Hwang",
+        "Alan Varela",
+        "Seko Fofana",
+        "William Gomes",
+        "André Silva",
+        "Oskar Pietuszewski"
       ],
       "suggested18": [
         "Samu",
         "Borja Sainz",
         "Pepê",
-        "Santiago Giménez",
-        "Gabri Veiga",
         "Jakub Kiwior",
         "Victor Froholdt",
-        "Luís Gomes",
-        "Pablo Rosario"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
+        "Gabri Veiga",
         "Santiago Giménez",
         "Luís Gomes",
-        "Gabri Veiga",
-        "Jakub Kiwior",
-        "Borja Sainz",
-        "Samu",
-        "Pepê",
-        "Victor Froholdt",
-        "Pablo Rosario"
+        "Pablo Rosario",
+        "Cláudio Ramos",
+        "João Costa",
+        "Diogo Costa",
+        "Jan Bednarek",
+        "Zaidu Sanusi",
+        "Nehuén Pérez",
+        "Alberto Costa",
+        "Souza",
+        "Martim Fernandes"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Samu": {
           "goals": 3,
@@ -4199,7 +5801,11 @@
           "goals": 0,
           "assists": 2
         },
-        "Santiago Giménez": {
+        "Jakub Kiwior": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Victor Froholdt": {
           "goals": 1,
           "assists": 0
         },
@@ -4207,11 +5813,7 @@
           "goals": 1,
           "assists": 0
         },
-        "Jakub Kiwior": {
-          "goals": 1,
-          "assists": 0
-        },
-        "Victor Froholdt": {
+        "Santiago Giménez": {
           "goals": 1,
           "assists": 0
         },
@@ -4222,53 +5824,127 @@
         "Pablo Rosario": {
           "goals": 0,
           "assists": 1
+        },
+        "Cláudio Ramos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "João Costa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Diogo Costa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jan Bednarek": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Zaidu Sanusi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nehuén Pérez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alberto Costa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Souza": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Martim Fernandes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Francisco Moura": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Inbeom Hwang": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alan Varela": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Seko Fofana": {
+          "goals": 0,
+          "assists": 0
+        },
+        "William Gomes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "André Silva": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Oskar Pietuszewski": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "PSG": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52747--paris-sg/squad/",
       "players": [
         "Ousmane Dembélé",
         "Ferran Torres",
         "Maghnes Akliouche",
         "João Neves",
-        "Désiré Doué",
         "Khvicha Kvaratskhelia",
+        "Désiré Doué",
         "Dro Fernández",
-        "Fabián Ruiz",
         "Nuno Mendes",
+        "Fabián Ruiz",
+        "Achraf Hakimi",
         "Warren Zaïre-Emery",
-        "Achraf Hakimi"
+        "Lucas Chevalier",
+        "Matvei Safonov",
+        "Alessandro Longoni",
+        "Lucas Beraldo",
+        "Marquinhos",
+        "Illia Zabarnyi",
+        "Lucas Digne",
+        "Lucas Hernández",
+        "Willian Pacho",
+        "David Boly",
+        "Vitinha",
+        "Senny Mayulu",
+        "Mika Godts",
+        "Quentin Ndjantou"
       ],
       "suggested18": [
         "Ousmane Dembélé",
         "Ferran Torres",
         "Maghnes Akliouche",
         "João Neves",
-        "Désiré Doué",
         "Khvicha Kvaratskhelia",
-        "Dro Fernández",
-        "Fabián Ruiz",
-        "Nuno Mendes",
-        "Warren Zaïre-Emery",
-        "Achraf Hakimi"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Ousmane Dembélé",
-        "Dro Fernández",
-        "Ferran Torres",
-        "Maghnes Akliouche",
-        "Fabián Ruiz",
         "Désiré Doué",
-        "Warren Zaïre-Emery",
+        "Dro Fernández",
         "Nuno Mendes",
-        "Khvicha Kvaratskhelia",
-        "João Neves",
-        "Achraf Hakimi"
+        "Fabián Ruiz",
+        "Achraf Hakimi",
+        "Warren Zaïre-Emery",
+        "Lucas Chevalier",
+        "Matvei Safonov",
+        "Alessandro Longoni",
+        "Lucas Beraldo",
+        "Marquinhos",
+        "Illia Zabarnyi",
+        "Lucas Digne"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Ousmane Dembélé": {
           "goals": 3,
@@ -4286,11 +5962,11 @@
           "goals": 2,
           "assists": 0
         },
-        "Désiré Doué": {
+        "Khvicha Kvaratskhelia": {
           "goals": 1,
           "assists": 1
         },
-        "Khvicha Kvaratskhelia": {
+        "Désiré Doué": {
           "goals": 1,
           "assists": 1
         },
@@ -4298,47 +5974,133 @@
           "goals": 0,
           "assists": 2
         },
+        "Nuno Mendes": {
+          "goals": 1,
+          "assists": 0
+        },
         "Fabián Ruiz": {
           "goals": 1,
           "assists": 0
         },
-        "Nuno Mendes": {
-          "goals": 1,
-          "assists": 0
+        "Achraf Hakimi": {
+          "goals": 0,
+          "assists": 1
         },
         "Warren Zaïre-Emery": {
           "goals": 0,
           "assists": 1
         },
-        "Achraf Hakimi": {
+        "Lucas Chevalier": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Matvei Safonov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alessandro Longoni": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lucas Beraldo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marquinhos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Illia Zabarnyi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lucas Digne": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lucas Hernández": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Willian Pacho": {
+          "goals": 0,
+          "assists": 0
+        },
+        "David Boly": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Vitinha": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Senny Mayulu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mika Godts": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Quentin Ndjantou": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "PSV": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
       "players": [
         "Ivan Perišić",
         "Dennis Man",
         "Filip Kostić",
-        "Guus Til"
+        "Guus Til",
+        "Nick Olij",
+        "Matěj Kovář",
+        "Lutsharel Geertruida",
+        "Yarek Gasiorowski",
+        "Armando Obispo",
+        "Ryan Flamingo",
+        "Sergiño Dest",
+        "Mauro Júnior",
+        "Kiliann Sildillia",
+        "Paul Wanner",
+        "Sven Mijnans",
+        "Kodai Sano",
+        "Noah Fernandez",
+        "Ayoni Santos",
+        "Ruben van Bommel",
+        "Ricardo Pepi",
+        "Sami Ouaissa",
+        "Esmir Bajraktarević",
+        "Mikkel Bro Hansen",
+        "Sam Lammers"
       ],
       "suggested18": [
         "Ivan Perišić",
         "Dennis Man",
         "Filip Kostić",
-        "Guus Til"
+        "Guus Til",
+        "Nick Olij",
+        "Matěj Kovář",
+        "Lutsharel Geertruida",
+        "Yarek Gasiorowski",
+        "Armando Obispo",
+        "Ryan Flamingo",
+        "Sergiño Dest",
+        "Mauro Júnior",
+        "Kiliann Sildillia",
+        "Paul Wanner",
+        "Sven Mijnans",
+        "Kodai Sano",
+        "Noah Fernandez",
+        "Ayoni Santos"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Ivan Perišić",
-        "Filip Kostić",
-        "Dennis Man",
-        "Guus Til"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Ivan Perišić": {
           "goals": 1,
@@ -4355,41 +6117,142 @@
         "Guus Til": {
           "goals": 0,
           "assists": 1
+        },
+        "Nick Olij": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matěj Kovář": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lutsharel Geertruida": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yarek Gasiorowski": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Armando Obispo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ryan Flamingo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sergiño Dest": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mauro Júnior": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kiliann Sildillia": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Paul Wanner": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sven Mijnans": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kodai Sano": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Noah Fernandez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ayoni Santos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ruben van Bommel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ricardo Pepi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sami Ouaissa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Esmir Bajraktarević": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mikkel Bro Hansen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sam Lammers": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "RB Leipzig": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/2603790--leipzig/squad/",
       "players": [
         "Rômulo",
         "António Nusa",
         "Brajan Gruda",
         "David Raum",
-        "Christopher Nkunku",
         "Willi Orbán",
-        "Johan Bakayoko"
+        "Christopher Nkunku",
+        "Johan Bakayoko",
+        "Ørjan Nyland",
+        "Maarten Vandevoordt",
+        "Abdoul Kone",
+        "Lukas Klostermann",
+        "Castello Lukeba",
+        "Max Finkgräfe",
+        "Benjamin Henrichs",
+        "Maxime Estève",
+        "Ezechiel Banzuzi",
+        "Assan Ouédraogo",
+        "Nicolas Seiwald",
+        "Christoph Baumgartner",
+        "Ridle Baku",
+        "Rocco Reitz",
+        "Neil El Aynaoui",
+        "Andrija Maksimović",
+        "Tidiam Gomis"
       ],
       "suggested18": [
         "Rômulo",
         "António Nusa",
         "Brajan Gruda",
         "David Raum",
-        "Christopher Nkunku",
         "Willi Orbán",
-        "Johan Bakayoko"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Rômulo",
-        "Johan Bakayoko",
         "Christopher Nkunku",
-        "António Nusa",
-        "Brajan Gruda",
-        "David Raum",
-        "Willi Orbán"
+        "Johan Bakayoko",
+        "Ørjan Nyland",
+        "Maarten Vandevoordt",
+        "Abdoul Kone",
+        "Lukas Klostermann",
+        "Castello Lukeba",
+        "Max Finkgräfe",
+        "Benjamin Henrichs",
+        "Maxime Estève",
+        "Ezechiel Banzuzi",
+        "Assan Ouédraogo",
+        "Nicolas Seiwald"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Rômulo": {
           "goals": 3,
@@ -4407,55 +6270,142 @@
           "goals": 0,
           "assists": 2
         },
-        "Christopher Nkunku": {
+        "Willi Orbán": {
           "goals": 1,
           "assists": 0
         },
-        "Willi Orbán": {
+        "Christopher Nkunku": {
           "goals": 1,
           "assists": 0
         },
         "Johan Bakayoko": {
           "goals": 0,
           "assists": 1
+        },
+        "Ørjan Nyland": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Maarten Vandevoordt": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Abdoul Kone": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lukas Klostermann": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Castello Lukeba": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Max Finkgräfe": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Benjamin Henrichs": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Maxime Estève": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ezechiel Banzuzi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Assan Ouédraogo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nicolas Seiwald": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Christoph Baumgartner": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ridle Baku": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rocco Reitz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Neil El Aynaoui": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andrija Maksimović": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tidiam Gomis": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "RC Lens": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52277--lens/squad/",
       "players": [
         "Thorgan Hazard",
         "Ivanović",
         "Florian Thauvin",
-        "Kadile",
         "Cuisance",
         "Édouard",
+        "Kadile",
         "Skoras",
-        "Titraoui"
+        "Titraoui",
+        "Régis Gurtner",
+        "Mathieu Gorgelin",
+        "Robin Risser",
+        "Ruben Aguilar",
+        "Nidal Čelik",
+        "Samson Baidoo",
+        "Matthieu Udol",
+        "Jean-Clair Todibo",
+        "Saud Abdulhamid",
+        "Jonathan Gradit",
+        "Ismaëlo Ganiou",
+        "Souleymane Sagnan",
+        "Kyllian Antonio",
+        "Andrija Bulatović",
+        "Amadou Haidara",
+        "Florian Sotoca",
+        "Abdallah Sima"
       ],
       "suggested18": [
         "Thorgan Hazard",
         "Ivanović",
         "Florian Thauvin",
-        "Kadile",
         "Cuisance",
         "Édouard",
-        "Skoras",
-        "Titraoui"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Ivanović",
-        "Thorgan Hazard",
         "Kadile",
-        "Cuisance",
         "Skoras",
-        "Édouard",
-        "Florian Thauvin",
-        "Titraoui"
+        "Titraoui",
+        "Régis Gurtner",
+        "Mathieu Gorgelin",
+        "Robin Risser",
+        "Ruben Aguilar",
+        "Nidal Čelik",
+        "Samson Baidoo",
+        "Matthieu Udol",
+        "Jean-Clair Todibo",
+        "Saud Abdulhamid",
+        "Jonathan Gradit"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Thorgan Hazard": {
           "goals": 2,
@@ -4469,15 +6419,15 @@
           "goals": 0,
           "assists": 2
         },
-        "Kadile": {
-          "goals": 1,
-          "assists": 0
-        },
         "Cuisance": {
           "goals": 1,
           "assists": 0
         },
         "Édouard": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Kadile": {
           "goals": 1,
           "assists": 0
         },
@@ -4488,35 +6438,131 @@
         "Titraoui": {
           "goals": 0,
           "assists": 1
+        },
+        "Régis Gurtner": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mathieu Gorgelin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Robin Risser": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ruben Aguilar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nidal Čelik": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samson Baidoo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matthieu Udol": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jean-Clair Todibo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Saud Abdulhamid": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jonathan Gradit": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ismaëlo Ganiou": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Souleymane Sagnan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kyllian Antonio": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andrija Bulatović": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Amadou Haidara": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Florian Sotoca": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Abdallah Sima": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Real Betis": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52265--real-betis/squad/",
       "players": [
         "Troy Parrott",
         "Fran García",
+        "Antony",
         "Juan Camilo Hernández",
         "Abdessamad Ezzalzouli",
-        "Antony"
+        "Álvaro Vallés",
+        "Diego Conde",
+        "Héctor Bellerín",
+        "Diego Llorente",
+        "Natan",
+        "Marc Bartra",
+        "Ángel Ortiz",
+        "Valentín Gómez",
+        "Junior Firpo",
+        "Facundo Bernal",
+        "Pablo Fornals",
+        "Iker Losada",
+        "Álvaro Fidalgo",
+        "Rodrigo Riquelme",
+        "Nelson Deossa",
+        "Giovani Lo Celso",
+        "Marc Roca",
+        "Isco",
+        "Dani Ceballos",
+        "Aitor Ruibal"
       ],
       "suggested18": [
         "Troy Parrott",
         "Fran García",
+        "Antony",
         "Juan Camilo Hernández",
         "Abdessamad Ezzalzouli",
-        "Antony"
+        "Álvaro Vallés",
+        "Diego Conde",
+        "Héctor Bellerín",
+        "Diego Llorente",
+        "Natan",
+        "Marc Bartra",
+        "Ángel Ortiz",
+        "Valentín Gómez",
+        "Junior Firpo",
+        "Facundo Bernal",
+        "Pablo Fornals",
+        "Iker Losada",
+        "Álvaro Fidalgo"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Troy Parrott",
-        "Juan Camilo Hernández",
-        "Abdessamad Ezzalzouli",
-        "Fran García",
-        "Antony"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Troy Parrott": {
           "goals": 2,
@@ -4526,6 +6572,10 @@
           "goals": 1,
           "assists": 0
         },
+        "Antony": {
+          "goals": 0,
+          "assists": 1
+        },
         "Juan Camilo Hernández": {
           "goals": 0,
           "assists": 1
@@ -4534,11 +6584,88 @@
           "goals": 0,
           "assists": 1
         },
-        "Antony": {
+        "Álvaro Vallés": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Diego Conde": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Héctor Bellerín": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Diego Llorente": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Natan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marc Bartra": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ángel Ortiz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Valentín Gómez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Junior Firpo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Facundo Bernal": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Pablo Fornals": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Iker Losada": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Álvaro Fidalgo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rodrigo Riquelme": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nelson Deossa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Giovani Lo Celso": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marc Roca": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Isco": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dani Ceballos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Aitor Ruibal": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Real Madrid": {
       "status": "club-source",
@@ -4703,41 +6830,68 @@
       }
     },
     "Sabah FK": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/2609356/squad/",
       "players": [
         "Patrik Orphe Mboma",
+        "Aden McCarthy",
         "Khaïem Parris",
         "Joy-Lance Mickels",
-        "Aden McCarthy",
-        "Ivan Lepinjica",
         "Tymoteusz Puchacz",
-        "Umarali Rakhmonaliyev"
+        "Umarali Rakhmonaliyev",
+        "Ivan Lepinjica",
+        "Amin Ramazanov",
+        "Stas Pokatilov",
+        "Steve Solvet",
+        "Rahman Dashdamirov",
+        "Tellur Mutallimov",
+        "Erivaldo Almeida",
+        "Akim Zedadka",
+        "Abdulakh Khaibulaev",
+        "Khayal Aliyev",
+        "Aleksey Isaev",
+        "Rauf Rustamli",
+        "Du Queiroz",
+        "Rodrigo Fernandes",
+        "Jafar Mukhtarov",
+        "Christian Nwachukwu",
+        "Veljko Simić",
+        "Xander Severina",
+        "Orphé Mbina"
       ],
       "suggested18": [
         "Patrik Orphe Mboma",
+        "Aden McCarthy",
         "Khaïem Parris",
         "Joy-Lance Mickels",
-        "Aden McCarthy",
-        "Ivan Lepinjica",
         "Tymoteusz Puchacz",
-        "Umarali Rakhmonaliyev"
+        "Umarali Rakhmonaliyev",
+        "Ivan Lepinjica",
+        "Amin Ramazanov",
+        "Stas Pokatilov",
+        "Steve Solvet",
+        "Rahman Dashdamirov",
+        "Tellur Mutallimov",
+        "Erivaldo Almeida",
+        "Akim Zedadka",
+        "Abdulakh Khaibulaev",
+        "Khayal Aliyev",
+        "Aleksey Isaev",
+        "Rauf Rustamli"
       ],
-      "sourceType": "simulation-history",
+      "sourceType": "uefa",
       "archiveOnly": [
-        "Khaïem Parris",
-        "Ivan Lepinjica",
-        "Joy-Lance Mickels",
-        "Patrik Orphe Mboma",
-        "Aden McCarthy",
-        "Tymoteusz Puchacz",
-        "Umarali Rakhmonaliyev"
+        "Patrik Orphe Mboma"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Patrik Orphe Mboma": {
           "goals": 1,
           "assists": 1
+        },
+        "Aden McCarthy": {
+          "goals": 1,
+          "assists": 0
         },
         "Khaïem Parris": {
           "goals": 1,
@@ -4747,14 +6901,6 @@
           "goals": 1,
           "assists": 0
         },
-        "Aden McCarthy": {
-          "goals": 1,
-          "assists": 0
-        },
-        "Ivan Lepinjica": {
-          "goals": 0,
-          "assists": 1
-        },
         "Tymoteusz Puchacz": {
           "goals": 0,
           "assists": 1
@@ -4762,8 +6908,85 @@
         "Umarali Rakhmonaliyev": {
           "goals": 0,
           "assists": 1
+        },
+        "Ivan Lepinjica": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Amin Ramazanov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Stas Pokatilov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Steve Solvet": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rahman Dashdamirov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tellur Mutallimov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Erivaldo Almeida": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Akim Zedadka": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Abdulakh Khaibulaev": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Khayal Aliyev": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Aleksey Isaev": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rauf Rustamli": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Du Queiroz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rodrigo Fernandes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jafar Mukhtarov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Christian Nwachukwu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Veljko Simić": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Xander Severina": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Orphé Mbina": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Samsunspor": {
       "status": "club-source",
@@ -4933,28 +7156,60 @@
       }
     },
     "Shakhtar Donetsk": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52707--shakhtar-donetsk/squad/",
       "players": [
         "Kauã Elias",
         "Alisson Santana",
+        "Pedro Henrique",
         "Oleh Ocheretko",
-        "Pedro Henrique"
+        "Kiril Fesiun",
+        "Dmytro Riznyk",
+        "Marlon Santos",
+        "Valeriy Bondar",
+        "Irakli Azarov",
+        "Vinícius Tobías",
+        "Alaa Ghram",
+        "Oleksandr Karavaiev",
+        "Mykola Matviyenko",
+        "Marlon Gomes",
+        "Dmytro Kryskiv",
+        "Newertton",
+        "Isaque",
+        "Viktor Tsukanov",
+        "Gabriel Carvalho",
+        "Yehor Nazaryna",
+        "Lucas Ferreira",
+        "Prosper Obah",
+        "Ryan Roberto",
+        "Gleiker Mendoza",
+        "Bruninho",
+        "Lassina Traoré",
+        "Luca Meirelles"
       ],
       "suggested18": [
         "Kauã Elias",
         "Alisson Santana",
+        "Pedro Henrique",
         "Oleh Ocheretko",
-        "Pedro Henrique"
+        "Kiril Fesiun",
+        "Dmytro Riznyk",
+        "Marlon Santos",
+        "Valeriy Bondar",
+        "Irakli Azarov",
+        "Vinícius Tobías",
+        "Alaa Ghram",
+        "Oleksandr Karavaiev",
+        "Mykola Matviyenko",
+        "Marlon Gomes",
+        "Dmytro Kryskiv",
+        "Newertton",
+        "Isaque",
+        "Viktor Tsukanov"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Alisson Santana",
-        "Oleh Ocheretko",
-        "Kauã Elias",
-        "Pedro Henrique"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Kauã Elias": {
           "goals": 1,
@@ -4964,54 +7219,169 @@
           "goals": 2,
           "assists": 1
         },
+        "Pedro Henrique": {
+          "goals": 1,
+          "assists": 0
+        },
         "Oleh Ocheretko": {
           "goals": 1,
           "assists": 0
         },
-        "Pedro Henrique": {
-          "goals": 1,
+        "Kiril Fesiun": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dmytro Riznyk": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marlon Santos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Valeriy Bondar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Irakli Azarov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Vinícius Tobías": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alaa Ghram": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Oleksandr Karavaiev": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mykola Matviyenko": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marlon Gomes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dmytro Kryskiv": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Newertton": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Isaque": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Viktor Tsukanov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gabriel Carvalho": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yehor Nazaryna": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lucas Ferreira": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Prosper Obah": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ryan Roberto": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gleiker Mendoza": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bruninho": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lassina Traoré": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Luca Meirelles": {
+          "goals": 0,
           "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Slavia Prag": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52498/squad/",
       "players": [
         "Mojmír Chytil",
         "Wiktor Nowak",
         "Danijel Šturm",
-        "Emmanuel Dennis",
         "Mubarak Suleiman",
-        "Oscar Kubrak (?)",
+        "Emmanuel Dennis",
+        "Emmanuel Ayaosi",
         "Michal Sadílek",
+        "Oscar Kubrak (?)",
         "Samuel K. (?)",
-        "Emmanuel Ayaosi"
+        "Nazar Domchak",
+        "Jakub Markovič",
+        "Štěpán Chaloupek",
+        "Tomáš Holeš",
+        "David Zima",
+        "Ange N'Guessan",
+        "Tomáš Vlček",
+        "Mikuláš Konečný",
+        "Oskar Kubiak",
+        "Samuel Isife",
+        "David Moses",
+        "Lukáš Provod",
+        "Toumani Diakité",
+        "Ivan Schranz",
+        "Pavel Kačor",
+        "David Jurásek",
+        "Eliáš Piták",
+        "Adonija Ouanda",
+        "Tomáš Chorý"
       ],
       "suggested18": [
         "Mojmír Chytil",
         "Wiktor Nowak",
         "Danijel Šturm",
-        "Emmanuel Dennis",
         "Mubarak Suleiman",
-        "Oscar Kubrak (?)",
+        "Emmanuel Dennis",
+        "Emmanuel Ayaosi",
         "Michal Sadílek",
+        "Oscar Kubrak (?)",
         "Samuel K. (?)",
-        "Emmanuel Ayaosi"
+        "Nazar Domchak",
+        "Jakub Markovič",
+        "Štěpán Chaloupek",
+        "Tomáš Holeš",
+        "David Zima",
+        "Ange N'Guessan",
+        "Tomáš Vlček",
+        "Mikuláš Konečný",
+        "Oskar Kubiak"
       ],
-      "sourceType": "simulation-history",
+      "sourceType": "uefa",
       "archiveOnly": [
-        "Mojmír Chytil",
-        "Danijel Šturm",
         "Oscar Kubrak (?)",
         "Emmanuel Dennis",
-        "Michal Sadílek",
-        "Samuel K. (?)",
-        "Wiktor Nowak",
-        "Mubarak Suleiman",
-        "Emmanuel Ayaosi"
+        "Samuel K. (?)"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Mojmír Chytil": {
           "goals": 3,
@@ -5025,15 +7395,15 @@
           "goals": 1,
           "assists": 2
         },
-        "Emmanuel Dennis": {
-          "goals": 1,
-          "assists": 0
-        },
         "Mubarak Suleiman": {
           "goals": 1,
           "assists": 0
         },
-        "Oscar Kubrak (?)": {
+        "Emmanuel Dennis": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Emmanuel Ayaosi": {
           "goals": 0,
           "assists": 1
         },
@@ -5041,33 +7411,145 @@
           "goals": 0,
           "assists": 1
         },
+        "Oscar Kubrak (?)": {
+          "goals": 0,
+          "assists": 1
+        },
         "Samuel K. (?)": {
           "goals": 0,
           "assists": 1
         },
-        "Emmanuel Ayaosi": {
+        "Nazar Domchak": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Jakub Markovič": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Štěpán Chaloupek": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tomáš Holeš": {
+          "goals": 0,
+          "assists": 0
+        },
+        "David Zima": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ange N'Guessan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tomáš Vlček": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mikuláš Konečný": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Oskar Kubiak": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samuel Isife": {
+          "goals": 0,
+          "assists": 0
+        },
+        "David Moses": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lukáš Provod": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Toumani Diakité": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ivan Schranz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Pavel Kačor": {
+          "goals": 0,
+          "assists": 0
+        },
+        "David Jurásek": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Eliáš Piták": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Adonija Ouanda": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tomáš Chorý": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Slovan Bratislava": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52797--slovan-bratislava/squad/",
       "players": [
         "Sulejman Camara",
-        "Tigran Barseghyan"
+        "Tigran Barseghyan",
+        "Aleksandar Popović",
+        "Matúš Macík",
+        "Dominik Takáč",
+        "Samuel Kozlovský",
+        "Kevin Wimmer",
+        "Kenan Bajrić",
+        "Svetozar Marković",
+        "César Blackman",
+        "Sahmkou Camara",
+        "Sandro Cruz",
+        "Peter Pokorný",
+        "Rahim Ibrahim",
+        "Artur Gajdoš",
+        "Cristian Martínez",
+        "Danylo Ihnatenko",
+        "Daiki Matsuoka",
+        "Nino Marcelli",
+        "Roman Čerepkai",
+        "Alasana Yirajang",
+        "Alexej Maroš",
+        "Adam Griger",
+        "Andraž Šporar"
       ],
       "suggested18": [
         "Sulejman Camara",
-        "Tigran Barseghyan"
+        "Tigran Barseghyan",
+        "Aleksandar Popović",
+        "Matúš Macík",
+        "Dominik Takáč",
+        "Samuel Kozlovský",
+        "Kevin Wimmer",
+        "Kenan Bajrić",
+        "Svetozar Marković",
+        "César Blackman",
+        "Sahmkou Camara",
+        "Sandro Cruz",
+        "Peter Pokorný",
+        "Rahim Ibrahim",
+        "Artur Gajdoš",
+        "Cristian Martínez",
+        "Danylo Ihnatenko",
+        "Daiki Matsuoka"
       ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Sulejman Camara",
-        "Tigran Barseghyan"
-      ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Sulejman Camara": {
           "goals": 1,
@@ -5076,54 +7558,161 @@
         "Tigran Barseghyan": {
           "goals": 0,
           "assists": 1
+        },
+        "Aleksandar Popović": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matúš Macík": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dominik Takáč": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samuel Kozlovský": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kevin Wimmer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kenan Bajrić": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Svetozar Marković": {
+          "goals": 0,
+          "assists": 0
+        },
+        "César Blackman": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sahmkou Camara": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sandro Cruz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Peter Pokorný": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rahim Ibrahim": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Artur Gajdoš": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cristian Martínez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Danylo Ihnatenko": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Daiki Matsuoka": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nino Marcelli": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Roman Čerepkai": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alasana Yirajang": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alexej Maroš": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Adam Griger": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andraž Šporar": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Sporting CP": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
       "players": [
         "Luis Suárez",
-        "Nestory Irankunda",
         "Geny Catamo",
+        "Nestory Irankunda",
         "Rodrigo Salazar",
         "Doumbia",
-        "Jesse Derry",
+        "J. Simões",
         "Fotis Ioannidis",
-        "J. Simões"
+        "Jesse Derry",
+        "Rui Silva",
+        "Kaique Pereira",
+        "Diego Callai",
+        "Sergi Altimira",
+        "Zeno Debast",
+        "Giorgos Vagiannidis",
+        "Moncef Zekri",
+        "Iván Fresneda",
+        "Gonçalo Inácio",
+        "Ibrahima Ba",
+        "Eduardo Quaresma",
+        "Silas Andersen",
+        "Maximiliano Araújo",
+        "Pedro Lima",
+        "Samuel Justo",
+        "Nuno Santos",
+        "Luis Guilherme"
       ],
       "suggested18": [
         "Luis Suárez",
-        "Nestory Irankunda",
         "Geny Catamo",
+        "Nestory Irankunda",
         "Rodrigo Salazar",
         "Doumbia",
-        "Jesse Derry",
+        "J. Simões",
         "Fotis Ioannidis",
-        "J. Simões"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Rodrigo Salazar",
         "Jesse Derry",
-        "Luis Suárez",
-        "Nestory Irankunda",
-        "Geny Catamo",
-        "Fotis Ioannidis",
-        "Doumbia",
-        "J. Simões"
+        "Rui Silva",
+        "Kaique Pereira",
+        "Diego Callai",
+        "Sergi Altimira",
+        "Zeno Debast",
+        "Giorgos Vagiannidis",
+        "Moncef Zekri",
+        "Iván Fresneda",
+        "Gonçalo Inácio",
+        "Ibrahima Ba"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Luis Suárez": {
           "goals": 4,
           "assists": 1
         },
-        "Nestory Irankunda": {
+        "Geny Catamo": {
           "goals": 1,
           "assists": 2
         },
-        "Geny Catamo": {
+        "Nestory Irankunda": {
           "goals": 1,
           "assists": 2
         },
@@ -5135,7 +7724,7 @@
           "goals": 1,
           "assists": 0
         },
-        "Jesse Derry": {
+        "J. Simões": {
           "goals": 0,
           "assists": 1
         },
@@ -5143,11 +7732,80 @@
           "goals": 0,
           "assists": 1
         },
-        "J. Simões": {
+        "Jesse Derry": {
           "goals": 0,
           "assists": 1
+        },
+        "Rui Silva": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kaique Pereira": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Diego Callai": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sergi Altimira": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Zeno Debast": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Giorgos Vagiannidis": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Moncef Zekri": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Iván Fresneda": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gonçalo Inácio": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ibrahima Ba": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Eduardo Quaresma": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Silas Andersen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Maximiliano Araújo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Pedro Lima": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samuel Justo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nuno Santos": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Luis Guilherme": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Trabzonspor": {
       "status": "club-source",
@@ -5332,58 +7990,194 @@
       }
     },
     "VfB Stuttgart": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/50107--stuttgart/squad/",
       "players": [
-        "Deniz Undav",
         "Ermedin Demirović",
+        "Deniz Undav",
+        "Lorenz Assignon",
         "Angelo Stiller",
-        "Lorenz Assignon"
+        "Fabian Bredlow",
+        "Marius Funk",
+        "Dennis Seimen",
+        "Ameen Al-Dakhil",
+        "Ramon Hendriks",
+        "Josha Vagnoman",
+        "Maximilian Mittelstädt",
+        "Luca Jaquez",
+        "Jeff Chabot",
+        "Alexander Groiß",
+        "Dominik Nothnagel",
+        "Chris Führich",
+        "Bilal El Khannouss",
+        "Atakan Karazor",
+        "Grischa Prömel",
+        "Nikolas Nartey",
+        "Finn Jeltsch",
+        "Leo Sauer",
+        "Tiago Tomás",
+        "Dženan Pejčinović",
+        "Jamie Leweling"
       ],
       "suggested18": [
-        "Deniz Undav",
         "Ermedin Demirović",
-        "Angelo Stiller",
-        "Lorenz Assignon"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
         "Deniz Undav",
+        "Lorenz Assignon",
         "Angelo Stiller",
-        "Ermedin Demirović",
-        "Lorenz Assignon"
+        "Fabian Bredlow",
+        "Marius Funk",
+        "Dennis Seimen",
+        "Ameen Al-Dakhil",
+        "Ramon Hendriks",
+        "Josha Vagnoman",
+        "Maximilian Mittelstädt",
+        "Luca Jaquez",
+        "Jeff Chabot",
+        "Alexander Groiß",
+        "Dominik Nothnagel",
+        "Chris Führich",
+        "Bilal El Khannouss",
+        "Atakan Karazor"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
+        "Ermedin Demirović": {
+          "goals": 1,
+          "assists": 0
+        },
         "Deniz Undav": {
           "goals": 1,
           "assists": 0
         },
-        "Ermedin Demirović": {
-          "goals": 1,
-          "assists": 0
+        "Lorenz Assignon": {
+          "goals": 0,
+          "assists": 1
         },
         "Angelo Stiller": {
           "goals": 0,
           "assists": 1
         },
-        "Lorenz Assignon": {
+        "Fabian Bredlow": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Marius Funk": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dennis Seimen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ameen Al-Dakhil": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ramon Hendriks": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Josha Vagnoman": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Maximilian Mittelstädt": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Luca Jaquez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jeff Chabot": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alexander Groiß": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dominik Nothnagel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Chris Führich": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bilal El Khannouss": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Atakan Karazor": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Grischa Prömel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nikolas Nartey": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Finn Jeltsch": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Leo Sauer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tiago Tomás": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dženan Pejčinović": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jamie Leweling": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Viking FK": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/52319/squad/",
       "players": [
         "Erik Botheim",
         "Peter Christiansen",
         "Zlatko Tripić",
         "Henrik Bjørdal",
         "Henrik Falchener",
+        "Kristoffer Haugen",
         "Moi",
-        "Kristoffer Haugen"
+        "Arild Østbø",
+        "Erlend Jacobsen",
+        "Ľubomír Belko",
+        "Herman Haugen",
+        "Viljar Vevatne",
+        "Martin Ove Roseth",
+        "Henrik Heggheim",
+        "Gianni Stensness",
+        "Essiën Bassey",
+        "Sondre Bjørshol",
+        "Anders Baertelsen",
+        "Vetle Auklend",
+        "Jesper Daland",
+        "Kristoffer Askildsen",
+        "Joe Bell",
+        "Amin Cosic",
+        "Jakob Hansen",
+        "Nick D'Agostino",
+        "Romano Postema",
+        "Veton Berisha",
+        "Simen Kvia-Egeskog"
       ],
       "suggested18": [
         "Erik Botheim",
@@ -5391,20 +8185,23 @@
         "Zlatko Tripić",
         "Henrik Bjørdal",
         "Henrik Falchener",
-        "Moi",
-        "Kristoffer Haugen"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
-        "Peter Christiansen",
-        "Henrik Bjørdal",
-        "Erik Botheim",
-        "Zlatko Tripić",
-        "Moi",
         "Kristoffer Haugen",
-        "Henrik Falchener"
+        "Moi",
+        "Arild Østbø",
+        "Erlend Jacobsen",
+        "Ľubomír Belko",
+        "Herman Haugen",
+        "Viljar Vevatne",
+        "Martin Ove Roseth",
+        "Henrik Heggheim",
+        "Gianni Stensness",
+        "Essiën Bassey",
+        "Sondre Bjørshol",
+        "Anders Baertelsen"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Erik Botheim": {
           "goals": 5,
@@ -5426,36 +8223,154 @@
           "goals": 1,
           "assists": 0
         },
+        "Kristoffer Haugen": {
+          "goals": 0,
+          "assists": 1
+        },
         "Moi": {
           "goals": 0,
           "assists": 1
         },
-        "Kristoffer Haugen": {
+        "Arild Østbø": {
           "goals": 0,
-          "assists": 1
+          "assists": 0
+        },
+        "Erlend Jacobsen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ľubomír Belko": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Herman Haugen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Viljar Vevatne": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Martin Ove Roseth": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Henrik Heggheim": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gianni Stensness": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Essiën Bassey": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sondre Bjørshol": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Anders Baertelsen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Vetle Auklend": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jesper Daland": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kristoffer Askildsen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Joe Bell": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Amin Cosic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jakob Hansen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nick D'Agostino": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Romano Postema": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Veton Berisha": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Simen Kvia-Egeskog": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     },
     "Villarreal": {
-      "status": "pending",
-      "source": null,
+      "status": "club-source",
+      "source": "https://www.uefa.com/uefachampionsleague/clubs/70691/squad/",
       "players": [
         "Georges Mikautadze",
         "Gerard Moreno",
-        "Tani Oluwaseyi"
+        "Tani Oluwaseyi",
+        "Luiz Júnior",
+        "Rubén Gómez",
+        "Péter Gulácsi",
+        "Logan Costa",
+        "Alex Freeman",
+        "Pau Navarro",
+        "Juan Foyth",
+        "Renato Veiga",
+        "Santiago Mouriño",
+        "Carlos Romero",
+        "Sergi Cardona",
+        "Diatta Alassane",
+        "Alberto Moleiro",
+        "Santi Comesaña",
+        "Carlos Macià",
+        "Pape Gueye",
+        "Nizar El Jmili",
+        "Cheikh Thiam",
+        "Ilias Akhomach",
+        "Tajon Buchanan",
+        "Nicolas Pépé",
+        "Ayoze Pérez"
       ],
       "suggested18": [
         "Georges Mikautadze",
         "Gerard Moreno",
-        "Tani Oluwaseyi"
-      ],
-      "sourceType": "simulation-history",
-      "archiveOnly": [
         "Tani Oluwaseyi",
-        "Georges Mikautadze",
-        "Gerard Moreno"
+        "Luiz Júnior",
+        "Rubén Gómez",
+        "Péter Gulácsi",
+        "Logan Costa",
+        "Alex Freeman",
+        "Pau Navarro",
+        "Juan Foyth",
+        "Renato Veiga",
+        "Santiago Mouriño",
+        "Carlos Romero",
+        "Sergi Cardona",
+        "Diatta Alassane",
+        "Alberto Moleiro",
+        "Santi Comesaña",
+        "Carlos Macià"
       ],
-      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "uefa",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions); goals as tiebreaker; UEFA registered pool plus historical simulation names; source type recorded separately.",
       "contributions": {
         "Georges Mikautadze": {
           "goals": 2,
@@ -5468,8 +8383,97 @@
         "Tani Oluwaseyi": {
           "goals": 1,
           "assists": 0
+        },
+        "Luiz Júnior": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rubén Gómez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Péter Gulácsi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Logan Costa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alex Freeman": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Pau Navarro": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Juan Foyth": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Renato Veiga": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Santiago Mouriño": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Carlos Romero": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sergi Cardona": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Diatta Alassane": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alberto Moleiro": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Santi Comesaña": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Carlos Macià": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Pape Gueye": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nizar El Jmili": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cheikh Thiam": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ilias Akhomach": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tajon Buchanan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nicolas Pépé": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ayoze Pérez": {
+          "goals": 0,
+          "assists": 0
         }
-      }
+      },
+      "sourceChecked": "2026-11-30"
     }
   }
 }

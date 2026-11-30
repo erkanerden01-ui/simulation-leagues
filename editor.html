@@ -12,7 +12,7 @@ function buildContribution(){contribution={};for(const l of Object.values(D.leag
 const playerStat=(t,p)=>contribution[t]?.[p]||{goals:0,assists:0};
 function sortedPlayers(t,list){const stable=new Map(roster(t).players.map((p,i)=>[p,i]));return list.slice().sort((a,b)=>{const x=playerStat(t,a),y=playerStat(t,b);return y.goals+y.assists-x.goals-x.assists||y.goals-x.goals||(stable.get(a)??999)-(stable.get(b)??999)||a.localeCompare(b,"tr")})}
 function playerLabel(t,p){const s=playerStat(t,p);return p+" · "+s.goals+" G / "+s.assists+" A"}
-function sourceLabel(r){return r.sourceType==="club"?"Kulüp kaynağı":r.sourceType==="federation-reported"?"TFF listesi (haber aktarımı)":r.sourceType==="secondary"?"Kadro kaynağı":"Simülasyon arşivi"}
+function sourceLabel(r){return r.sourceType==="uefa"?"UEFA kadrosu":r.sourceType==="club"?"Kulüp kaynağı":r.sourceType==="federation-reported"?"TFF listesi (haber aktarımı)":r.sourceType==="secondary"?"Kadro kaynağı":"Simülasyon arşivi"}
 const goals=()=>current?drafts[current.id]||[]:[];
 const score=()=>[goals().filter(e=>e.side==="home").length,goals().filter(e=>e.side==="away").length];
 const ready=()=>current&&[current.home,current.away].every(t=>roster(t).status==="club-source"&&(selected[t]||[]).length===18);
