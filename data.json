@@ -5615,8 +5615,103 @@
           "week": 13,
           "home": "Çaykur Rizespor",
           "away": "Kasımpaşa",
-          "status": "scheduled",
-          "videoId": "lFHUxjl8icg"
+          "status": "finished",
+          "videoId": "lFHUxjl8icg",
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "playerStats": [
+            {
+              "team": "Kasımpaşa",
+              "player": "Adrian Benedyczak",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Kasımpaşa",
+              "player": "Haris Hajradinović",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Çaykur Rizespor",
+              "player": "Ibrahim Olawoyin",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Çaykur Rizespor",
+              "player": "Adedire Mebude",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Kasımpaşa",
+              "scorerTeam": "Kasımpaşa",
+              "scorer": "Adrian Benedyczak",
+              "assist": "Haris Hajradinović",
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "Çaykur Rizespor",
+              "scorerTeam": "Çaykur Rizespor",
+              "scorer": "Ibrahim Olawoyin",
+              "assist": "Adedire Mebude",
+              "type": "Normal",
+              "score": "1-1"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 2,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Çaykur Rizespor": [
+              "Ibrahim Olawoyin",
+              "Adedire Mebude",
+              "Ali Sowe",
+              "Ahmed Kutucu",
+              "Qazim Laçi",
+              "Emrecan Bulut",
+              "V. Mihăilă",
+              "Moussa Diakité",
+              "T. Şahin",
+              "Iustin Doicaru",
+              "Attila Mocsi",
+              "Can Bozdoğan",
+              "Dal Varesanovic",
+              "Efe Doğan",
+              "Emirhan Yılmaz",
+              "Gennaro Borrelli",
+              "Khusniddin Alikulov",
+              "Mithat Pala"
+            ],
+            "Kasımpaşa": [
+              "Adrian Benedyczak",
+              "Haris Hajradinović",
+              "Jesurun Rak-Sakyi",
+              "Ali Yavuz Kol",
+              "Güven Yalçın",
+              "Rafferty",
+              "Andreas Gianniotis",
+              "Claudio Winck",
+              "Adam Arous",
+              "Jakob Jessen",
+              "Atakan Müjde",
+              "Thiemoko Diarra",
+              "Mortadha Ben Ouanes",
+              "Kevin Mouanga",
+              "Andri Baldursson",
+              "Ömer Bayram",
+              "Kamil Ahmet Çörekçi",
+              "Sinan Alkaş"
+            ]
+          },
+          "recordedAt": "2026-11-30T13:12:45.246Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-13-2",
@@ -7208,9 +7303,9 @@
         {
           "team": "Kasımpaşa",
           "player": "Adrian Benedyczak",
-          "goals": 10,
+          "goals": 11,
           "assists": 2,
-          "count": 10
+          "count": 11
         },
         {
           "team": "Çaykur Rizespor",
@@ -7682,6 +7777,13 @@
           "count": 1
         },
         {
+          "team": "Çaykur Rizespor",
+          "player": "Ibrahim Olawoyin",
+          "goals": 1,
+          "assists": 2,
+          "count": 1
+        },
+        {
           "team": "Göztepe",
           "player": "Alexis Antunes",
           "goals": 1,
@@ -7801,15 +7903,15 @@
           "count": 1
         },
         {
-          "team": "Gaziantep FK",
-          "player": "Abena",
+          "team": "Çaykur Rizespor",
+          "player": "Adedire Mebude",
           "goals": 1,
-          "assists": 0,
+          "assists": 1,
           "count": 1
         },
         {
-          "team": "Çaykur Rizespor",
-          "player": "Adedire Mebude",
+          "team": "Gaziantep FK",
+          "player": "Abena",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -8182,8 +8284,15 @@
         },
         {
           "team": "Kasımpaşa",
+          "player": "Haris Hajradinović",
+          "goals": 0,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Kasımpaşa",
           "player": "Adrian Benedyczak",
-          "goals": 10,
+          "goals": 11,
           "assists": 2,
           "count": 2
         },
@@ -8272,6 +8381,13 @@
           "count": 2
         },
         {
+          "team": "Çaykur Rizespor",
+          "player": "Ibrahim Olawoyin",
+          "goals": 1,
+          "assists": 2,
+          "count": 2
+        },
+        {
           "team": "Eyüpspor",
           "player": "Charles Raux-Yao",
           "goals": 0,
@@ -8302,20 +8418,6 @@
         {
           "team": "Kasımpaşa",
           "player": "Güven Yalçın",
-          "goals": 0,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Kasımpaşa",
-          "player": "Haris Hajradinović",
-          "goals": 0,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Çaykur Rizespor",
-          "player": "Ibrahim Olawoyin",
           "goals": 0,
           "assists": 2,
           "count": 2
@@ -8575,6 +8677,13 @@
         {
           "team": "Samsunspor",
           "player": "Tanguy Coulibaly",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Çaykur Rizespor",
+          "player": "Adedire Mebude",
           "goals": 1,
           "assists": 1,
           "count": 1
@@ -8840,7 +8949,7 @@
         "10": 23,
         "11": 36,
         "12": 37,
-        "13": 5
+        "13": 7
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -8906,9 +9015,9 @@
           "assists": 37
         },
         "13": {
-          "matches": 2,
-          "goals": 5,
-          "assists": 5
+          "matches": 3,
+          "goals": 7,
+          "assists": 7
         }
       },
       "source": {
