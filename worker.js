@@ -12,8 +12,8 @@ function applyResult(data,rosters,input,recordedAt){
  const snapshots={};
  for(const t of [m.home,m.away]){
    const r=rosters.teams[t],s=input.rosterSnapshots?.[t];
-   check(r?.status==="club-source"&&Array.isArray(s)&&s.length===18&&new Set(s).size===18&&s.every(p=>typeof p==="string"&&r.players.includes(p)),"Geçerli 18 kişilik kadro gerekli: "+t);
-   snapshots[t]=s.slice();
+   check(r?.status==="club-source"&&Array.isArray(s)&&s.length>0&&new Set(s).size===s.length&&s.every(p=>typeof p==="string"&&r.players.includes(p)),"Geçerli takım kadrosu gerekli: "+t);
+   snapshots[t]=r.players.slice();
  }
  check(Array.isArray(input.goalEvents)&&input.goalEvents.length<=100,"Geçersiz gol listesi.");
  let homeGoals=0,awayGoals=0,ownGoals=0,assists=0;
@@ -70,11 +70,11 @@ export default {async fetch(req,env){
    check(req.headers.get("Origin")===ORIGIN,"Erişim reddedildi.",403);
    if(req.method==="OPTIONS")return new Response(null,{status:204,headers:cors});
    const path=new URL(req.url).pathname;
-   check(req.method==="POST"&&["/check","/submit"].includes(path),"Bulunamadı.",404);
+   check(req.method==="POST"&&["/check","/submit","/roster"].includes(path),"Bulunamadı.",404);
    check(env.GITHUB_TOKEN&&env.EDITOR_KEY,"Servis henüz yapılandırılmadı.",503);
    check(await equalKey(req.headers.get("Authorization")?.replace(/^Bearer /,""),env.EDITOR_KEY),"Bağlantı geçersiz veya iptal edilmiş.",401);
    const branch=await gh(env,"/git/ref/heads/"+BRANCH),head=branch.object.sha;
-   if(path==="/check")return json({ok:true});
+   if(path==="/check")return json({ok:true,fullRoster:true});
    check(Number(req.headers.get("Content-Length")||0)<=65536,"İstek çok büyük.",413);
    const raw=await req.text();check(raw.length<=65536,"İstek çok büyük.",413);
    let input;try{input=JSON.parse(raw)}catch{throw new Problem(400,"Geçersiz kayıt.")}
@@ -85,6 +85,19 @@ export default {async fetch(req,env){
      gh(env,"/git/commits/"+head)
    ]);
    const data=JSON.parse(dataText),rosters=JSON.parse(rosterText);
+   if(path==="/roster"){
+     const team=input?.team,player=typeof input?.player==="string"?input.player.normalize("NFC").trim().replace(/\s+/g," "):"";
+     check(typeof team==="string"&&Object.hasOwn(rosters.teams,team),"Geçersiz takım.");
+     check(player.length>=2&&player.length<=100&&/^[\p{L}\p{M}\p{N} .’'()\-]+$/u.test(player),"Geçerli oyuncu adı girin.");
+     const roster=rosters.teams[team],normalize=s=>s.normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/ı/g,"i").replace(/[^\p{L}\p{N}]/gu,"");
+     check(!roster.players.some(p=>normalize(p)===normalize(player)),"Oyuncu zaten kadroda.");
+     roster.players.push(player);
+     roster.editorAdded=[...(roster.editorAdded||[]),{player,recordedAt:new Date().toISOString(),source:"FC 27 match editor"}];
+     const tree=await gh(env,"/git/trees","POST",{base_tree:commit.tree.sha,tree:[{path:"rosters.json",mode:"100644",type:"blob",content:JSON.stringify(rosters,null,2)+"\n"}]});
+     const saved=await gh(env,"/git/commits","POST",{message:"Add simulation roster player: "+team+" / "+player,tree:tree.sha,parents:[head]});
+     await gh(env,"/git/refs/heads/"+BRANCH,"PATCH",{sha:saved.sha,force:false});
+     return json({ok:true,roster,commit:saved.sha});
+   }
    const m=applyResult(data,rosters,input,new Date().toISOString());
    const next=JSON.stringify(data,null,2)+"\n";
    const pattern=/<script id="data" type="application\/json">[\s\S]*?<\/script>/;
