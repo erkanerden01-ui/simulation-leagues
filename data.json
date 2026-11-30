@@ -14478,8 +14478,125 @@
           "week": 5,
           "home": "PSG",
           "away": "AS Roma",
-          "status": "unverified",
-          "videoId": "veWk4-UbQv0"
+          "status": "finished",
+          "videoId": "veWk4-UbQv0",
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "playerStats": [
+            {
+              "team": "PSG",
+              "player": "Ferran Torres",
+              "goals": 2,
+              "assists": 2
+            },
+            {
+              "team": "PSG",
+              "player": "Senny Mayulu",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "PSG",
+              "player": "Ousmane Dembélé",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "PSG",
+              "player": "Maghnes Akliouche",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "PSG",
+              "player": "Nuno Mendes",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "PSG",
+              "scorerTeam": "PSG",
+              "scorer": "Ferran Torres",
+              "assist": "Senny Mayulu",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "PSG",
+              "scorerTeam": "PSG",
+              "scorer": "Ousmane Dembélé",
+              "assist": "Ferran Torres",
+              "type": "Normal",
+              "score": "2-0"
+            },
+            {
+              "team": "PSG",
+              "scorerTeam": "PSG",
+              "scorer": "Ferran Torres",
+              "assist": "Maghnes Akliouche",
+              "type": "Normal",
+              "score": "3-0"
+            },
+            {
+              "team": "PSG",
+              "scorerTeam": "PSG",
+              "scorer": "Nuno Mendes",
+              "assist": "Ferran Torres",
+              "type": "Normal",
+              "score": "4-0"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 4,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "PSG": [
+              "Ferran Torres",
+              "Senny Mayulu",
+              "Ousmane Dembélé",
+              "Maghnes Akliouche",
+              "Nuno Mendes",
+              "João Neves",
+              "Khvicha Kvaratskhelia",
+              "Désiré Doué",
+              "Dro Fernández",
+              "Fabián Ruiz",
+              "Achraf Hakimi",
+              "Warren Zaïre-Emery",
+              "Lucas Chevalier",
+              "Matvei Safonov",
+              "Alessandro Longoni",
+              "Lucas Beraldo",
+              "Marquinhos",
+              "Illia Zabarnyi"
+            ],
+            "AS Roma": [
+              "Donyell Malen",
+              "Matías Soulé",
+              "Wesley",
+              "Nahuel Molina",
+              "Mario Hermoso",
+              "Manu Koné",
+              "Niccolò Pisilli",
+              "Evan N'Dicka",
+              "Daniele Ghilardi",
+              "Lorenzo Pellegrini",
+              "Paulo Dybala",
+              "Pierluigi Gollini",
+              "Mile Svilar",
+              "Giorgio De Marzi",
+              "Devyne Rensch",
+              "Konstantinos Koulierakis",
+              "Gianluca Mancini",
+              "Leonardo Balerdi"
+            ]
+          },
+          "recordedAt": "2026-11-30T12:55:53.081Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "ucl-5-7",
@@ -15151,6 +15268,13 @@
           "count": 5
         },
         {
+          "team": "PSG",
+          "player": "Ferran Torres",
+          "goals": 5,
+          "assists": 2,
+          "count": 5
+        },
+        {
           "team": "Barcelona",
           "player": "Lamine Yamal",
           "goals": 5,
@@ -15207,6 +15331,13 @@
           "count": 4
         },
         {
+          "team": "PSG",
+          "player": "Ousmane Dembélé",
+          "goals": 4,
+          "assists": 3,
+          "count": 4
+        },
+        {
           "team": "Borussia Dortmund",
           "player": "Serhou Guirassy",
           "goals": 4,
@@ -15256,13 +15387,6 @@
           "count": 3
         },
         {
-          "team": "PSG",
-          "player": "Ferran Torres",
-          "goals": 3,
-          "assists": 0,
-          "count": 3
-        },
-        {
           "team": "Atlético Madrid",
           "player": "Giuliano Simeone",
           "goals": 3,
@@ -15288,13 +15412,6 @@
           "player": "Nico Paz",
           "goals": 3,
           "assists": 0,
-          "count": 3
-        },
-        {
-          "team": "PSG",
-          "player": "Ousmane Dembélé",
-          "goals": 3,
-          "assists": 3,
           "count": 3
         },
         {
@@ -15449,6 +15566,13 @@
           "player": "Matheus Cunha",
           "goals": 2,
           "assists": 1,
+          "count": 2
+        },
+        {
+          "team": "PSG",
+          "player": "Nuno Mendes",
+          "goals": 2,
+          "assists": 0,
           "count": 2
         },
         {
@@ -15889,7 +16013,7 @@
           "team": "PSG",
           "player": "Maghnes Akliouche",
           "goals": 1,
-          "assists": 2,
+          "assists": 3,
           "count": 1
         },
         {
@@ -15972,13 +16096,6 @@
         {
           "team": "Arsenal",
           "player": "Noni Madueke",
-          "goals": 1,
-          "assists": 0,
-          "count": 1
-        },
-        {
-          "team": "PSG",
-          "player": "Nuno Mendes",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -16211,8 +16328,15 @@
         },
         {
           "team": "PSG",
+          "player": "Maghnes Akliouche",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "PSG",
           "player": "Ousmane Dembélé",
-          "goals": 3,
+          "goals": 4,
           "assists": 3,
           "count": 3
         },
@@ -16269,6 +16393,13 @@
           "team": "Inter",
           "player": "Federico Dimarco",
           "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "PSG",
+          "player": "Ferran Torres",
+          "goals": 5,
           "assists": 2,
           "count": 2
         },
@@ -16332,13 +16463,6 @@
           "team": "Como",
           "player": "Lucas Da Cunha",
           "goals": 0,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "PSG",
-          "player": "Maghnes Akliouche",
-          "goals": 1,
           "assists": 2,
           "count": 2
         },
@@ -17148,6 +17272,13 @@
           "count": 1
         },
         {
+          "team": "PSG",
+          "player": "Senny Mayulu",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "RC Lens",
           "player": "Skoras",
           "goals": 0,
@@ -17295,9 +17426,9 @@
         },
         {
           "week": 5,
-          "matches": 3,
-          "goals": 4,
-          "assists": 3,
+          "matches": 4,
+          "goals": 8,
+          "assists": 7,
           "penalties": 1,
           "ownGoals": 0
         }
@@ -17321,7 +17452,7 @@
         },
         {
           "week": 5,
-          "assists": 3
+          "assists": 7
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
