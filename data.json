@@ -14394,9 +14394,84 @@
           "week": 5,
           "home": "Lille",
           "away": "Bayern Münih",
-          "status": "unverified",
+          "status": "finished",
           "videoId": "4XOMGwtCJq0",
-          "videoTitle": "Lille - Bayern Münih | FC 27 Şampiyonlar Ligi Simülasyonu | 5. Hafta"
+          "videoTitle": "Lille - Bayern Münih | FC 27 Şampiyonlar Ligi Simülasyonu | 5. Hafta",
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "playerStats": [
+            {
+              "team": "Bayern Münih",
+              "player": "Konrad Laimer",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Bayern Münih",
+              "player": "Lennart Karl",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Bayern Münih",
+              "scorerTeam": "Bayern Münih",
+              "scorer": "Konrad Laimer",
+              "assist": "Lennart Karl",
+              "type": "Normal",
+              "score": "0-1"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 1,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Lille": [
+              "Ayase Ueda",
+              "Gaëtan Perrin",
+              "Berke Özer",
+              "Orlando Gill",
+              "Loun Srdanović",
+              "Nathan Ngoy",
+              "Alexsandro",
+              "Romain Perraud",
+              "Tiago Santos",
+              "Tanguy Nianzou",
+              "Calvin Verdonk",
+              "Isaac Cossier",
+              "Maxima Goffi",
+              "Nabil Bentaleb",
+              "Ethan Mbappé",
+              "Hákon Haraldsson",
+              "Osame Sahraoui",
+              "Maurits Kjærgaard"
+            ],
+            "Bayern Münih": [
+              "Harry Kane",
+              "Nathaniel Brown",
+              "Lennart Karl",
+              "Jamal Musiala",
+              "Michael Olise",
+              "Manuel Neuer",
+              "Jonas Urbig",
+              "Sven Ulreich",
+              "Dayot Upamecano",
+              "Minjae Kim",
+              "Jonathan Tah",
+              "Hiroki Ito",
+              "Sacha Boey",
+              "Josip Stanišić",
+              "Joshua Kimmich",
+              "Tom Bischof",
+              "Alphonso Davies",
+              "Konrad Laimer"
+            ]
+          },
+          "recordedAt": "2026-11-30T12:39:05.276Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "ucl-5-6",
@@ -14886,10 +14961,10 @@
       ],
       "notes": "1–4. haftalar: 72 maç, 253 gol, 210 asist. Kendi kalesine atılan 1 gol oyuncu gol krallığına dahil edilmez. 1–2. hafta gol sırası bilinmiyor. Gol dakikaları kaynakta bulunmuyor. 5. hafta fikstürü kayıtlı, skorlar bekleniyor. Kaynakta doğrulanmamış oyuncu isimleri korunmuştur.",
       "snapshot": null,
-      "snapshotWeek": 4,
+      "snapshotWeek": 5,
       "fullHistory": true,
       "statsComplete": true,
-      "statsWeek": 4,
+      "statsWeek": 5,
       "goals": [
         {
           "team": "Barcelona",
@@ -15620,6 +15695,13 @@
           "count": 1
         },
         {
+          "team": "Bayern Münih",
+          "player": "Konrad Laimer",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
           "team": "Club Brugge",
           "player": "Lee Han-beom",
           "goals": 1,
@@ -15630,7 +15712,7 @@
           "team": "Bayern Münih",
           "player": "Lennart Karl",
           "goals": 1,
-          "assists": 0,
+          "assists": 1,
           "count": 1
         },
         {
@@ -16630,6 +16712,13 @@
           "count": 1
         },
         {
+          "team": "Bayern Münih",
+          "player": "Lennart Karl",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "Galatasaray",
           "player": "Leroy Sané",
           "goals": 0,
@@ -17026,6 +17115,14 @@
           "assists": 53,
           "penalties": 4,
           "ownGoals": 0
+        },
+        {
+          "week": 5,
+          "matches": 1,
+          "goals": 1,
+          "assists": 1,
+          "penalties": 0,
+          "ownGoals": 0
         }
       ],
       "weeklyAssists": [
@@ -17044,6 +17141,10 @@
         {
           "week": 4,
           "assists": 53
+        },
+        {
+          "week": 5,
+          "assists": 1
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
