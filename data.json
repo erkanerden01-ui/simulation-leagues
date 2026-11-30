@@ -14872,8 +14872,121 @@
           "week": 5,
           "home": "Manchester City",
           "away": "Napoli",
-          "status": "unverified",
-          "videoId": "KCZuKDrRHPQ"
+          "status": "finished",
+          "videoId": "KCZuKDrRHPQ",
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "playerStats": [
+            {
+              "team": "Manchester City",
+              "player": "Enzo Fernández",
+              "goals": 1,
+              "assists": 3
+            },
+            {
+              "team": "Manchester City",
+              "player": "Erling Haaland",
+              "goals": 3,
+              "assists": 1
+            },
+            {
+              "team": "Napoli",
+              "player": "Matteo Politano",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Manchester City",
+              "scorerTeam": "Manchester City",
+              "scorer": "Enzo Fernández",
+              "assist": "Erling Haaland",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Manchester City",
+              "scorerTeam": "Manchester City",
+              "scorer": "Erling Haaland",
+              "assist": "Enzo Fernández",
+              "type": "Normal",
+              "score": "2-0"
+            },
+            {
+              "team": "Manchester City",
+              "scorerTeam": "Manchester City",
+              "scorer": "Erling Haaland",
+              "assist": "Enzo Fernández",
+              "type": "Normal",
+              "score": "3-0"
+            },
+            {
+              "team": "Napoli",
+              "scorerTeam": "Napoli",
+              "scorer": "Matteo Politano",
+              "assist": null,
+              "type": "Normal",
+              "score": "3-1"
+            },
+            {
+              "team": "Manchester City",
+              "scorerTeam": "Manchester City",
+              "scorer": "Erling Haaland",
+              "assist": "Enzo Fernández",
+              "type": "Normal",
+              "score": "4-1"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 4,
+          "unassisted": 1,
+          "rosterSnapshots": {
+            "Manchester City": [
+              "Enzo Fernández",
+              "Erling Haaland",
+              "Rayan Cherki",
+              "Jérémy Doku",
+              "Phil Foden",
+              "Floyd Samba",
+              "Iliman Ndiaye",
+              "Gianluigi Donnarumma",
+              "Marcus Bettinelli",
+              "Gerónimo Rulli",
+              "Rúben Dias",
+              "Marc Guéhi",
+              "Rayan Aït-Nouri",
+              "Vitor Reis",
+              "Joško Gvardiol",
+              "Abdukodir Khusanov",
+              "Rico Lewis",
+              "Elliot Anderson"
+            ],
+            "Napoli": [
+              "Matteo Politano",
+              "Rasmus Højlund",
+              "Kevin De Bruyne",
+              "David Neres",
+              "Alex Meret",
+              "Nikita Contini",
+              "Vanja Milinković-Savić",
+              "Benoît Badiashile",
+              "Amir Rrahmani",
+              "Rafa Marín",
+              "Mathías Olivera",
+              "Giovanni Di Lorenzo",
+              "Sam Beukema",
+              "Leonardo Spinazzola",
+              "Billy Gilmour",
+              "Scott McTominay",
+              "Stanislav Lobotka",
+              "Frank Anguissa"
+            ]
+          },
+          "recordedAt": "2026-11-30T20:28:56.030Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "ucl-5-4",
@@ -16169,6 +16282,13 @@
           "count": 5
         },
         {
+          "team": "Manchester City",
+          "player": "Erling Haaland",
+          "goals": 5,
+          "assists": 2,
+          "count": 5
+        },
+        {
           "team": "PSG",
           "player": "Ferran Torres",
           "goals": 5,
@@ -16376,13 +16496,6 @@
           "player": "Bukayo Saka",
           "goals": 2,
           "assists": 0,
-          "count": 2
-        },
-        {
-          "team": "Manchester City",
-          "player": "Erling Haaland",
-          "goals": 2,
-          "assists": 1,
           "count": 2
         },
         {
@@ -16729,6 +16842,13 @@
           "count": 1
         },
         {
+          "team": "Manchester City",
+          "player": "Enzo Fernández",
+          "goals": 1,
+          "assists": 3,
+          "count": 1
+        },
+        {
           "team": "VfB Stuttgart",
           "player": "Ermedin Demirović",
           "goals": 1,
@@ -16988,6 +17108,13 @@
           "count": 1
         },
         {
+          "team": "Napoli",
+          "player": "Matteo Politano",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
           "team": "Aston Villa",
           "player": "Mbaye",
           "goals": 1,
@@ -17235,6 +17362,13 @@
           "count": 3
         },
         {
+          "team": "Manchester City",
+          "player": "Enzo Fernández",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
           "team": "Barcelona",
           "player": "Fermín López",
           "goals": 1,
@@ -17350,6 +17484,13 @@
           "team": "PSG",
           "player": "Dro Fernández",
           "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Manchester City",
+          "player": "Erling Haaland",
+          "goals": 5,
           "assists": 2,
           "count": 2
         },
@@ -17742,13 +17883,6 @@
           "team": "Slavia Prag",
           "player": "Emmanuel Ayaosi",
           "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Manchester City",
-          "player": "Erling Haaland",
-          "goals": 2,
           "assists": 1,
           "count": 1
         },
@@ -18418,9 +18552,9 @@
         },
         {
           "week": 5,
-          "matches": 10,
-          "goals": 27,
-          "assists": 25,
+          "matches": 11,
+          "goals": 32,
+          "assists": 29,
           "penalties": 1,
           "ownGoals": 0
         }
@@ -18444,7 +18578,7 @@
         },
         {
           "week": 5,
-          "assists": 25
+          "assists": 29
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
