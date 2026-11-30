@@ -18965,7 +18965,7 @@ function matchGoalFlow(x){
 }
 function match(x){
  const flow=matchGoalFlow(x);
- const details=flow?'<details class="match-flow-toggle"><summary><span>Goller ve asistler</span><span class="match-flow-chevron" aria-hidden="true">⌄</span></summary>'+flow+'</details>':'';
+ const details=flow?'<details class="match-flow-toggle"><summary><span>Detaylar</span><span class="match-flow-chevron" aria-hidden="true">⌄</span></summary>'+flow+'</details>':'';
  return '<div class="match-entry">'+matchCard(x)+details+'</div>';
 }
 function matches(xs){if(!xs.length)return empty('Maç kaydı yok','Bu haftanın verileri henüz aktarılmadı.');const middle=Math.ceil(xs.length/2);return '<div class="matches split-match-list">'+[xs.slice(0,middle),xs.slice(middle)].map((group,i)=>'<div class="match-column" role="region" aria-label="'+(i===0?'İlk karşılaşmalar':'Kalan karşılaşmalar')+'" tabindex="0">'+group.map(match).join('')+'</div>').join('')+'</div>'}
