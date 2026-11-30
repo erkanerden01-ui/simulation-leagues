@@ -5631,10 +5631,85 @@
           "week": 13,
           "home": "Samsunspor",
           "away": "Gençlerbirliği",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "KAFVfpwrhGo",
           "videoTitle": "Samsunspor - Gençlerbirliği | FC 27 Süper Lig Simülasyonu | 13. Hafta",
-          "videoUpcoming": true
+          "videoUpcoming": true,
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "playerStats": [
+            {
+              "team": "Samsunspor",
+              "player": "Mohamed Bayo",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Samsunspor",
+              "player": "Tanguy Coulibaly",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Samsunspor",
+              "scorerTeam": "Samsunspor",
+              "scorer": "Mohamed Bayo",
+              "assist": "Tanguy Coulibaly",
+              "type": "Normal",
+              "score": "1-0"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 1,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Samsunspor": [
+              "Mohamed Bayo",
+              "Tanguy Coulibaly",
+              "Emre Kılınç",
+              "Afonso Sousa",
+              "Celil Yüksel",
+              "Josafat Mendes",
+              "Yalçın Kayan",
+              "Bedirhan Çetin",
+              "Bilal Bayazıt",
+              "Efe Yiğit Üstün",
+              "Elayis Tavşan",
+              "Elliot Watt",
+              "Enes Alkar",
+              "Fatih Kaya",
+              "Gabriele Guarino",
+              "Haluk Mustafa Tan",
+              "Igor Drapinski",
+              "Jaurès Assoumou"
+            ],
+            "Gençlerbirliği": [
+              "Franco Daryl Tongya",
+              "Pedro Mendes",
+              "Sékou Koïta",
+              "Oğuzhan Ülgün",
+              "Tiago Gouveia",
+              "Abdurrahim Dursun",
+              "Adama Traore",
+              "Arda Çağan Çelik",
+              "Berk Deniz Çukurcu",
+              "Cheikh Niasse",
+              "Dimitrios Goutas",
+              "Fıratcan Üzüm",
+              "Furkan Ayaz Özcan",
+              "Gökhan Akkan",
+              "İrfan Can Eğribayat",
+              "Kevin Rodrigues",
+              "Metehan Baltacı",
+              "Muhammet Ensar Çavuşoğlu"
+            ]
+          },
+          "recordedAt": "2026-11-30T13:07:15.641Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-13-4",
@@ -7271,6 +7346,13 @@
           "count": 4
         },
         {
+          "team": "Samsunspor",
+          "player": "Mohamed Bayo",
+          "goals": 4,
+          "assists": 1,
+          "count": 4
+        },
+        {
           "team": "Göztepe",
           "player": "Janderson",
           "goals": 4,
@@ -7315,13 +7397,6 @@
         {
           "team": "Kocaelispor",
           "player": "Makana Rudi Baku",
-          "goals": 3,
-          "assists": 1,
-          "count": 3
-        },
-        {
-          "team": "Samsunspor",
-          "player": "Mohamed Bayo",
           "goals": 3,
           "assists": 1,
           "count": 3
@@ -7719,6 +7794,13 @@
           "count": 1
         },
         {
+          "team": "Samsunspor",
+          "player": "Tanguy Coulibaly",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "Gaziantep FK",
           "player": "Abena",
           "goals": 1,
@@ -7861,13 +7943,6 @@
         {
           "team": "Gençlerbirliği",
           "player": "Sékou Koïta",
-          "goals": 1,
-          "assists": 0,
-          "count": 1
-        },
-        {
-          "team": "Samsunspor",
-          "player": "Tanguy Coulibaly",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -8309,6 +8384,13 @@
           "count": 1
         },
         {
+          "team": "Samsunspor",
+          "player": "Mohamed Bayo",
+          "goals": 4,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "Kocaelispor",
           "player": "Florian Ayé",
           "goals": 3,
@@ -8332,13 +8414,6 @@
         {
           "team": "Kocaelispor",
           "player": "Makana Rudi Baku",
-          "goals": 3,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Samsunspor",
-          "player": "Mohamed Bayo",
           "goals": 3,
           "assists": 1,
           "count": 1
@@ -8493,6 +8568,13 @@
         {
           "team": "Gaziantep FK",
           "player": "V. Gidado",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Samsunspor",
+          "player": "Tanguy Coulibaly",
           "goals": 1,
           "assists": 1,
           "count": 1
@@ -8758,7 +8840,7 @@
         "10": 23,
         "11": 36,
         "12": 37,
-        "13": 4
+        "13": 5
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -8824,9 +8906,9 @@
           "assists": 37
         },
         "13": {
-          "matches": 1,
-          "goals": 4,
-          "assists": 4
+          "matches": 2,
+          "goals": 5,
+          "assists": 5
         }
       },
       "source": {
