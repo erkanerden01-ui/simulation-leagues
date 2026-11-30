@@ -1,0 +1,3 @@
+# Match entry roster update
+
+Default selection is 18 players (compatible with deployed Worker). Both competitions' simulation goal and assist totals determine ordering, with goals breaking ties. The panel calculates ordering on load. Full pools are marked club-source for backward compatibility with the existing Worker; sourceType distinguishes club, federation-reported, and secondary sources. archiveOnly distinguishes historical simulated players not present in the sourced squad. Incomplete teams are shown with their archive players but cannot submit a match. No historical goals or scores changed.

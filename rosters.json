@@ -1,43 +1,558 @@
 {
   "season": "2026/27",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "selectionSize": 18,
   "teams": {
     "AEK Athens": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Aboubakary Koita",
+        "Barnabás Varga",
+        "Luka Jović",
+        "Răzvan Marin",
+        "Milan Vitális",
+        "Kevin Arriaga"
+      ],
+      "suggested18": [
+        "Aboubakary Koita",
+        "Barnabás Varga",
+        "Luka Jović",
+        "Răzvan Marin",
+        "Milan Vitális",
+        "Kevin Arriaga"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Barnabás Varga",
+        "Răzvan Marin",
+        "Aboubakary Koita",
+        "Luka Jović",
+        "Milan Vitális",
+        "Kevin Arriaga"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Aboubakary Koita": {
+          "goals": 3,
+          "assists": 1
+        },
+        "Barnabás Varga": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Luka Jović": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Răzvan Marin": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Milan Vitális": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Kevin Arriaga": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Alanyaspor": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.alanyaspor.org.tr/A-Takim/Futbolcular",
+      "players": [
+        "Iván Cédric",
+        "Hwang Ui-jo",
+        "Florent Hadergjonaj",
+        "Ruan Pereira Duarte",
+        "Ben Ali",
+        "Makouta",
+        "Baran Ali Gezek",
+        "Ianis Hagi",
+        "Paulo Victor",
+        "Mert Furkan Bayram",
+        "Mahmut Can Kara",
+        "Fatih Aksoy",
+        "Fidan Aliti",
+        "Nuno Lima",
+        "Bedirhan Özyurt",
+        "Bilal Demirağ",
+        "Yusuf Özdemir",
+        "Şahin Dik",
+        "Enes Keskin",
+        "Maestro",
+        "Arouna Soro",
+        "İzzet Çelik",
+        "Emre Demir",
+        "İbrahim Kaya",
+        "Paolo Fernandes",
+        "Elia Meschack",
+        "Arda Usluoğlu"
+      ],
+      "suggested18": [
+        "Iván Cédric",
+        "Hwang Ui-jo",
+        "Florent Hadergjonaj",
+        "Ruan Pereira Duarte",
+        "Ben Ali",
+        "Makouta",
+        "Baran Ali Gezek",
+        "Ianis Hagi",
+        "Paulo Victor",
+        "Mert Furkan Bayram",
+        "Mahmut Can Kara",
+        "Fatih Aksoy",
+        "Fidan Aliti",
+        "Nuno Lima",
+        "Bedirhan Özyurt",
+        "Bilal Demirağ",
+        "Yusuf Özdemir",
+        "Şahin Dik"
+      ],
+      "sourceType": "club",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Iván Cédric": {
+          "goals": 2,
+          "assists": 2
+        },
+        "Hwang Ui-jo": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Florent Hadergjonaj": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Ruan Pereira Duarte": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Ben Ali": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Makouta": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Baran Ali Gezek": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Ianis Hagi": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Paulo Victor": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mert Furkan Bayram": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mahmut Can Kara": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fatih Aksoy": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fidan Aliti": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nuno Lima": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bedirhan Özyurt": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bilal Demirağ": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yusuf Özdemir": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Şahin Dik": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Enes Keskin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Maestro": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arouna Soro": {
+          "goals": 0,
+          "assists": 0
+        },
+        "İzzet Çelik": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emre Demir": {
+          "goals": 0,
+          "assists": 0
+        },
+        "İbrahim Kaya": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Paolo Fernandes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Elia Meschack": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arda Usluoğlu": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Amed SK": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://macakac.tr/takimlar/amed-sportif-faaliyetler/kadro",
+      "players": [
+        "Gift Orban",
+        "Dia Saba",
+        "Yira Collins Sor",
+        "Samuel Ballet",
+        "Mehmet Yeşil",
+        "Diagne",
+        "Emmanuel Orban",
+        "Miraç Acer",
+        "David Robert Bates",
+        "Lumbardh Dellova",
+        "Cem Üstündağ",
+        "Ermal Krasniqi",
+        "Furkan Soyalp",
+        "Cengiz Umut Meraş",
+        "Gökhan Gül",
+        "Muhammed Hasan Yıldırım",
+        "Rayan Ny Alna Arnaldo Raveloson",
+        "Mustafa Burak Bozan",
+        "Amadou Cissé",
+        "Alban-Marc Lafont",
+        "Kahraman Demirtaş",
+        "Mohamed Khalil",
+        "Ali Turap Bülbül",
+        "Rayan Lutin",
+        "Berk Kızıldemir",
+        "Dilhan Demir",
+        "Yakup Girişen"
+      ],
+      "suggested18": [
+        "Gift Orban",
+        "Dia Saba",
+        "Yira Collins Sor",
+        "Samuel Ballet",
+        "Mehmet Yeşil",
+        "Diagne",
+        "Emmanuel Orban",
+        "Miraç Acer",
+        "David Robert Bates",
+        "Lumbardh Dellova",
+        "Cem Üstündağ",
+        "Ermal Krasniqi",
+        "Furkan Soyalp",
+        "Cengiz Umut Meraş",
+        "Gökhan Gül",
+        "Muhammed Hasan Yıldırım",
+        "Rayan Ny Alna Arnaldo Raveloson",
+        "Mustafa Burak Bozan"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [
+        "Emmanuel Orban"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Gift Orban": {
+          "goals": 4,
+          "assists": 1
+        },
+        "Dia Saba": {
+          "goals": 2,
+          "assists": 2
+        },
+        "Yira Collins Sor": {
+          "goals": 0,
+          "assists": 3
+        },
+        "Samuel Ballet": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Mehmet Yeşil": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Diagne": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Emmanuel Orban": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Miraç Acer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "David Robert Bates": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lumbardh Dellova": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cem Üstündağ": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ermal Krasniqi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Furkan Soyalp": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cengiz Umut Meraş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gökhan Gül": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Muhammed Hasan Yıldırım": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rayan Ny Alna Arnaldo Raveloson": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mustafa Burak Bozan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Amadou Cissé": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alban-Marc Lafont": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kahraman Demirtaş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mohamed Khalil": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ali Turap Bülbül": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rayan Lutin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Berk Kızıldemir": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dilhan Demir": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yakup Girişen": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Arsenal": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Gabriel Magalhães",
+        "Bukayo Saka",
+        "Viktor Gyökeres",
+        "Declan Rice",
+        "Eberechi Eze",
+        "Myles Lewis-Skelly"
+      ],
+      "suggested18": [
+        "Gabriel Magalhães",
+        "Bukayo Saka",
+        "Viktor Gyökeres",
+        "Declan Rice",
+        "Eberechi Eze",
+        "Myles Lewis-Skelly"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Gabriel Magalhães",
+        "Declan Rice",
+        "Bukayo Saka",
+        "Eberechi Eze",
+        "Viktor Gyökeres",
+        "Myles Lewis-Skelly"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Gabriel Magalhães": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Bukayo Saka": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Viktor Gyökeres": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Declan Rice": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Eberechi Eze": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Myles Lewis-Skelly": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "AS Roma": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Donyell Malen",
+        "Matías Soulé",
+        "Wesley",
+        "Manu Koné",
+        "Mario Hermoso",
+        "Nahuel Molina",
+        "Niccolò Pisilli",
+        "Evan N'Dicka",
+        "Paulo Dybala",
+        "Lorenzo Pellegrini",
+        "Daniele Ghilardi"
+      ],
+      "suggested18": [
+        "Donyell Malen",
+        "Matías Soulé",
+        "Wesley",
+        "Manu Koné",
+        "Mario Hermoso",
+        "Nahuel Molina",
+        "Niccolò Pisilli",
+        "Evan N'Dicka",
+        "Paulo Dybala",
+        "Lorenzo Pellegrini",
+        "Daniele Ghilardi"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Manu Koné",
+        "Evan N'Dicka",
+        "Donyell Malen",
+        "Wesley",
+        "Paulo Dybala",
+        "Matías Soulé",
+        "Lorenzo Pellegrini",
+        "Mario Hermoso",
+        "Daniele Ghilardi",
+        "Nahuel Molina",
+        "Niccolò Pisilli"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Donyell Malen": {
+          "goals": 4,
+          "assists": 1
+        },
+        "Matías Soulé": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Wesley": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Manu Koné": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Mario Hermoso": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Nahuel Molina": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Niccolò Pisilli": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Evan N'Dicka": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Paulo Dybala": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Lorenzo Pellegrini": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Daniele Ghilardi": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Aston Villa": {
       "status": "club-source",
       "source": "https://www.avfc.co.uk/teams",
       "sourceChecked": "2026-11-29",
       "players": [
+        "Nicolas Jackson",
+        "Emiliano Buendía",
+        "Ross Barkley",
+        "Alysson",
+        "Mbaye",
+        "Boubacar Kamara",
         "Zion Suzuki",
         "Marco Bizot",
         "James Wright",
@@ -50,20 +565,14 @@
         "Ian Maatsen",
         "Aaron Wan-Bissaka",
         "Modou Kéba Cissé",
-        "Ross Barkley",
         "John McGinn",
-        "Boubacar Kamara",
-        "Emiliano Buendía",
         "Alejandro Garnacho",
-        "Mbaye",
         "Amadou Onana",
         "Lamare Bogarde",
         "Leon Goretzka",
         "João Gomes",
         "Johan Manzambi",
-        "Alysson",
         "George Hemmings",
-        "Nicolas Jackson",
         "Tammy Abraham",
         "Brian Madjo"
       ],
@@ -72,8 +581,8 @@
         "Emiliano Buendía",
         "Ross Barkley",
         "Alysson",
-        "Boubacar Kamara",
         "Mbaye",
+        "Boubacar Kamara",
         "Zion Suzuki",
         "Marco Bizot",
         "James Wright",
@@ -87,39 +596,226 @@
         "Aaron Wan-Bissaka",
         "Modou Kéba Cissé"
       ],
-      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "club",
+      "archiveOnly": [],
+      "contributions": {
+        "Nicolas Jackson": {
+          "goals": 5,
+          "assists": 0
+        },
+        "Emiliano Buendía": {
+          "goals": 0,
+          "assists": 3
+        },
+        "Ross Barkley": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Alysson": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Mbaye": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Boubacar Kamara": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Zion Suzuki": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marco Bizot": {
+          "goals": 0,
+          "assists": 0
+        },
+        "James Wright": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matty Cash": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Victor Lindelöf": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Taylor Harwood-Bellis": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tyrone Mings": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matteo Ruggeri": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Pau Torres": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ian Maatsen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Aaron Wan-Bissaka": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Modou Kéba Cissé": {
+          "goals": 0,
+          "assists": 0
+        },
+        "John McGinn": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alejandro Garnacho": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Amadou Onana": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lamare Bogarde": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Leon Goretzka": {
+          "goals": 0,
+          "assists": 0
+        },
+        "João Gomes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Johan Manzambi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "George Hemmings": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tammy Abraham": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Brian Madjo": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Atlético Madrid": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Julián Álvarez",
+        "Giuliano Simeone",
+        "Jonathan David",
+        "Marcos Llorente",
+        "Kang-in Lee",
+        "Morten Hjulmand",
+        "Ademola Lookman",
+        "Alexander Sørloth",
+        "Alejandro Baena"
+      ],
+      "suggested18": [
+        "Julián Álvarez",
+        "Giuliano Simeone",
+        "Jonathan David",
+        "Marcos Llorente",
+        "Kang-in Lee",
+        "Morten Hjulmand",
+        "Ademola Lookman",
+        "Alexander Sørloth",
+        "Alejandro Baena"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Julián Álvarez",
+        "Marcos Llorente",
+        "Giuliano Simeone",
+        "Kang-in Lee",
+        "Jonathan David",
+        "Morten Hjulmand",
+        "Ademola Lookman",
+        "Alexander Sørloth",
+        "Alejandro Baena"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Julián Álvarez": {
+          "goals": 7,
+          "assists": 1
+        },
+        "Giuliano Simeone": {
+          "goals": 3,
+          "assists": 3
+        },
+        "Jonathan David": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Marcos Llorente": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Kang-in Lee": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Morten Hjulmand": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Ademola Lookman": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Alexander Sørloth": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Alejandro Baena": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Barcelona": {
       "status": "club-source",
       "source": "https://www.fcbarcelona.com/en/news/4570894/202627-first-team-jersey-numbers-confirmed/amp",
       "sourceChecked": "2026-11-29",
       "players": [
+        "Anthony Gordon",
+        "Lamine Yamal",
+        "Raphinha",
+        "Karim Adeyemi",
+        "Dani Olmo",
+        "Fermín López",
+        "Pedri",
+        "Rodri",
         "Joan Garcia",
         "João Cancelo",
         "Alejandro Balde",
         "Brian Fariñas",
         "Pau Cubarsí",
         "Gavi",
-        "Fermín López",
-        "Pedri",
         "Gabriel Jesus",
-        "Lamine Yamal",
-        "Raphinha",
         "Xavi Espart",
         "Szczęsny",
-        "Karim Adeyemi",
         "Christensen",
-        "Rodri",
-        "Anthony Gordon",
         "Gerard Martín",
         "Roony Bardghji",
-        "Dani Olmo",
         "Frenkie de Jong",
         "Marc Bernal",
         "Jules Kounde",
@@ -129,8 +825,8 @@
         "Hamza Abdelkarim"
       ],
       "suggested18": [
-        "Lamine Yamal",
         "Anthony Gordon",
+        "Lamine Yamal",
         "Raphinha",
         "Karim Adeyemi",
         "Dani Olmo",
@@ -148,25 +844,389 @@
         "Szczęsny",
         "Christensen"
       ],
-      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "club",
+      "archiveOnly": [],
+      "contributions": {
+        "Anthony Gordon": {
+          "goals": 7,
+          "assists": 1
+        },
+        "Lamine Yamal": {
+          "goals": 5,
+          "assists": 3
+        },
+        "Raphinha": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Karim Adeyemi": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Dani Olmo": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Fermín López": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Pedri": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Rodri": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Joan Garcia": {
+          "goals": 0,
+          "assists": 0
+        },
+        "João Cancelo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alejandro Balde": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Brian Fariñas": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Pau Cubarsí": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gavi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gabriel Jesus": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Xavi Espart": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Szczęsny": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Christensen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gerard Martín": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Roony Bardghji": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Frenkie de Jong": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Marc Bernal": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jules Kounde": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Eric Garcia": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dominik Livaković": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jesse Bisiwu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hamza Abdelkarim": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Başakşehir": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.sporkolik.net/canli-skor/super-lig-oyunculari",
+      "players": [
+        "Eldor Shomurodov",
+        "Andreas Skov Olsen",
+        "Davie Selke",
+        "Ivan Brnić",
+        "Umut Bozok",
+        "Edin Višća",
+        "Michał Karbownik",
+        "Bantic",
+        "Jakub Kamiński",
+        "Volkan Babacan",
+        "Muhammed Şengezer",
+        "Luca Stancic",
+        "Ege Öztürk",
+        "Deniz Dilmen",
+        "Jerome Opoku",
+        "Onur Bulut",
+        "Hamza Güreler",
+        "Christopher Operi",
+        "Emin Bayram",
+        "Ömer Doğan",
+        "Ousseynou Ba",
+        "Yiğit Fidan",
+        "Saba Kharebashvili",
+        "Ömer Ali Şahiner",
+        "Efe Arda Koyuncu",
+        "Onur Ergün",
+        "Yusuf Sarı",
+        "Olivier Kemen",
+        "Abbosbek Fayzullaev",
+        "Jakub Kałuziński",
+        "Berkay Özcan",
+        "Umut Güneş",
+        "Batuhan Çelik",
+        "Bertuğ Yıldırım"
+      ],
+      "suggested18": [
+        "Eldor Shomurodov",
+        "Andreas Skov Olsen",
+        "Davie Selke",
+        "Ivan Brnić",
+        "Umut Bozok",
+        "Edin Višća",
+        "Michał Karbownik",
+        "Bantic",
+        "Jakub Kamiński",
+        "Volkan Babacan",
+        "Muhammed Şengezer",
+        "Luca Stancic",
+        "Ege Öztürk",
+        "Deniz Dilmen",
+        "Jerome Opoku",
+        "Onur Bulut",
+        "Hamza Güreler",
+        "Christopher Operi"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [
+        "Bantic",
+        "Jakub Kamiński"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Eldor Shomurodov": {
+          "goals": 7,
+          "assists": 4
+        },
+        "Andreas Skov Olsen": {
+          "goals": 6,
+          "assists": 3
+        },
+        "Davie Selke": {
+          "goals": 2,
+          "assists": 3
+        },
+        "Ivan Brnić": {
+          "goals": 1,
+          "assists": 3
+        },
+        "Umut Bozok": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Edin Višća": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Michał Karbownik": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Bantic": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Jakub Kamiński": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Volkan Babacan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Muhammed Şengezer": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Luca Stancic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ege Öztürk": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Deniz Dilmen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jerome Opoku": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Onur Bulut": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hamza Güreler": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Christopher Operi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emin Bayram": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ömer Doğan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ousseynou Ba": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yiğit Fidan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Saba Kharebashvili": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ömer Ali Şahiner": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Efe Arda Koyuncu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Onur Ergün": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yusuf Sarı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Olivier Kemen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Abbosbek Fayzullaev": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jakub Kałuziński": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Berkay Özcan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Umut Güneş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Batuhan Çelik": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bertuğ Yıldırım": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Bayern Münih": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Harry Kane",
+        "Nathaniel Brown",
+        "Lennart Karl",
+        "Jamal Musiala",
+        "Michael Olise"
+      ],
+      "suggested18": [
+        "Harry Kane",
+        "Nathaniel Brown",
+        "Lennart Karl",
+        "Jamal Musiala",
+        "Michael Olise"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Harry Kane",
+        "Jamal Musiala",
+        "Nathaniel Brown",
+        "Michael Olise",
+        "Lennart Karl"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Harry Kane": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Nathaniel Brown": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Lennart Karl": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Jamal Musiala": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Michael Olise": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Beşiktaş": {
       "status": "club-source",
       "source": "https://www.bjk.com.tr/tr/brans/1/futbol.html",
       "sourceChecked": "2026-11-29",
       "players": [
+        "Dušan Vlahović",
+        "Leandro Trossard",
+        "Václav Černý",
+        "Oh Hyeon Gyu",
+        "Orkun Kökçü",
+        "Ernest Poku",
+        "Emirhan Topçu",
+        "Rashica",
+        "J. Olaitan",
+        "Wilfred Ndidi",
         "Emir Yaşar",
         "Doğan Alemdar",
         "Alexander Nübel",
@@ -174,28 +1234,18 @@
         "Rıdvan Yılmaz",
         "Yasin Özcan",
         "Tiago Djalo",
-        "Emirhan Topçu",
         "Mustafa Azem Yortaç",
         "Ümit Akdağ",
         "Kassoum Ouattara",
         "Emmanuel Agbadou",
         "Taylan Bulut",
         "Cumali Gürsel",
-        "Leandro Trossard",
         "Ozan Sevim",
-        "Junior Olaitan",
-        "Orkun Kökçü",
         "Salih Özcan",
-        "Milot Rashica",
-        "Wilfred Onyinye Ndidi",
-        "Ernest Poku",
         "Fabio Miretti",
-        "Václav Černý",
         "İlhan Fakılı",
         "Kartal Kayra Yılmaz",
         "Mustafa Erhan Hekimoğlu",
-        "Oh Hyeon Gyu",
-        "Dušan Vlahović",
         "Ahmet Sami Bircan",
         "Semih Kılıçsoy"
       ],
@@ -207,6 +1257,9 @@
         "Orkun Kökçü",
         "Ernest Poku",
         "Emirhan Topçu",
+        "Rashica",
+        "J. Olaitan",
+        "Wilfred Ndidi",
         "Emir Yaşar",
         "Doğan Alemdar",
         "Alexander Nübel",
@@ -214,86 +1267,1269 @@
         "Rıdvan Yılmaz",
         "Yasin Özcan",
         "Tiago Djalo",
-        "Mustafa Azem Yortaç",
-        "Ümit Akdağ",
-        "Kassoum Ouattara",
-        "Emmanuel Agbadou"
+        "Mustafa Azem Yortaç"
       ],
-      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "club",
+      "archiveOnly": [],
+      "contributions": {
+        "Dušan Vlahović": {
+          "goals": 7,
+          "assists": 2
+        },
+        "Leandro Trossard": {
+          "goals": 2,
+          "assists": 2
+        },
+        "Václav Černý": {
+          "goals": 2,
+          "assists": 2
+        },
+        "Oh Hyeon Gyu": {
+          "goals": 1,
+          "assists": 3
+        },
+        "Orkun Kökçü": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Ernest Poku": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Emirhan Topçu": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Rashica": {
+          "goals": 1,
+          "assists": 0
+        },
+        "J. Olaitan": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Wilfred Ndidi": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Emir Yaşar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Doğan Alemdar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alexander Nübel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Amir Murillo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rıdvan Yılmaz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yasin Özcan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tiago Djalo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mustafa Azem Yortaç": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ümit Akdağ": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kassoum Ouattara": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emmanuel Agbadou": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Taylan Bulut": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cumali Gürsel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ozan Sevim": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Salih Özcan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fabio Miretti": {
+          "goals": 0,
+          "assists": 0
+        },
+        "İlhan Fakılı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kartal Kayra Yılmaz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mustafa Erhan Hekimoğlu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ahmet Sami Bircan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Semih Kılıçsoy": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Bodø/Glimt": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Jens Petter Hauge",
+        "Ola Brynhildsen",
+        "Ole Didrik Blomberg",
+        "Andreas Helmersen",
+        "Joel Mvuka",
+        "Sondre Brunstad Fet",
+        "Sondre Auklend"
+      ],
+      "suggested18": [
+        "Jens Petter Hauge",
+        "Ola Brynhildsen",
+        "Ole Didrik Blomberg",
+        "Andreas Helmersen",
+        "Joel Mvuka",
+        "Sondre Brunstad Fet",
+        "Sondre Auklend"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Ole Didrik Blomberg",
+        "Ola Brynhildsen",
+        "Jens Petter Hauge",
+        "Andreas Helmersen",
+        "Sondre Brunstad Fet",
+        "Sondre Auklend",
+        "Joel Mvuka"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Jens Petter Hauge": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Ola Brynhildsen": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Ole Didrik Blomberg": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Andreas Helmersen": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Joel Mvuka": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Sondre Brunstad Fet": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Sondre Auklend": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Borussia Dortmund": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Serhou Guirassy",
+        "Joey Veerman",
+        "Julian Ryerson"
+      ],
+      "suggested18": [
+        "Serhou Guirassy",
+        "Joey Veerman",
+        "Julian Ryerson"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Serhou Guirassy",
+        "Joey Veerman",
+        "Julian Ryerson"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Serhou Guirassy": {
+          "goals": 4,
+          "assists": 0
+        },
+        "Joey Veerman": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Julian Ryerson": {
+          "goals": 0,
+          "assists": 2
+        }
+      }
     },
     "Club Brugge": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Carlos Forbs",
+        "Nicolò Tresoldi",
+        "Hans Vanaken",
+        "Virgili",
+        "Lee Han-beom",
+        "Kyriani Sabbe"
+      ],
+      "suggested18": [
+        "Carlos Forbs",
+        "Nicolò Tresoldi",
+        "Hans Vanaken",
+        "Virgili",
+        "Lee Han-beom",
+        "Kyriani Sabbe"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Lee Han-beom",
+        "Hans Vanaken",
+        "Nicolò Tresoldi",
+        "Carlos Forbs",
+        "Virgili",
+        "Kyriani Sabbe"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Carlos Forbs": {
+          "goals": 0,
+          "assists": 5
+        },
+        "Nicolò Tresoldi": {
+          "goals": 4,
+          "assists": 0
+        },
+        "Hans Vanaken": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Virgili": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Lee Han-beom": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Kyriani Sabbe": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Como": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Anastasios Douvikas",
+        "Nico Paz",
+        "Luis Milla",
+        "Assane Diao",
+        "Martin Baturina",
+        "Lucas Da Cunha"
+      ],
+      "suggested18": [
+        "Anastasios Douvikas",
+        "Nico Paz",
+        "Luis Milla",
+        "Assane Diao",
+        "Martin Baturina",
+        "Lucas Da Cunha"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Anastasios Douvikas",
+        "Assane Diao",
+        "Nico Paz",
+        "Luis Milla",
+        "Martin Baturina",
+        "Lucas Da Cunha"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Anastasios Douvikas": {
+          "goals": 4,
+          "assists": 1
+        },
+        "Nico Paz": {
+          "goals": 3,
+          "assists": 0
+        },
+        "Luis Milla": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Assane Diao": {
+          "goals": 0,
+          "assists": 3
+        },
+        "Martin Baturina": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Lucas Da Cunha": {
+          "goals": 0,
+          "assists": 2
+        }
+      }
     },
     "Çaykur Rizespor": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.olay53.com/haber/caykur-rizesporun-2026-2027-sezonu-kadrosu-netlesti-tff-a-takim-listesi-1526371.htm",
+      "players": [
+        "Ali Sowe",
+        "Ahmed Kutucu",
+        "Qazim Laçi",
+        "Emrecan Bulut",
+        "Ibrahim Olawoyin",
+        "Adedire Mebude",
+        "V. Mihăilă",
+        "Moussa Diakité",
+        "T. Şahin",
+        "Iustin Doicaru",
+        "Attila Mocsi",
+        "Can Bozdoğan",
+        "Dal Varesanovic",
+        "Efe Doğan",
+        "Emirhan Yılmaz",
+        "Gennaro Borrelli",
+        "Khusniddin Alikulov",
+        "Mithat Pala",
+        "Modibo Sagnan",
+        "Mustafa Coşkun Tosun",
+        "Siaka Bakayoko",
+        "Taylan Antalyalı",
+        "Tayyip Talha Sanuç",
+        "Umut Erdem",
+        "Yahia Fofana",
+        "Yakup Ayan",
+        "Zafer Görgen",
+        "Zakaria Ariss"
+      ],
+      "suggested18": [
+        "Ali Sowe",
+        "Ahmed Kutucu",
+        "Qazim Laçi",
+        "Emrecan Bulut",
+        "Ibrahim Olawoyin",
+        "Adedire Mebude",
+        "V. Mihăilă",
+        "Moussa Diakité",
+        "T. Şahin",
+        "Iustin Doicaru",
+        "Attila Mocsi",
+        "Can Bozdoğan",
+        "Dal Varesanovic",
+        "Efe Doğan",
+        "Emirhan Yılmaz",
+        "Gennaro Borrelli",
+        "Khusniddin Alikulov",
+        "Mithat Pala"
+      ],
+      "sourceType": "federation-reported",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Ali Sowe": {
+          "goals": 10,
+          "assists": 1
+        },
+        "Ahmed Kutucu": {
+          "goals": 1,
+          "assists": 4
+        },
+        "Qazim Laçi": {
+          "goals": 1,
+          "assists": 4
+        },
+        "Emrecan Bulut": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Ibrahim Olawoyin": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Adedire Mebude": {
+          "goals": 1,
+          "assists": 0
+        },
+        "V. Mihăilă": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Moussa Diakité": {
+          "goals": 0,
+          "assists": 1
+        },
+        "T. Şahin": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Iustin Doicaru": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Attila Mocsi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Can Bozdoğan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dal Varesanovic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Efe Doğan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emirhan Yılmaz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gennaro Borrelli": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Khusniddin Alikulov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mithat Pala": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Modibo Sagnan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mustafa Coşkun Tosun": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Siaka Bakayoko": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Taylan Antalyalı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tayyip Talha Sanuç": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Umut Erdem": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yahia Fofana": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yakup Ayan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Zafer Görgen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Zakaria Ariss": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Çorum FK": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.sporlook.com/takim/corum-fk",
+      "players": [
+        "Jesús Andrés Ramírez",
+        "Cengiz Ünder",
+        "Alexandros Kyziridis",
+        "Youssoufa Moukoko",
+        "Ermin Mahmiç",
+        "Mohamed Diomande",
+        "E. Gürlük",
+        "Borza",
+        "Berat Özdemir",
+        "Mame Thiam",
+        "Marcos Felipe",
+        "Erhan Erentürk",
+        "Arif Şimşir",
+        "Çağlar Söyüncü",
+        "Serdar Saatçı",
+        "Alexandre Penetra",
+        "Hrvoje Smolcic",
+        "Arda Hilmi Şengül",
+        "Hüseyin Bulut",
+        "Cemali Sertel",
+        "Gökhan Sazdağı",
+        "Markus Karlsbakk",
+        "Ylber Ramadani",
+        "Ahmed Ildız",
+        "Fredy"
+      ],
+      "suggested18": [
+        "Jesús Andrés Ramírez",
+        "Cengiz Ünder",
+        "Alexandros Kyziridis",
+        "Youssoufa Moukoko",
+        "Ermin Mahmiç",
+        "Mohamed Diomande",
+        "E. Gürlük",
+        "Borza",
+        "Berat Özdemir",
+        "Mame Thiam",
+        "Marcos Felipe",
+        "Erhan Erentürk",
+        "Arif Şimşir",
+        "Çağlar Söyüncü",
+        "Serdar Saatçı",
+        "Alexandre Penetra",
+        "Hrvoje Smolcic",
+        "Arda Hilmi Şengül"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [
+        "E. Gürlük"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Jesús Andrés Ramírez": {
+          "goals": 9,
+          "assists": 4
+        },
+        "Cengiz Ünder": {
+          "goals": 2,
+          "assists": 2
+        },
+        "Alexandros Kyziridis": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Youssoufa Moukoko": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Ermin Mahmiç": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Mohamed Diomande": {
+          "goals": 0,
+          "assists": 2
+        },
+        "E. Gürlük": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Borza": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Berat Özdemir": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Mame Thiam": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Marcos Felipe": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Erhan Erentürk": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arif Şimşir": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Çağlar Söyüncü": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Serdar Saatçı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alexandre Penetra": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hrvoje Smolcic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arda Hilmi Şengül": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hüseyin Bulut": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cemali Sertel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gökhan Sazdağı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Markus Karlsbakk": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ylber Ramadani": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ahmed Ildız": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fredy": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Erzurum FK": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.sporlook.com/takim/erzurumspor-fk",
+      "players": [
+        "Eren Tozlu",
+        "Gyrano Kerk",
+        "Ibrahim Diabaté",
+        "M. Rodríguez",
+        "Guram Giorbelidze",
+        "Brandon Baiye",
+        "Owusu",
+        "S. Akgün",
+        "Lawrence Agyekum",
+        "Ertuğrul Taşkıran",
+        "Erkan Anapa",
+        "Matija Orbanic",
+        "Festy Ebosele",
+        "Yakup Kırtay",
+        "Amar Gerxhaliu",
+        "Nihad Mujakic",
+        "Mustafa Yumlu",
+        "Cengizhan Bayrak",
+        "Ömer Arda Kara",
+        "Orhan Ovacıklı",
+        "Taha İbrahim Rençber",
+        "Emre Erdem",
+        "Miguel Cardoso",
+        "Emirhan Acar",
+        "Nariman Akhundzade",
+        "Mustafa Fettahoğlu"
+      ],
+      "suggested18": [
+        "Eren Tozlu",
+        "Gyrano Kerk",
+        "Ibrahim Diabaté",
+        "M. Rodríguez",
+        "Guram Giorbelidze",
+        "Brandon Baiye",
+        "Owusu",
+        "S. Akgün",
+        "Lawrence Agyekum",
+        "Ertuğrul Taşkıran",
+        "Erkan Anapa",
+        "Matija Orbanic",
+        "Festy Ebosele",
+        "Yakup Kırtay",
+        "Amar Gerxhaliu",
+        "Nihad Mujakic",
+        "Mustafa Yumlu",
+        "Cengizhan Bayrak"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Eren Tozlu": {
+          "goals": 5,
+          "assists": 0
+        },
+        "Gyrano Kerk": {
+          "goals": 3,
+          "assists": 1
+        },
+        "Ibrahim Diabaté": {
+          "goals": 0,
+          "assists": 3
+        },
+        "M. Rodríguez": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Guram Giorbelidze": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Brandon Baiye": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Owusu": {
+          "goals": 1,
+          "assists": 0
+        },
+        "S. Akgün": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Lawrence Agyekum": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Ertuğrul Taşkıran": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Erkan Anapa": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matija Orbanic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Festy Ebosele": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yakup Kırtay": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Amar Gerxhaliu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nihad Mujakic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mustafa Yumlu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cengizhan Bayrak": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ömer Arda Kara": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Orhan Ovacıklı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Taha İbrahim Rençber": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emre Erdem": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Miguel Cardoso": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emirhan Acar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nariman Akhundzade": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mustafa Fettahoğlu": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Eyüpspor": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.eyupspor.org.tr/galeri/2026-2027-a-takim-futbolculari",
+      "players": [
+        "Bilal Boutobba",
+        "Abdelhamid Sabiri",
+        "Ahmed Abdullahi",
+        "Lenny Pintor",
+        "Yusuf Barası",
+        "Konrad Michalak",
+        "Charles Raux-Yao",
+        "El Yamiq",
+        "Hamza Akman",
+        "David Costa",
+        "Ömer Ahmet Ceyhan",
+        "Taşkın İlter",
+        "Horatiu Moldovan",
+        "Talha Ülvan",
+        "Simone Giordano",
+        "Seyfettin Anıl Yaşar",
+        "Chandrel Massanga",
+        "Zak Kennedy Jules",
+        "Abdou Khadre Sy",
+        "Emre Bilgin",
+        "Arda Yavuz",
+        "Christ Sadia",
+        "Umut Keseci",
+        "Mete Kaan Demir",
+        "Musa Eren Karakaş",
+        "Berhan Kutlay Şatlı",
+        "Yiğit Demir"
+      ],
+      "suggested18": [
+        "Bilal Boutobba",
+        "Abdelhamid Sabiri",
+        "Ahmed Abdullahi",
+        "Lenny Pintor",
+        "Yusuf Barası",
+        "Konrad Michalak",
+        "Charles Raux-Yao",
+        "El Yamiq",
+        "Hamza Akman",
+        "David Costa",
+        "Ömer Ahmet Ceyhan",
+        "Taşkın İlter",
+        "Horatiu Moldovan",
+        "Talha Ülvan",
+        "Simone Giordano",
+        "Seyfettin Anıl Yaşar",
+        "Chandrel Massanga",
+        "Zak Kennedy Jules"
+      ],
+      "sourceType": "club",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Bilal Boutobba": {
+          "goals": 4,
+          "assists": 2
+        },
+        "Abdelhamid Sabiri": {
+          "goals": 1,
+          "assists": 3
+        },
+        "Ahmed Abdullahi": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Lenny Pintor": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Yusuf Barası": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Konrad Michalak": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Charles Raux-Yao": {
+          "goals": 0,
+          "assists": 2
+        },
+        "El Yamiq": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Hamza Akman": {
+          "goals": 0,
+          "assists": 1
+        },
+        "David Costa": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Ömer Ahmet Ceyhan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Taşkın İlter": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Horatiu Moldovan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Talha Ülvan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Simone Giordano": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Seyfettin Anıl Yaşar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Chandrel Massanga": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Zak Kennedy Jules": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Abdou Khadre Sy": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emre Bilgin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arda Yavuz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Christ Sadia": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Umut Keseci": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mete Kaan Demir": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Musa Eren Karakaş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Berhan Kutlay Şatlı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yiğit Demir": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Fenerbahçe": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://macakac.tr/takimlar/fenerbahce/kadro",
+      "players": [
+        "Oğuz Aydın",
+        "Romelu Lukaku",
+        "İrfan Can Kahveci",
+        "Kerem Aktürkoğlu",
+        "Mason Greenwood",
+        "Vedat Muriqi",
+        "Dorgeles Nene",
+        "Mattéo Guendouzi",
+        "Asensio",
+        "Mert Müldür",
+        "Bartuğ Elmaz",
+        "Archie Brown",
+        "İsmail Yüksek",
+        "Mert Hakan Yandaş",
+        "Tarık Çetin",
+        "Yiğit Efe Demir",
+        "Nathan Aké",
+        "Kojo Oppong",
+        "Levent Mercan",
+        "Jayden Oosterwolde",
+        "Nelson Semedo",
+        "Amara Diouf",
+        "Ederson Santana de Moraes",
+        "Mert Günok",
+        "Milan Skriniar",
+        "Alaettin Ekici",
+        "Kuzey Sapaz",
+        "Ognjen Mimovic",
+        "N'Golo Kanté",
+        "Çağrı Balta"
+      ],
+      "suggested18": [
+        "Oğuz Aydın",
+        "Romelu Lukaku",
+        "İrfan Can Kahveci",
+        "Kerem Aktürkoğlu",
+        "Mason Greenwood",
+        "Vedat Muriqi",
+        "Dorgeles Nene",
+        "Mattéo Guendouzi",
+        "Asensio",
+        "Mert Müldür",
+        "Bartuğ Elmaz",
+        "Archie Brown",
+        "İsmail Yüksek",
+        "Mert Hakan Yandaş",
+        "Tarık Çetin",
+        "Yiğit Efe Demir",
+        "Nathan Aké",
+        "Kojo Oppong"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Oğuz Aydın": {
+          "goals": 6,
+          "assists": 6
+        },
+        "Romelu Lukaku": {
+          "goals": 7,
+          "assists": 4
+        },
+        "İrfan Can Kahveci": {
+          "goals": 2,
+          "assists": 9
+        },
+        "Kerem Aktürkoğlu": {
+          "goals": 7,
+          "assists": 3
+        },
+        "Mason Greenwood": {
+          "goals": 7,
+          "assists": 3
+        },
+        "Vedat Muriqi": {
+          "goals": 2,
+          "assists": 3
+        },
+        "Dorgeles Nene": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Mattéo Guendouzi": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Asensio": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Mert Müldür": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Bartuğ Elmaz": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Archie Brown": {
+          "goals": 0,
+          "assists": 0
+        },
+        "İsmail Yüksek": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mert Hakan Yandaş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tarık Çetin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yiğit Efe Demir": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nathan Aké": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kojo Oppong": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Levent Mercan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jayden Oosterwolde": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nelson Semedo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Amara Diouf": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ederson Santana de Moraes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mert Günok": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Milan Skriniar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alaettin Ekici": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kuzey Sapaz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ognjen Mimovic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "N'Golo Kanté": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Çağrı Balta": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Feyenoord": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Anis Hadj Moussa",
+        "Luciano Valente",
+        "Sem Steijn",
+        "Javier López",
+        "Ignacio Ferri",
+        "Gjivai Zechiël"
+      ],
+      "suggested18": [
+        "Anis Hadj Moussa",
+        "Luciano Valente",
+        "Sem Steijn",
+        "Javier López",
+        "Ignacio Ferri",
+        "Gjivai Zechiël"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Luciano Valente",
+        "Sem Steijn",
+        "Anis Hadj Moussa",
+        "Javier López",
+        "Ignacio Ferri",
+        "Gjivai Zechiël"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Anis Hadj Moussa": {
+          "goals": 4,
+          "assists": 0
+        },
+        "Luciano Valente": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Sem Steijn": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Javier López": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Ignacio Ferri": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Gjivai Zechiël": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Galatasaray": {
       "status": "club-source",
       "source": "https://www.galatasaray.org/pl/futbol-takim-kadrosu/9",
       "sourceChecked": "2026-11-29",
       "players": [
+        "Victor Osimhen",
+        "Aleksey Batrakov",
+        "Barış Alper Yılmaz",
+        "Rafael Leão",
+        "Yunus Akgün",
+        "Leroy Sané",
+        "Deniz Gül",
+        "Roland Sallai",
+        "Gabriel Sara",
+        "Davinson Sánchez",
+        "İlkay Gündoğan",
+        "Ismail Jakobs",
         "Uğurcan Çakır",
         "Günay Güvenç",
         "Jankat Yılmaz",
         "Arda Yılmaz",
         "Enes Emre Büyük",
         "El-Chadaille Bitshiabu",
-        "Ismail Jakobs",
-        "Davinson Sánchez",
         "Eren Elmalı",
         "Kaan Ayhan",
         "Abdülkerim Bardakcı",
@@ -301,30 +2537,20 @@
         "Wilfried Singo",
         "Arda Ünyay",
         "Eyüp Aydın",
-        "Gabriel Sara",
         "Lucas Torreira",
         "Mario Lemina",
         "Lesley Ugochukwu",
-        "İlkay Gündoğan",
         "Berat Luş",
         "Renato Nhaga",
-        "Aleksey Batrakov",
-        "Roland Sallai",
-        "Leroy Sané",
-        "Yunus Akgün",
-        "Deniz Gül",
-        "Rafael Leão",
         "Can Armando Güner",
-        "Victor Osimhen",
-        "Barış Alper Yılmaz",
         "Ada Yüzgeç"
       ],
       "suggested18": [
         "Victor Osimhen",
         "Aleksey Batrakov",
         "Barış Alper Yılmaz",
-        "Yunus Akgün",
         "Rafael Leão",
+        "Yunus Akgün",
         "Leroy Sané",
         "Deniz Gül",
         "Roland Sallai",
@@ -339,127 +2565,1994 @@
         "Enes Emre Büyük",
         "El-Chadaille Bitshiabu"
       ],
-      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "club",
+      "archiveOnly": [],
+      "contributions": {
+        "Victor Osimhen": {
+          "goals": 15,
+          "assists": 5
+        },
+        "Aleksey Batrakov": {
+          "goals": 3,
+          "assists": 12
+        },
+        "Barış Alper Yılmaz": {
+          "goals": 8,
+          "assists": 3
+        },
+        "Rafael Leão": {
+          "goals": 9,
+          "assists": 1
+        },
+        "Yunus Akgün": {
+          "goals": 4,
+          "assists": 6
+        },
+        "Leroy Sané": {
+          "goals": 3,
+          "assists": 2
+        },
+        "Deniz Gül": {
+          "goals": 2,
+          "assists": 3
+        },
+        "Roland Sallai": {
+          "goals": 0,
+          "assists": 4
+        },
+        "Gabriel Sara": {
+          "goals": 0,
+          "assists": 3
+        },
+        "Davinson Sánchez": {
+          "goals": 2,
+          "assists": 0
+        },
+        "İlkay Gündoğan": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Ismail Jakobs": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Uğurcan Çakır": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Günay Güvenç": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jankat Yılmaz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arda Yılmaz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Enes Emre Büyük": {
+          "goals": 0,
+          "assists": 0
+        },
+        "El-Chadaille Bitshiabu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Eren Elmalı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kaan Ayhan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Abdülkerim Bardakcı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kazımcan Karataş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Wilfried Singo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arda Ünyay": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Eyüp Aydın": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lucas Torreira": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mario Lemina": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Lesley Ugochukwu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Berat Luş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Renato Nhaga": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Can Armando Güner": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ada Yüzgeç": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Gaziantep FK": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://macakac.tr/takimlar/gaziantep-fk/kadro",
+      "players": [
+        "Alexandru Maxim",
+        "Trivante Vincent Stewart",
+        "Deian Sorescu",
+        "Halil Dervişoğlu",
+        "V. Gidado",
+        "Abena",
+        "Drissa Camara",
+        "Juninho Bacuna",
+        "Luis Perez",
+        "Arda Kızıldağ",
+        "Efe Sarikaya",
+        "Ulrich Meleke",
+        "Kacper Kozlowski",
+        "Mirza Cihan",
+        "Karamba Gassama",
+        "Serdar Dursun",
+        "Abakar Sylla",
+        "Sontje Hansen",
+        "Kerim Calhanoglu",
+        "Kacper Tobiasz",
+        "Enver Kulasin",
+        "Nazim Sangare",
+        "Ataberk Dadakdeniz",
+        "Ali Osman Kalin",
+        "Ogün Özçiçek",
+        "Sabahattin Destici",
+        "Cemilhan Aslan",
+        "İbrahim Kağan Alkış",
+        "Fuat Bavuk"
+      ],
+      "suggested18": [
+        "Alexandru Maxim",
+        "Trivante Vincent Stewart",
+        "Deian Sorescu",
+        "Halil Dervişoğlu",
+        "V. Gidado",
+        "Abena",
+        "Drissa Camara",
+        "Juninho Bacuna",
+        "Luis Perez",
+        "Arda Kızıldağ",
+        "Efe Sarikaya",
+        "Ulrich Meleke",
+        "Kacper Kozlowski",
+        "Mirza Cihan",
+        "Karamba Gassama",
+        "Serdar Dursun",
+        "Abakar Sylla",
+        "Sontje Hansen"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Alexandru Maxim": {
+          "goals": 2,
+          "assists": 2
+        },
+        "Trivante Vincent Stewart": {
+          "goals": 3,
+          "assists": 0
+        },
+        "Deian Sorescu": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Halil Dervişoğlu": {
+          "goals": 1,
+          "assists": 1
+        },
+        "V. Gidado": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Abena": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Drissa Camara": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Juninho Bacuna": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Luis Perez": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arda Kızıldağ": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Efe Sarikaya": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ulrich Meleke": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kacper Kozlowski": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mirza Cihan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Karamba Gassama": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Serdar Dursun": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Abakar Sylla": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sontje Hansen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kerim Calhanoglu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kacper Tobiasz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Enver Kulasin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nazim Sangare": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ataberk Dadakdeniz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ali Osman Kalin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ogün Özçiçek": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sabahattin Destici": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cemilhan Aslan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "İbrahim Kağan Alkış": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fuat Bavuk": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Gençlerbirliği": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.objektifspor.com/haber/genclerbirliginin-2026-2027-sezonu-resmi-a-takim-kadrosu-aciklandi-864.html",
+      "players": [
+        "Franco Daryl Tongya",
+        "Pedro Mendes",
+        "Sékou Koïta",
+        "Oğuzhan Ülgün",
+        "Tiago Gouveia",
+        "Abdurrahim Dursun",
+        "Adama Traore",
+        "Arda Çağan Çelik",
+        "Berk Deniz Çukurcu",
+        "Cheikh Niasse",
+        "Dimitrios Goutas",
+        "Fıratcan Üzüm",
+        "Furkan Ayaz Özcan",
+        "Gökhan Akkan",
+        "İrfan Can Eğribayat",
+        "Kevin Rodrigues",
+        "Metehan Baltacı",
+        "Muhammet Ensar Çavuşoğlu",
+        "Ousmane Diabate",
+        "Pedro Pereira",
+        "Prince Martor",
+        "Rafael Soares",
+        "Salih Uçan",
+        "Seyfi Toprak Kıskanç",
+        "Thalisson",
+        "Victor Orakpo",
+        "Yiğit Hamza Aydar",
+        "Zafer Göktuğ Erdem"
+      ],
+      "suggested18": [
+        "Franco Daryl Tongya",
+        "Pedro Mendes",
+        "Sékou Koïta",
+        "Oğuzhan Ülgün",
+        "Tiago Gouveia",
+        "Abdurrahim Dursun",
+        "Adama Traore",
+        "Arda Çağan Çelik",
+        "Berk Deniz Çukurcu",
+        "Cheikh Niasse",
+        "Dimitrios Goutas",
+        "Fıratcan Üzüm",
+        "Furkan Ayaz Özcan",
+        "Gökhan Akkan",
+        "İrfan Can Eğribayat",
+        "Kevin Rodrigues",
+        "Metehan Baltacı",
+        "Muhammet Ensar Çavuşoğlu"
+      ],
+      "sourceType": "federation-reported",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Franco Daryl Tongya": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Pedro Mendes": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Sékou Koïta": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Oğuzhan Ülgün": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Tiago Gouveia": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Abdurrahim Dursun": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Adama Traore": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arda Çağan Çelik": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Berk Deniz Çukurcu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cheikh Niasse": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dimitrios Goutas": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fıratcan Üzüm": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Furkan Ayaz Özcan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gökhan Akkan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "İrfan Can Eğribayat": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kevin Rodrigues": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Metehan Baltacı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Muhammet Ensar Çavuşoğlu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ousmane Diabate": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Pedro Pereira": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Prince Martor": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rafael Soares": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Salih Uçan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Seyfi Toprak Kıskanç": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Thalisson": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Victor Orakpo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yiğit Hamza Aydar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Zafer Göktuğ Erdem": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Göztepe": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.sporlook.com/takim/goztepe",
+      "players": [
+        "Juan",
+        "Janderson",
+        "Arda Okan Kurtulan",
+        "André Henrique",
+        "Faustino Anjorin",
+        "Armstrong",
+        "Efkan Bekiroğlu",
+        "Alexis Antunes",
+        "Richard Akonnor",
+        "Miroshi",
+        "Rhaldney",
+        "Arda Özçimen",
+        "Luka Gugeshashvili",
+        "Mehmet Şamil Öztürk",
+        "Nevzat Üzel",
+        "Taha Altıkardeş",
+        "Ege Yıldırım",
+        "Ogün Bayrak",
+        "Noah Sonko Sundberg",
+        "Furkan Bayır",
+        "Bekir Turaç Böke",
+        "Gökdeniz Bayrakdar",
+        "Alex Matos"
+      ],
+      "suggested18": [
+        "Juan",
+        "Janderson",
+        "Arda Okan Kurtulan",
+        "André Henrique",
+        "Faustino Anjorin",
+        "Armstrong",
+        "Efkan Bekiroğlu",
+        "Alexis Antunes",
+        "Richard Akonnor",
+        "Miroshi",
+        "Rhaldney",
+        "Arda Özçimen",
+        "Luka Gugeshashvili",
+        "Mehmet Şamil Öztürk",
+        "Nevzat Üzel",
+        "Taha Altıkardeş",
+        "Ege Yıldırım",
+        "Ogün Bayrak"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Juan": {
+          "goals": 5,
+          "assists": 5
+        },
+        "Janderson": {
+          "goals": 4,
+          "assists": 0
+        },
+        "Arda Okan Kurtulan": {
+          "goals": 1,
+          "assists": 3
+        },
+        "André Henrique": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Faustino Anjorin": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Armstrong": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Efkan Bekiroğlu": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Alexis Antunes": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Richard Akonnor": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Miroshi": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Rhaldney": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Arda Özçimen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Luka Gugeshashvili": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mehmet Şamil Öztürk": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Nevzat Üzel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Taha Altıkardeş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ege Yıldırım": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ogün Bayrak": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Noah Sonko Sundberg": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Furkan Bayır": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bekir Turaç Böke": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gökdeniz Bayrakdar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Alex Matos": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Inter": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Lautaro Martínez",
+        "Andy Diouf",
+        "Hakan Çalhanoğlu",
+        "Federico Dimarco",
+        "Ange-Yoan Bonny",
+        "Esposito",
+        "Nicolò Barella",
+        "Marcus Thuram"
+      ],
+      "suggested18": [
+        "Lautaro Martínez",
+        "Andy Diouf",
+        "Hakan Çalhanoğlu",
+        "Federico Dimarco",
+        "Ange-Yoan Bonny",
+        "Esposito",
+        "Nicolò Barella",
+        "Marcus Thuram"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Lautaro Martínez",
+        "Federico Dimarco",
+        "Andy Diouf",
+        "Nicolò Barella",
+        "Hakan Çalhanoğlu",
+        "Ange-Yoan Bonny",
+        "Marcus Thuram",
+        "Esposito"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Lautaro Martínez": {
+          "goals": 3,
+          "assists": 0
+        },
+        "Andy Diouf": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Hakan Çalhanoğlu": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Federico Dimarco": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Ange-Yoan Bonny": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Esposito": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Nicolò Barella": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Marcus Thuram": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Kasımpaşa": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://macakac.tr/takimlar/kasimpasa/kadro",
+      "players": [
+        "Adrian Benedyczak",
+        "Jesurun Rak-Sakyi",
+        "Ali Yavuz Kol",
+        "Haris Hajradinović",
+        "Güven Yalçın",
+        "Rafferty",
+        "Andreas Gianniotis",
+        "Claudio Winck",
+        "Adam Arous",
+        "Jakob Jessen",
+        "Atakan Müjde",
+        "Thiemoko Diarra",
+        "Mortadha Ben Ouanes",
+        "Kevin Mouanga",
+        "Andri Baldursson",
+        "Ömer Bayram",
+        "Kamil Ahmet Çörekçi",
+        "Sinan Alkaş",
+        "Ahmet Salih Arıcı",
+        "Ali Emre Yanar",
+        "Kerem Demirbay",
+        "Matei Ilie",
+        "Ahmet Taha Dağbaşı",
+        "Fousseni Diabaté",
+        "Sercan Deniz",
+        "Ayberk Karapo",
+        "Elson Mendes",
+        "Ege Albayrak",
+        "Emirhan Boz",
+        "Muhammed Emin Bektaş"
+      ],
+      "suggested18": [
+        "Adrian Benedyczak",
+        "Jesurun Rak-Sakyi",
+        "Ali Yavuz Kol",
+        "Haris Hajradinović",
+        "Güven Yalçın",
+        "Rafferty",
+        "Andreas Gianniotis",
+        "Claudio Winck",
+        "Adam Arous",
+        "Jakob Jessen",
+        "Atakan Müjde",
+        "Thiemoko Diarra",
+        "Mortadha Ben Ouanes",
+        "Kevin Mouanga",
+        "Andri Baldursson",
+        "Ömer Bayram",
+        "Kamil Ahmet Çörekçi",
+        "Sinan Alkaş"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Adrian Benedyczak": {
+          "goals": 10,
+          "assists": 2
+        },
+        "Jesurun Rak-Sakyi": {
+          "goals": 3,
+          "assists": 4
+        },
+        "Ali Yavuz Kol": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Haris Hajradinović": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Güven Yalçın": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Rafferty": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Andreas Gianniotis": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Claudio Winck": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Adam Arous": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jakob Jessen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Atakan Müjde": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Thiemoko Diarra": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mortadha Ben Ouanes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kevin Mouanga": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andri Baldursson": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ömer Bayram": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kamil Ahmet Çörekçi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sinan Alkaş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ahmet Salih Arıcı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ali Emre Yanar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Kerem Demirbay": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matei Ilie": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ahmet Taha Dağbaşı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fousseni Diabaté": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sercan Deniz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ayberk Karapo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Elson Mendes": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ege Albayrak": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emirhan Boz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Muhammed Emin Bektaş": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Kocaelispor": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://macakac.tr/takimlar/kocaelispor/kadro",
+      "players": [
+        "Daniel Agyei",
+        "Gonçalo Santos Sousa",
+        "Makana Rudi Baku",
+        "Florian Ayé",
+        "Berkan Kutlu",
+        "Metehan Altunbaş",
+        "Aleksandar Jovanovic",
+        "Anfernee Jamal Dijksteel",
+        "Muharrem Cinan",
+        "Tanguy Zoukrou",
+        "Emir Ortakaya",
+        "Matej Maglica",
+        "Tobias Gulliksen",
+        "Bruno Petkovic",
+        "Manuel Luis Da Silva Cafumana",
+        "Hulusi Destici",
+        "Mahamadou Susoho Sisoho",
+        "Bedirhan Yıldız",
+        "Massadio Haidara",
+        "Uğur Kaan Yıldız",
+        "Haydar Karataş",
+        "Onurcan Piri",
+        "Mustafa Ege Bilim",
+        "Onur Öztonga",
+        "Rigoberto Rivas",
+        "Tayfur Bingöl",
+        "Serhat Öztaşdelen",
+        "Talha Polat"
+      ],
+      "suggested18": [
+        "Daniel Agyei",
+        "Gonçalo Santos Sousa",
+        "Makana Rudi Baku",
+        "Florian Ayé",
+        "Berkan Kutlu",
+        "Metehan Altunbaş",
+        "Aleksandar Jovanovic",
+        "Anfernee Jamal Dijksteel",
+        "Muharrem Cinan",
+        "Tanguy Zoukrou",
+        "Emir Ortakaya",
+        "Matej Maglica",
+        "Tobias Gulliksen",
+        "Bruno Petkovic",
+        "Manuel Luis Da Silva Cafumana",
+        "Hulusi Destici",
+        "Mahamadou Susoho Sisoho",
+        "Bedirhan Yıldız"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Daniel Agyei": {
+          "goals": 2,
+          "assists": 4
+        },
+        "Gonçalo Santos Sousa": {
+          "goals": 2,
+          "assists": 4
+        },
+        "Makana Rudi Baku": {
+          "goals": 3,
+          "assists": 1
+        },
+        "Florian Ayé": {
+          "goals": 3,
+          "assists": 1
+        },
+        "Berkan Kutlu": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Metehan Altunbaş": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Aleksandar Jovanovic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Anfernee Jamal Dijksteel": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Muharrem Cinan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tanguy Zoukrou": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emir Ortakaya": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Matej Maglica": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tobias Gulliksen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bruno Petkovic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Manuel Luis Da Silva Cafumana": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Hulusi Destici": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mahamadou Susoho Sisoho": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bedirhan Yıldız": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Massadio Haidara": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Uğur Kaan Yıldız": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Haydar Karataş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Onurcan Piri": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mustafa Ege Bilim": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Onur Öztonga": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rigoberto Rivas": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tayfur Bingöl": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Serhat Öztaşdelen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Talha Polat": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Konyaspor": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.sporkolik.net/canli-skor/super-lig-oyunculari",
+      "players": [
+        "Jackson Muleka",
+        "D. Gonçalves",
+        "Enis Destan",
+        "Deniz Türüç",
+        "Jevtović",
+        "Colley",
+        "Luc Diarra Dompé",
+        "Arthur Masuaku",
+        "Bardhi",
+        "R. Tóth",
+        "Deniz Ertaş",
+        "Bahadır Han Güngördü",
+        "Egemen Aydin",
+        "Emir Gündoğdu",
+        "Ahmet Oğuz",
+        "Arif Boşluk",
+        "Adil Demirbağ",
+        "Uğurcan Yazğılı",
+        "Chidozie Awaziem",
+        "Ata Yanık",
+        "Yhoan Andzouana",
+        "Rayyan Baniya",
+        "Da Mata",
+        "Mücahit Ibrahimoglu",
+        "Omer Cobanoglu",
+        "Emir Bars",
+        "Melih İbrahimoğlu",
+        "Mostafa Mohamed"
+      ],
+      "suggested18": [
+        "Jackson Muleka",
+        "D. Gonçalves",
+        "Enis Destan",
+        "Deniz Türüç",
+        "Jevtović",
+        "Colley",
+        "Luc Diarra Dompé",
+        "Arthur Masuaku",
+        "Bardhi",
+        "R. Tóth",
+        "Deniz Ertaş",
+        "Bahadır Han Güngördü",
+        "Egemen Aydin",
+        "Emir Gündoğdu",
+        "Ahmet Oğuz",
+        "Arif Boşluk",
+        "Adil Demirbağ",
+        "Uğurcan Yazğılı"
+      ],
+      "sourceType": "secondary",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Jackson Muleka": {
+          "goals": 5,
+          "assists": 1
+        },
+        "D. Gonçalves": {
+          "goals": 1,
+          "assists": 3
+        },
+        "Enis Destan": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Deniz Türüç": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Jevtović": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Colley": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Luc Diarra Dompé": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Arthur Masuaku": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Bardhi": {
+          "goals": 0,
+          "assists": 1
+        },
+        "R. Tóth": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Deniz Ertaş": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bahadır Han Güngördü": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Egemen Aydin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emir Gündoğdu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ahmet Oğuz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arif Boşluk": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Adil Demirbağ": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Uğurcan Yazğılı": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Chidozie Awaziem": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ata Yanık": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yhoan Andzouana": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rayyan Baniya": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Da Mata": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mücahit Ibrahimoglu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Omer Cobanoglu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Emir Bars": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Melih İbrahimoğlu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Mostafa Mohamed": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "LASK": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Samuel Adeniran",
+        "Kasper Jørgensen",
+        "Sascha Horvath",
+        "Saša Kalajdžić",
+        "Robert Ljubičić",
+        "Kryštof Daněk",
+        "Moses Usor"
+      ],
+      "suggested18": [
+        "Samuel Adeniran",
+        "Kasper Jørgensen",
+        "Sascha Horvath",
+        "Saša Kalajdžić",
+        "Robert Ljubičić",
+        "Kryštof Daněk",
+        "Moses Usor"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Saša Kalajdžić",
+        "Sascha Horvath",
+        "Samuel Adeniran",
+        "Kryštof Daněk",
+        "Kasper Jørgensen",
+        "Moses Usor",
+        "Robert Ljubičić"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Samuel Adeniran": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Kasper Jørgensen": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Sascha Horvath": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Saša Kalajdžić": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Robert Ljubičić": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Kryštof Daněk": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Moses Usor": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Lille": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Ayase Ueda",
+        "Gaëtan Perrin"
+      ],
+      "suggested18": [
+        "Ayase Ueda",
+        "Gaëtan Perrin"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Ayase Ueda",
+        "Gaëtan Perrin"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Ayase Ueda": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Gaëtan Perrin": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Liverpool": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Bradley Barcola",
+        "Alexander Isak",
+        "Víctor Muñoz",
+        "Alexis Mac Allister",
+        "Rio Ngumoha",
+        "Lewis Koumas",
+        "Virgil van Dijk",
+        "Ryan Gravenberch",
+        "Treymaurice Nyoni",
+        "Dominik Szoboszlai"
+      ],
+      "suggested18": [
+        "Bradley Barcola",
+        "Alexander Isak",
+        "Víctor Muñoz",
+        "Alexis Mac Allister",
+        "Rio Ngumoha",
+        "Lewis Koumas",
+        "Virgil van Dijk",
+        "Ryan Gravenberch",
+        "Treymaurice Nyoni",
+        "Dominik Szoboszlai"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Alexander Isak",
+        "Víctor Muñoz",
+        "Bradley Barcola",
+        "Alexis Mac Allister",
+        "Rio Ngumoha",
+        "Ryan Gravenberch",
+        "Lewis Koumas",
+        "Treymaurice Nyoni",
+        "Virgil van Dijk",
+        "Dominik Szoboszlai"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Bradley Barcola": {
+          "goals": 3,
+          "assists": 0
+        },
+        "Alexander Isak": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Víctor Muñoz": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Alexis Mac Allister": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Rio Ngumoha": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Lewis Koumas": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Virgil van Dijk": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Ryan Gravenberch": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Treymaurice Nyoni": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Dominik Szoboszlai": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Manchester City": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Erling Haaland",
+        "Rayan Cherki",
+        "Jérémy Doku",
+        "Phil Foden",
+        "Floyd Samba",
+        "Iliman Ndiaye"
+      ],
+      "suggested18": [
+        "Erling Haaland",
+        "Rayan Cherki",
+        "Jérémy Doku",
+        "Phil Foden",
+        "Floyd Samba",
+        "Iliman Ndiaye"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Erling Haaland",
+        "Jérémy Doku",
+        "Rayan Cherki",
+        "Floyd Samba",
+        "Phil Foden",
+        "Iliman Ndiaye"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Erling Haaland": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Rayan Cherki": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Jérémy Doku": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Phil Foden": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Floyd Samba": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Iliman Ndiaye": {
+          "goals": 1,
+          "assists": 0
+        }
+      }
     },
     "Manchester United": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Bryan Mbeumo",
+        "Matheus Cunha",
+        "Marcus Rashford",
+        "Bruno Fernandes",
+        "Benjamin Šeško",
+        "Lisandro Martínez",
+        "Patrick Dorgu",
+        "Youri Tielemans",
+        "Joshua Zirkzee",
+        "Noussair Mazraoui",
+        "Diogo Dalot"
+      ],
+      "suggested18": [
+        "Bryan Mbeumo",
+        "Matheus Cunha",
+        "Marcus Rashford",
+        "Bruno Fernandes",
+        "Benjamin Šeško",
+        "Lisandro Martínez",
+        "Patrick Dorgu",
+        "Youri Tielemans",
+        "Joshua Zirkzee",
+        "Noussair Mazraoui",
+        "Diogo Dalot"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Matheus Cunha",
+        "Patrick Dorgu",
+        "Bruno Fernandes",
+        "Youri Tielemans",
+        "Benjamin Šeško",
+        "Bryan Mbeumo",
+        "Lisandro Martínez",
+        "Joshua Zirkzee",
+        "Marcus Rashford",
+        "Noussair Mazraoui",
+        "Diogo Dalot"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Bryan Mbeumo": {
+          "goals": 5,
+          "assists": 1
+        },
+        "Matheus Cunha": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Marcus Rashford": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Bruno Fernandes": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Benjamin Šeško": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Lisandro Martínez": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Patrick Dorgu": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Youri Tielemans": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Joshua Zirkzee": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Noussair Mazraoui": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Diogo Dalot": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Napoli": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Rasmus Højlund",
+        "Kevin De Bruyne",
+        "David Neres"
+      ],
+      "suggested18": [
+        "Rasmus Højlund",
+        "Kevin De Bruyne",
+        "David Neres"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Rasmus Højlund",
+        "Kevin De Bruyne",
+        "David Neres"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Rasmus Højlund": {
+          "goals": 2,
+          "assists": 2
+        },
+        "Kevin De Bruyne": {
+          "goals": 1,
+          "assists": 0
+        },
+        "David Neres": {
+          "goals": 1,
+          "assists": 0
+        }
+      }
     },
     "Porto": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Samu",
+        "Borja Sainz",
+        "Pepê",
+        "Santiago Giménez",
+        "Gabri Veiga",
+        "Jakub Kiwior",
+        "Victor Froholdt",
+        "Luís Gomes",
+        "Pablo Rosario"
+      ],
+      "suggested18": [
+        "Samu",
+        "Borja Sainz",
+        "Pepê",
+        "Santiago Giménez",
+        "Gabri Veiga",
+        "Jakub Kiwior",
+        "Victor Froholdt",
+        "Luís Gomes",
+        "Pablo Rosario"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Santiago Giménez",
+        "Luís Gomes",
+        "Gabri Veiga",
+        "Jakub Kiwior",
+        "Borja Sainz",
+        "Samu",
+        "Pepê",
+        "Victor Froholdt",
+        "Pablo Rosario"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Samu": {
+          "goals": 3,
+          "assists": 0
+        },
+        "Borja Sainz": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Pepê": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Santiago Giménez": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Gabri Veiga": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Jakub Kiwior": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Victor Froholdt": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Luís Gomes": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Pablo Rosario": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "PSG": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Ousmane Dembélé",
+        "Ferran Torres",
+        "Maghnes Akliouche",
+        "João Neves",
+        "Désiré Doué",
+        "Khvicha Kvaratskhelia",
+        "Dro Fernández",
+        "Fabián Ruiz",
+        "Nuno Mendes",
+        "Warren Zaïre-Emery",
+        "Achraf Hakimi"
+      ],
+      "suggested18": [
+        "Ousmane Dembélé",
+        "Ferran Torres",
+        "Maghnes Akliouche",
+        "João Neves",
+        "Désiré Doué",
+        "Khvicha Kvaratskhelia",
+        "Dro Fernández",
+        "Fabián Ruiz",
+        "Nuno Mendes",
+        "Warren Zaïre-Emery",
+        "Achraf Hakimi"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Ousmane Dembélé",
+        "Dro Fernández",
+        "Ferran Torres",
+        "Maghnes Akliouche",
+        "Fabián Ruiz",
+        "Désiré Doué",
+        "Warren Zaïre-Emery",
+        "Nuno Mendes",
+        "Khvicha Kvaratskhelia",
+        "João Neves",
+        "Achraf Hakimi"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Ousmane Dembélé": {
+          "goals": 3,
+          "assists": 3
+        },
+        "Ferran Torres": {
+          "goals": 3,
+          "assists": 0
+        },
+        "Maghnes Akliouche": {
+          "goals": 1,
+          "assists": 2
+        },
+        "João Neves": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Désiré Doué": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Khvicha Kvaratskhelia": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Dro Fernández": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Fabián Ruiz": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Nuno Mendes": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Warren Zaïre-Emery": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Achraf Hakimi": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "PSV": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Ivan Perišić",
+        "Dennis Man",
+        "Filip Kostić",
+        "Guus Til"
+      ],
+      "suggested18": [
+        "Ivan Perišić",
+        "Dennis Man",
+        "Filip Kostić",
+        "Guus Til"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Ivan Perišić",
+        "Filip Kostić",
+        "Dennis Man",
+        "Guus Til"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Ivan Perišić": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Dennis Man": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Filip Kostić": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Guus Til": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "RB Leipzig": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Rômulo",
+        "António Nusa",
+        "Brajan Gruda",
+        "David Raum",
+        "Christopher Nkunku",
+        "Willi Orbán",
+        "Johan Bakayoko"
+      ],
+      "suggested18": [
+        "Rômulo",
+        "António Nusa",
+        "Brajan Gruda",
+        "David Raum",
+        "Christopher Nkunku",
+        "Willi Orbán",
+        "Johan Bakayoko"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Rômulo",
+        "Johan Bakayoko",
+        "Christopher Nkunku",
+        "António Nusa",
+        "Brajan Gruda",
+        "David Raum",
+        "Willi Orbán"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Rômulo": {
+          "goals": 3,
+          "assists": 2
+        },
+        "António Nusa": {
+          "goals": 1,
+          "assists": 3
+        },
+        "Brajan Gruda": {
+          "goals": 3,
+          "assists": 0
+        },
+        "David Raum": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Christopher Nkunku": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Willi Orbán": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Johan Bakayoko": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "RC Lens": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Thorgan Hazard",
+        "Ivanović",
+        "Florian Thauvin",
+        "Kadile",
+        "Cuisance",
+        "Édouard",
+        "Skoras",
+        "Titraoui"
+      ],
+      "suggested18": [
+        "Thorgan Hazard",
+        "Ivanović",
+        "Florian Thauvin",
+        "Kadile",
+        "Cuisance",
+        "Édouard",
+        "Skoras",
+        "Titraoui"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Ivanović",
+        "Thorgan Hazard",
+        "Kadile",
+        "Cuisance",
+        "Skoras",
+        "Édouard",
+        "Florian Thauvin",
+        "Titraoui"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Thorgan Hazard": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Ivanović": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Florian Thauvin": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Kadile": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Cuisance": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Édouard": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Skoras": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Titraoui": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Real Betis": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Troy Parrott",
+        "Fran García",
+        "Juan Camilo Hernández",
+        "Abdessamad Ezzalzouli",
+        "Antony"
+      ],
+      "suggested18": [
+        "Troy Parrott",
+        "Fran García",
+        "Juan Camilo Hernández",
+        "Abdessamad Ezzalzouli",
+        "Antony"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Troy Parrott",
+        "Juan Camilo Hernández",
+        "Abdessamad Ezzalzouli",
+        "Fran García",
+        "Antony"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Troy Parrott": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Fran García": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Juan Camilo Hernández": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Abdessamad Ezzalzouli": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Antony": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Real Madrid": {
       "status": "club-source",
       "source": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/dorsales-del-real-madrid-para-la-temporada-2026-27-10-08-2026",
       "sourceChecked": "2026-11-29",
       "players": [
+        "Kylian Mbappé",
+        "Jude Bellingham",
+        "Vinícius Júnior",
+        "Yan Diomande",
+        "Eduardo Camavinga",
+        "Aurélien Tchouaméni",
+        "Arda Güler",
+        "Bernardo Silva",
         "Thibaut Courtois",
         "Andriy Lunin",
         "Asencio",
@@ -472,20 +4565,12 @@
         "Rüdiger",
         "F. Mendy",
         "Dumfries",
-        "Jude Bellingham",
-        "Eduardo Camavinga",
         "Valverde",
-        "Aurélien Tchouaméni",
-        "Arda Güler",
-        "Bernardo Silva",
         "Thiago",
-        "Vinícius Júnior",
         "Endrick",
-        "Kylian Mbappé",
         "Rodrygo",
         "C. Espí",
-        "Brahim",
-        "Yan Diomande"
+        "Brahim"
       ],
       "suggested18": [
         "Kylian Mbappé",
@@ -507,89 +4592,610 @@
         "Á. Carreras",
         "Rüdiger"
       ],
-      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "club",
+      "archiveOnly": [],
+      "contributions": {
+        "Kylian Mbappé": {
+          "goals": 4,
+          "assists": 2
+        },
+        "Jude Bellingham": {
+          "goals": 2,
+          "assists": 2
+        },
+        "Vinícius Júnior": {
+          "goals": 3,
+          "assists": 0
+        },
+        "Yan Diomande": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Eduardo Camavinga": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Aurélien Tchouaméni": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Arda Güler": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Bernardo Silva": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Thibaut Courtois": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andriy Lunin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Asencio": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Éder Militão": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Huijsen": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Trent": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Konaté": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cucurella": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Á. Carreras": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rüdiger": {
+          "goals": 0,
+          "assists": 0
+        },
+        "F. Mendy": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Dumfries": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Valverde": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Thiago": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Endrick": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Rodrygo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "C. Espí": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Brahim": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Sabah FK": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Patrik Orphe Mboma",
+        "Khaïem Parris",
+        "Joy-Lance Mickels",
+        "Aden McCarthy",
+        "Ivan Lepinjica",
+        "Tymoteusz Puchacz",
+        "Umarali Rakhmonaliyev"
+      ],
+      "suggested18": [
+        "Patrik Orphe Mboma",
+        "Khaïem Parris",
+        "Joy-Lance Mickels",
+        "Aden McCarthy",
+        "Ivan Lepinjica",
+        "Tymoteusz Puchacz",
+        "Umarali Rakhmonaliyev"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Khaïem Parris",
+        "Ivan Lepinjica",
+        "Joy-Lance Mickels",
+        "Patrik Orphe Mboma",
+        "Aden McCarthy",
+        "Tymoteusz Puchacz",
+        "Umarali Rakhmonaliyev"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Patrik Orphe Mboma": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Khaïem Parris": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Joy-Lance Mickels": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Aden McCarthy": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Ivan Lepinjica": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Tymoteusz Puchacz": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Umarali Rakhmonaliyev": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Samsunspor": {
-      "status": "pending",
-      "source": null,
-      "players": [],
-      "suggested18": []
+      "status": "club-source",
+      "source": "https://www.hedefhalk.com/samsunsporun-tffye-bildirdigi-27-kisilik-kadro-belli-oldu/1830994",
+      "players": [
+        "Mohamed Bayo",
+        "Emre Kılınç",
+        "Tanguy Coulibaly",
+        "Afonso Sousa",
+        "Celil Yüksel",
+        "Josafat Mendes",
+        "Yalçın Kayan",
+        "Bedirhan Çetin",
+        "Bilal Bayazıt",
+        "Efe Yiğit Üstün",
+        "Elayis Tavşan",
+        "Elliot Watt",
+        "Enes Alkar",
+        "Fatih Kaya",
+        "Gabriele Guarino",
+        "Haluk Mustafa Tan",
+        "Igor Drapinski",
+        "Jaurès Assoumou",
+        "Logi Tomasson",
+        "Muhammet Talha Akyüz",
+        "Okan Kocuk",
+        "Oskar Øhlenschlæger",
+        "Saikouba Jarju",
+        "Samed Onur",
+        "Strahinja Erakovic",
+        "Yirigue Sekongo",
+        "Yunus Emre Çift"
+      ],
+      "suggested18": [
+        "Mohamed Bayo",
+        "Emre Kılınç",
+        "Tanguy Coulibaly",
+        "Afonso Sousa",
+        "Celil Yüksel",
+        "Josafat Mendes",
+        "Yalçın Kayan",
+        "Bedirhan Çetin",
+        "Bilal Bayazıt",
+        "Efe Yiğit Üstün",
+        "Elayis Tavşan",
+        "Elliot Watt",
+        "Enes Alkar",
+        "Fatih Kaya",
+        "Gabriele Guarino",
+        "Haluk Mustafa Tan",
+        "Igor Drapinski",
+        "Jaurès Assoumou"
+      ],
+      "sourceType": "federation-reported",
+      "sourceChecked": "2026-11-30",
+      "archiveOnly": [],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Mohamed Bayo": {
+          "goals": 3,
+          "assists": 1
+        },
+        "Emre Kılınç": {
+          "goals": 2,
+          "assists": 0
+        },
+        "Tanguy Coulibaly": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Afonso Sousa": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Celil Yüksel": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Josafat Mendes": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Yalçın Kayan": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Bedirhan Çetin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Bilal Bayazıt": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Efe Yiğit Üstün": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Elayis Tavşan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Elliot Watt": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Enes Alkar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fatih Kaya": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Gabriele Guarino": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Haluk Mustafa Tan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Igor Drapinski": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Jaurès Assoumou": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Logi Tomasson": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Muhammet Talha Akyüz": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Okan Kocuk": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Oskar Øhlenschlæger": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Saikouba Jarju": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samed Onur": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Strahinja Erakovic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yirigue Sekongo": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Yunus Emre Çift": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "Shakhtar Donetsk": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Kauã Elias",
+        "Alisson Santana",
+        "Oleh Ocheretko",
+        "Pedro Henrique"
+      ],
+      "suggested18": [
+        "Kauã Elias",
+        "Alisson Santana",
+        "Oleh Ocheretko",
+        "Pedro Henrique"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Alisson Santana",
+        "Oleh Ocheretko",
+        "Kauã Elias",
+        "Pedro Henrique"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Kauã Elias": {
+          "goals": 1,
+          "assists": 3
+        },
+        "Alisson Santana": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Oleh Ocheretko": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Pedro Henrique": {
+          "goals": 1,
+          "assists": 0
+        }
+      }
     },
     "Slavia Prag": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Mojmír Chytil",
+        "Wiktor Nowak",
+        "Danijel Šturm",
+        "Emmanuel Dennis",
+        "Mubarak Suleiman",
+        "Oscar Kubrak (?)",
+        "Michal Sadílek",
+        "Samuel K. (?)",
+        "Emmanuel Ayaosi"
+      ],
+      "suggested18": [
+        "Mojmír Chytil",
+        "Wiktor Nowak",
+        "Danijel Šturm",
+        "Emmanuel Dennis",
+        "Mubarak Suleiman",
+        "Oscar Kubrak (?)",
+        "Michal Sadílek",
+        "Samuel K. (?)",
+        "Emmanuel Ayaosi"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Mojmír Chytil",
+        "Danijel Šturm",
+        "Oscar Kubrak (?)",
+        "Emmanuel Dennis",
+        "Michal Sadílek",
+        "Samuel K. (?)",
+        "Wiktor Nowak",
+        "Mubarak Suleiman",
+        "Emmanuel Ayaosi"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Mojmír Chytil": {
+          "goals": 3,
+          "assists": 1
+        },
+        "Wiktor Nowak": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Danijel Šturm": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Emmanuel Dennis": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Mubarak Suleiman": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Oscar Kubrak (?)": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Michal Sadílek": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Samuel K. (?)": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Emmanuel Ayaosi": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Slovan Bratislava": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Sulejman Camara",
+        "Tigran Barseghyan"
+      ],
+      "suggested18": [
+        "Sulejman Camara",
+        "Tigran Barseghyan"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Sulejman Camara",
+        "Tigran Barseghyan"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Sulejman Camara": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Tigran Barseghyan": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Sporting CP": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Luis Suárez",
+        "Nestory Irankunda",
+        "Geny Catamo",
+        "Rodrigo Salazar",
+        "Doumbia",
+        "Jesse Derry",
+        "Fotis Ioannidis",
+        "J. Simões"
+      ],
+      "suggested18": [
+        "Luis Suárez",
+        "Nestory Irankunda",
+        "Geny Catamo",
+        "Rodrigo Salazar",
+        "Doumbia",
+        "Jesse Derry",
+        "Fotis Ioannidis",
+        "J. Simões"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Rodrigo Salazar",
+        "Jesse Derry",
+        "Luis Suárez",
+        "Nestory Irankunda",
+        "Geny Catamo",
+        "Fotis Ioannidis",
+        "Doumbia",
+        "J. Simões"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Luis Suárez": {
+          "goals": 4,
+          "assists": 1
+        },
+        "Nestory Irankunda": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Geny Catamo": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Rodrigo Salazar": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Doumbia": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Jesse Derry": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Fotis Ioannidis": {
+          "goals": 0,
+          "assists": 1
+        },
+        "J. Simões": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Trabzonspor": {
       "status": "club-source",
       "source": "https://www.trabzonspor.org.tr/tr/branslar/futbol/a-takimi-5?tab=oyuncu",
       "sourceChecked": "2026-11-29",
       "players": [
+        "Ernest Muçi",
+        "Paul Onuachu",
+        "Mohamed Salah",
+        "Franculino",
+        "Aral Şimşir",
+        "Noah Saviolo",
+        "C. Nwaiwu",
+        "Metehan Mimaroğlu",
+        "Mustafa Eskihellaç",
+        "Ozan Tufan",
         "Ahmet Doğan Yıldırım",
         "Andre Onana",
         "Onuralp Çevikkan",
         "Erol Can Çolak",
         "Samet Akaydin",
         "Stefan Savic",
-        "Mustafa Eskihellaç",
         "Wagner Pina",
-        "Chibuike Nwaiwu",
         "Cenk Özkacar",
         "Arseniy Batagov",
         "Sidny Lopes Cabral",
         "Batista Mendy",
         "Okay Yokuşlu",
         "Fabinho Tavares",
-        "Ernest Muçi",
         "Benjamin Bouchouari",
-        "Ozan Tufan",
         "Ruslan Malinovskyi",
         "Tim Jabol-Folcarelli",
         "Melih Kabasakal",
-        "Aral Şimşir",
         "Cihan Çanak",
-        "Noah Saviolo",
-        "Franculino Dju",
-        "Mohamed Salah",
         "Umut Nayir",
-        "Paul Onuachu",
-        "Metehan Mimaroğlu",
         "Ali Habeşoğlu"
       ],
       "suggested18": [
         "Ernest Muçi",
         "Paul Onuachu",
         "Mohamed Salah",
+        "Franculino",
         "Aral Şimşir",
         "Noah Saviolo",
+        "C. Nwaiwu",
+        "Metehan Mimaroğlu",
         "Mustafa Eskihellaç",
         "Ozan Tufan",
-        "Metehan Mimaroğlu",
         "Ahmet Doğan Yıldırım",
         "Andre Onana",
         "Onuralp Çevikkan",
@@ -597,29 +5203,273 @@
         "Samet Akaydin",
         "Stefan Savic",
         "Wagner Pina",
-        "Chibuike Nwaiwu",
-        "Cenk Özkacar",
-        "Arseniy Batagov"
+        "Cenk Özkacar"
       ],
-      "selectionMethod": "Official first-team pool; suggested 18 prioritize previous simulation goal/assist involvement, then club listing order; editable per match."
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "sourceType": "club",
+      "archiveOnly": [],
+      "contributions": {
+        "Ernest Muçi": {
+          "goals": 6,
+          "assists": 4
+        },
+        "Paul Onuachu": {
+          "goals": 5,
+          "assists": 5
+        },
+        "Mohamed Salah": {
+          "goals": 4,
+          "assists": 4
+        },
+        "Franculino": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Aral Şimşir": {
+          "goals": 1,
+          "assists": 1
+        },
+        "Noah Saviolo": {
+          "goals": 0,
+          "assists": 2
+        },
+        "C. Nwaiwu": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Metehan Mimaroğlu": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Mustafa Eskihellaç": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Ozan Tufan": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Ahmet Doğan Yıldırım": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Andre Onana": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Onuralp Çevikkan": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Erol Can Çolak": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Samet Akaydin": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Stefan Savic": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Wagner Pina": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cenk Özkacar": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Arseniy Batagov": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Sidny Lopes Cabral": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Batista Mendy": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Okay Yokuşlu": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Fabinho Tavares": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Benjamin Bouchouari": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ruslan Malinovskyi": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Tim Jabol-Folcarelli": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Melih Kabasakal": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Cihan Çanak": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Umut Nayir": {
+          "goals": 0,
+          "assists": 0
+        },
+        "Ali Habeşoğlu": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
     },
     "VfB Stuttgart": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Deniz Undav",
+        "Ermedin Demirović",
+        "Angelo Stiller",
+        "Lorenz Assignon"
+      ],
+      "suggested18": [
+        "Deniz Undav",
+        "Ermedin Demirović",
+        "Angelo Stiller",
+        "Lorenz Assignon"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Deniz Undav",
+        "Angelo Stiller",
+        "Ermedin Demirović",
+        "Lorenz Assignon"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Deniz Undav": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Ermedin Demirović": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Angelo Stiller": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Lorenz Assignon": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Viking FK": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Erik Botheim",
+        "Peter Christiansen",
+        "Zlatko Tripić",
+        "Henrik Bjørdal",
+        "Henrik Falchener",
+        "Moi",
+        "Kristoffer Haugen"
+      ],
+      "suggested18": [
+        "Erik Botheim",
+        "Peter Christiansen",
+        "Zlatko Tripić",
+        "Henrik Bjørdal",
+        "Henrik Falchener",
+        "Moi",
+        "Kristoffer Haugen"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Peter Christiansen",
+        "Henrik Bjørdal",
+        "Erik Botheim",
+        "Zlatko Tripić",
+        "Moi",
+        "Kristoffer Haugen",
+        "Henrik Falchener"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Erik Botheim": {
+          "goals": 5,
+          "assists": 0
+        },
+        "Peter Christiansen": {
+          "goals": 2,
+          "assists": 2
+        },
+        "Zlatko Tripić": {
+          "goals": 1,
+          "assists": 2
+        },
+        "Henrik Bjørdal": {
+          "goals": 0,
+          "assists": 2
+        },
+        "Henrik Falchener": {
+          "goals": 1,
+          "assists": 0
+        },
+        "Moi": {
+          "goals": 0,
+          "assists": 1
+        },
+        "Kristoffer Haugen": {
+          "goals": 0,
+          "assists": 1
+        }
+      }
     },
     "Villarreal": {
       "status": "pending",
       "source": null,
-      "players": [],
-      "suggested18": []
+      "players": [
+        "Georges Mikautadze",
+        "Gerard Moreno",
+        "Tani Oluwaseyi"
+      ],
+      "suggested18": [
+        "Georges Mikautadze",
+        "Gerard Moreno",
+        "Tani Oluwaseyi"
+      ],
+      "sourceType": "simulation-history",
+      "archiveOnly": [
+        "Tani Oluwaseyi",
+        "Georges Mikautadze",
+        "Gerard Moreno"
+      ],
+      "selectionMethod": "Simulation goals + assists (both competitions), goals as tiebreaker; external roster pool and archive names; source type recorded separately.",
+      "contributions": {
+        "Georges Mikautadze": {
+          "goals": 2,
+          "assists": 3
+        },
+        "Gerard Moreno": {
+          "goals": 2,
+          "assists": 1
+        },
+        "Tani Oluwaseyi": {
+          "goals": 1,
+          "assists": 0
+        }
+      }
     }
   }
 }
