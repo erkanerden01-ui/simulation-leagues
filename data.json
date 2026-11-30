@@ -5718,8 +5718,91 @@
           "week": 13,
           "home": "Alanyaspor",
           "away": "Konyaspor",
-          "status": "scheduled",
-          "videoId": "bOJnodVXOwk"
+          "status": "finished",
+          "videoId": "bOJnodVXOwk",
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "playerStats": [
+            {
+              "team": "Alanyaspor",
+              "player": "Ianis Hagi",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Alanyaspor",
+              "player": "Hwang Ui-jo",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Konyaspor",
+              "scorerTeam": "Alanyaspor",
+              "scorer": "Paulo Victor",
+              "assist": null,
+              "type": "Kendi kalesine",
+              "score": "0-1"
+            },
+            {
+              "team": "Alanyaspor",
+              "scorerTeam": "Alanyaspor",
+              "scorer": "Ianis Hagi",
+              "assist": "Hwang Ui-jo",
+              "type": "Normal",
+              "score": "1-1"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 1,
+          "assists": 1,
+          "unassisted": 1,
+          "rosterSnapshots": {
+            "Alanyaspor": [
+              "Paulo Victor",
+              "Ianis Hagi",
+              "Hwang Ui-jo",
+              "Iván Cédric",
+              "Florent Hadergjonaj",
+              "Ruan Pereira Duarte",
+              "Ben Ali",
+              "Makouta",
+              "Baran Ali Gezek",
+              "Mert Furkan Bayram",
+              "Mahmut Can Kara",
+              "Fatih Aksoy",
+              "Fidan Aliti",
+              "Nuno Lima",
+              "Bedirhan Özyurt",
+              "Bilal Demirağ",
+              "Yusuf Özdemir",
+              "Şahin Dik"
+            ],
+            "Konyaspor": [
+              "Jackson Muleka",
+              "D. Gonçalves",
+              "Enis Destan",
+              "Deniz Türüç",
+              "Jevtović",
+              "Colley",
+              "Luc Diarra Dompé",
+              "Arthur Masuaku",
+              "Bardhi",
+              "R. Tóth",
+              "Deniz Ertaş",
+              "Bahadır Han Güngördü",
+              "Egemen Aydin",
+              "Emir Gündoğdu",
+              "Ahmet Oğuz",
+              "Arif Boşluk",
+              "Adil Demirbağ",
+              "Uğurcan Yazğılı"
+            ]
+          },
+          "recordedAt": "2026-11-30T13:18:33.089Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-13-3",
@@ -7588,6 +7671,13 @@
           "count": 2
         },
         {
+          "team": "Alanyaspor",
+          "player": "Hwang Ui-jo",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
           "team": "Eyüpspor",
           "player": "Ahmed Abdullahi",
           "goals": 2,
@@ -7604,13 +7694,6 @@
         {
           "team": "Trabzonspor",
           "player": "Franculino",
-          "goals": 2,
-          "assists": 1,
-          "count": 2
-        },
-        {
-          "team": "Alanyaspor",
-          "player": "Hwang Ui-jo",
           "goals": 2,
           "assists": 1,
           "count": 2
@@ -7688,6 +7771,13 @@
         {
           "team": "Eyüpspor",
           "player": "Yusuf Barası",
+          "goals": 2,
+          "assists": 0,
+          "count": 2
+        },
+        {
+          "team": "Alanyaspor",
+          "player": "Ianis Hagi",
           "goals": 2,
           "assists": 0,
           "count": 2
@@ -7975,13 +8065,6 @@
         {
           "team": "Beşiktaş",
           "player": "Emirhan Topçu",
-          "goals": 1,
-          "assists": 0,
-          "count": 1
-        },
-        {
-          "team": "Alanyaspor",
-          "player": "Ianis Hagi",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -8360,6 +8443,13 @@
           "count": 2
         },
         {
+          "team": "Alanyaspor",
+          "player": "Hwang Ui-jo",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
           "team": "Göztepe",
           "player": "André Henrique",
           "goals": 1,
@@ -8537,13 +8627,6 @@
         {
           "team": "Trabzonspor",
           "player": "Franculino",
-          "goals": 2,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Alanyaspor",
-          "player": "Hwang Ui-jo",
           "goals": 2,
           "assists": 1,
           "count": 1
@@ -8949,7 +9032,7 @@
         "10": 23,
         "11": 36,
         "12": 37,
-        "13": 7
+        "13": 8
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -9015,9 +9098,9 @@
           "assists": 37
         },
         "13": {
-          "matches": 3,
-          "goals": 7,
-          "assists": 7
+          "matches": 4,
+          "goals": 9,
+          "assists": 8
         }
       },
       "source": {
