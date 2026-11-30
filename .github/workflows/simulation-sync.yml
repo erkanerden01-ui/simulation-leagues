@@ -1,0 +1,39 @@
+name: Simulation Leagues sync
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: simulation-leagues-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate results and find new full-match videos
+        id: sync
+        shell: bash
+        run: |
+          set +e
+          node scripts/sync.mjs --run
+          rc=$?
+          set -e
+          if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then exit "$rc"; fi
+          echo "feed_status=$rc" >> "$GITHUB_OUTPUT"
+      - name: Commit actual changes only
+        shell: bash
+        run: |
+          if git diff --quiet -- data.json index.html; then exit 0; fi
+          git config user.name "simulation-leagues-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json index.html
+          git commit -m "Synchronize simulation statistics and video links"
+          git push origin HEAD:main
+      - name: Report unavailable YouTube feed
+        if: steps.sync.outputs.feed_status == '2'
+        run: |
+          echo "::warning::YouTube full-match feed unavailable; existing links are preserved."

@@ -1,0 +1,82 @@
+import fs from 'node:fs';
+const channel='UCj3iRWx82P6pbTIgMpV_vmA';
+const clone=x=>JSON.parse(JSON.stringify(x));
+const norm=s=>String(s).toLocaleLowerCase('tr').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/ø/g,'o').replace(/[^a-z0-9]/g,'');
+const aliases={'AEK Athens':['AEK Atina','AEK'],'AS Roma':['Roma'],'Sabah FK':['Sabah'],'RC Lens':['Lens'],'VfB Stuttgart':['Stuttgart'],'LASK':['LASK Linz'],'Bayern Münih':['Bayern Munich'],'Bodø/Glimt':['Bodo Glimt'],'Borussia Dortmund':['Dortmund'],'Manchester United':['Man United','Man Utd'],'Manchester City':['Man City'],'PSG':['Paris Saint Germain'],'Sporting CP':['Sporting','Sporting Lizbon'],'Viking FK':['Viking'],'Slavia Prag':['Slavia Prague'],'Slovan Bratislava':['Slovan'],'RB Leipzig':['Leipzig'],'PSV':['PSV Eindhoven'],'Club Brugge':['Brugge'],'Gaziantep FK':['Gaziantep'],'Amed SK':['Amedspor','Amed'],'Çorum FK':['Çorum'],'Erzurum FK':['Erzurumspor FK','Erzurumspor'],'Çaykur Rizespor':['Rizespor'],'Başakşehir':['İstanbul Başakşehir','RAMS Başakşehir'],'Alanyaspor':['Corendon Alanyaspor']};
+const variants=n=>[n,...(aliases[n]||[])].map(norm);
+const fin=m=>m.status==='finished';
+function assert(x,m){if(!x)throw Error(m)}
+function audit(d){
+ const used=new Set(),ids=new Set();let result={};
+ for(const [k,l] of Object.entries(d.leagues)){
+  let goals=0,assists=0,own=0,finished=0;const totals=new Map();
+  for(const m of l.matches){
+   assert(!ids.has(m.id),'Duplicate match '+m.id);ids.add(m.id);
+   assert(l.teams[m.home]&&l.teams[m.away]&&m.home!==m.away,'Invalid fixture '+m.id);
+   if(m.videoId){assert(/^[\w-]{11}$/.test(m.videoId)&&!used.has(m.videoId),'Invalid or duplicate video '+m.id);used.add(m.videoId)}
+   if(!fin(m))continue;finished++;
+   assert(Number.isInteger(m.homeGoals)&&Number.isInteger(m.awayGoals)&&m.homeGoals>=0&&m.awayGoals>=0,'Invalid score '+m.id);
+   const rows=m.playerStats||[],g=rows.reduce((s,p)=>s+p.goals,0),a=rows.reduce((s,p)=>s+p.assists,0);
+   assert(g+(m.ownGoals||0)===m.homeGoals+m.awayGoals,'Goal mismatch '+m.id);
+   assert(m.assists==null||m.assists===a,'Assist mismatch '+m.id);
+   goals+=g;assists+=a;own+=m.ownGoals||0;
+   for(const p of rows){assert([m.home,m.away].includes(p.team)&&Number.isInteger(p.goals)&&Number.isInteger(p.assists)&&p.goals>=0&&p.assists>=0,'Invalid player '+m.id);const id=JSON.stringify([p.team,p.player]),v=totals.get(id)||{team:p.team,player:p.player,goals:0,assists:0};v.goals+=p.goals;v.assists+=p.assists;totals.set(id,v)}
+  }
+  // Recompute only derived ranks; retain original order for equally ranked players.
+  for(const kind of ['goals','assists']){
+   const prior=new Map((l[kind]||[]).map((r,i)=>[JSON.stringify([r.team,r.player]),i])),other=kind==='goals'?'assists':'goals';
+   const next=[...totals.values()].filter(p=>p[kind]>0).map(p=>({...p,count:p[kind]})).sort((a,b)=>b.count-a.count||(k==='ucl'?a.player.localeCompare(b.player,'tr'):b[other]-a[other])||(prior.get(JSON.stringify([a.team,a.player]))??9999)-(prior.get(JSON.stringify([b.team,b.player]))??9999)||a.player.localeCompare(b.player,'tr'));
+   const old=l[kind]||[],signature=x=>x.map(p=>[p.team,p.player,p.goals,p.assists,p.count]);
+   if(JSON.stringify(signature(old))!==JSON.stringify(signature(next)))l[kind]=next;
+  }
+  const byWeek=new Map();for(const m of l.matches.filter(fin)){let x=byWeek.get(m.week)||{matches:0,goals:0,assists:0,ownGoals:0,penalties:0};x.matches++;x.goals+=m.homeGoals+m.awayGoals;x.assists+=m.playerStats.reduce((s,p)=>s+p.assists,0);x.ownGoals+=m.ownGoals||0;x.penalties+=(m.goalEvents||[]).filter(e=>e.type==='Penaltı').length;byWeek.set(m.week,x)}
+  const latest=Math.max(0,...byWeek.keys());if(l.statsWeek!==latest)l.statsWeek=latest;if(!l.snapshot&&l.snapshotWeek!==latest)l.snapshotWeek=latest;
+  // Maintain original weekly formats and retain unrelated metadata.
+  for(const [week,x] of byWeek){
+   if(Array.isArray(l.weeklyStats)){const prev=l.weeklyStats.find(r=>r.week===week),fields={week,...x};if(!prev||Object.entries(fields).some(([n,v])=>prev[n]!==v)){l.weeklyStats=l.weeklyStats.filter(r=>r.week!==week).concat({...prev,...fields}).sort((a,b)=>a.week-b.week)}const a=l.weeklyAssists.find(r=>r.week===week);if(!a||a.assists!==x.assists)l.weeklyAssists=l.weeklyAssists.filter(r=>r.week!==week).concat({week,assists:x.assists}).sort((a,b)=>a.week-b.week)}
+   else{const prev=l.weeklyStats[week]||{},fields={matches:x.matches,goals:x.goals,assists:x.assists};if(Object.entries(fields).some(([n,v])=>prev[n]!==v))l.weeklyStats[week]={...prev,...fields};if(l.weeklyAssists[week]!==x.assists)l.weeklyAssists[week]=x.assists}
+  }
+  result[k]={finished,goals:goals+own,assists,latest};
+ }
+ return result;
+}
+function decode(s){return s.replace(/&(#x[0-9a-f]+|#[0-9]+|amp|lt|gt|quot|apos);/gi,(_,e)=>{if(e[0]==='#'){let n=e[1].toLowerCase()==='x'?parseInt(e.slice(2),16):parseInt(e.slice(1),10);return n<=0x10ffff?String.fromCodePoint(n):''}return {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"}[e.toLowerCase()]||''})}
+function parseFeed(xml){
+ const tag=(s,n)=>decode(s.match(new RegExp('<'+n+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+n+'>'))?.[1]||'');
+ return [...xml.matchAll(/<entry(?:\s[^>]*)?>([\s\S]*?)<\/entry>/g)].map(m=>({id:tag(m[1],'yt:videoId'),channel:tag(m[1],'yt:channelId'),title:tag(m[1],'title'),link:m[1].match(/<link[^>]+href=["']([^"']+)["']/)?.[1]||''})).filter(v=>v.channel===channel&&/^[\w-]{11}$/.test(v.id)&&!v.link.includes('/shorts/'));
+}
+function linkVideos(d,videos){
+ const used=new Set(Object.values(d.leagues).flatMap(l=>l.matches).map(m=>m.videoId).filter(Boolean));let added=[];
+ for(const v of videos){
+  if(v.channel!==channel||used.has(v.id)||!/^[\w-]{11}$/.test(v.id)||/shorts|özet|highlights|#short/i.test(v.title))continue;
+  const title=v.title.split('|').map(s=>s.trim()),comp=norm(title.slice(1).join(' '));
+  const k=comp.includes('fc27')&&comp.includes('simulasyon')?(comp.includes('sampiyonlarligi')?'ucl':comp.includes('superlig')?'sl':null):null;
+  const wk=v.title.match(/(?:hafta\s*(\d+)|(\d+)\.?\s*hafta)/i),parts=title[0].split(/\s+[-–—]\s+/);
+  if(!k||!wk||parts.length!==2)continue;
+  const w=+(wk[1]||wk[2]),matches=d.leagues[k].matches.filter(m=>m.week===w&&variants(m.home).includes(norm(parts[0]))&&variants(m.away).includes(norm(parts[1])));
+  if(matches.length!==1||matches[0].videoId)continue;
+  // Attach only exact full-match titles from the long-form uploads playlist; prepublished fixtures may receive a link too.
+  const m=matches[0];m.videoId=v.id;m.videoTitle=v.title;used.add(v.id);added.push(m.id);
+ }
+ return added;
+}
+async function main(){
+ const raw=fs.readFileSync('data.json','utf8'),d=JSON.parse(raw),before=JSON.stringify(d),report=audit(d);
+ let added=[],feedError=null;
+ try{
+  // The long-form uploads playlist excludes Shorts. Do not fall back to the general feed.
+  const u='https://www.youtube.com/feeds/videos.xml?playlist_id=UULF'+channel.slice(2);
+  const response=await fetch(u,{signal:AbortSignal.timeout(20000),headers:{'User-Agent':'Simulation-Leagues-Stats/1.0'}});
+  if(!response.ok)throw Error('YouTube feed HTTP '+response.status);
+  const xml=await response.text(),videos=parseFeed(xml);if(!xml.includes('<feed')||!videos.length)throw Error('No verified long-form feed entries');
+  added=linkVideos(d,videos);audit(d);
+ }catch(e){feedError=e.message;console.warn(feedError)}
+ if(JSON.stringify(d)!==before){
+  const next=JSON.stringify(d,null,2)+'\n',html=fs.readFileSync('index.html','utf8'),pattern=/<script id="data" type="application\/json">[\s\S]*?<\/script>/;
+  assert(pattern.test(html),'Missing bundled data');const updated=html.replace(pattern,()=>'<script id="data" type="application/json">\n'+next.replace(/</g,'\\u003c')+'</script>');
+  fs.writeFileSync('data.json',next);fs.writeFileSync('index.html',updated);
+ }
+ console.log(JSON.stringify({report,added,feedError,changed:JSON.stringify(d)!==before}));
+ if(feedError)process.exitCode=2;
+}
+if(process.argv.includes('--run'))await main();
