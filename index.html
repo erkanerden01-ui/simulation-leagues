@@ -404,6 +404,43 @@ body.league-detail-mode{height:100vh;height:100dvh;min-height:0;overflow:hidden;
 .adv-rank .form-five{margin-top:3px}.adv-rank .form-chip{width:16px;height:16px;font-size:9px}.club-table .form-chip{width:16px;height:18px;font-size:10px}.club-table .form-five{gap:2px}
 @media(min-width:721px) and (max-width:1450px){.dash-table .dash-gd,.dash-table .dash-stat{display:none}}
 @media(max-width:720px){.form-five{gap:2px}.form-five .form-chip{width:16px;height:18px;font-size:9px}.dash-table .form-cell{width:62px}.dash-table .form-chip{width:10px;height:14px;font-size:8px}.dash-table .dash-stat,.dash-table .dash-gd{display:none}.club-table .form-chip{width:13px;height:16px;font-size:9px}}
+/* Dashboard standings: fit all five form boxes without horizontal overflow. */
+.dash-panel[data-kind="standings"] .dash-body{min-width:0;container-type:inline-size;overflow-x:hidden}
+.dash-panel[data-kind="standings"] .dash-table{width:100%;max-width:100%;table-layout:fixed;border-spacing:0}
+.dash-panel[data-kind="standings"] .dash-table th,.dash-panel[data-kind="standings"] .dash-table td{padding-left:2px;padding-right:2px;box-sizing:border-box}
+.dash-panel[data-kind="standings"] .dash-table th:first-child,.dash-panel[data-kind="standings"] .dash-table td:first-child{width:43px;padding-left:3px;padding-right:1px}
+.dash-panel[data-kind="standings"] .dash-table .rank-number{min-width:14px}
+.dash-panel[data-kind="standings"] .dash-table .rank-move{min-width:19px;gap:1px}
+.dash-panel[data-kind="standings"] .dash-table .team{width:auto;min-width:0;overflow:hidden}
+.dash-panel[data-kind="standings"] .dash-table .teamrow{width:100%;min-width:0;gap:4px;font-size:11px}
+.dash-panel[data-kind="standings"] .dash-table .teamrow>span:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dash-panel[data-kind="standings"] .dash-table .dash-stat{display:table-cell;width:23px}
+.dash-panel[data-kind="standings"] .dash-table .dash-gd{display:table-cell;width:30px}
+.dash-panel[data-kind="standings"] .dash-table .dash-pts,.dash-panel[data-kind="standings"] .dash-table .points{width:25px}
+.dash-panel[data-kind="standings"] .dash-table th.form-cell,.dash-panel[data-kind="standings"] .dash-table td.form-cell{width:82px;padding-left:2px;padding-right:2px;text-align:center}
+.dash-panel[data-kind="standings"] .dash-table .form-five{display:inline-flex;gap:2px;max-width:100%;white-space:nowrap}
+.dash-panel[data-kind="standings"] .dash-table .form-chip{width:14px;height:16px;font-size:9px;border-radius:3px}
+@container (max-width:340px){
+.dash-panel[data-kind="standings"] .dash-table th:first-child,.dash-panel[data-kind="standings"] .dash-table td:first-child{width:37px}
+.dash-panel[data-kind="standings"] .dash-table .rank-number{min-width:12px}
+.dash-panel[data-kind="standings"] .dash-table .rank-move{min-width:16px;font-size:8px}
+.dash-panel[data-kind="standings"] .dash-table .dash-stat{width:21px}
+.dash-panel[data-kind="standings"] .dash-table .dash-gd{width:26px}
+.dash-panel[data-kind="standings"] .dash-table .dash-pts,.dash-panel[data-kind="standings"] .dash-table .points{width:23px}
+.dash-panel[data-kind="standings"] .dash-table th.form-cell,.dash-panel[data-kind="standings"] .dash-table td.form-cell{width:68px}
+.dash-panel[data-kind="standings"] .dash-table .form-five{gap:1px}
+.dash-panel[data-kind="standings"] .dash-table .form-chip{width:12px;height:15px;font-size:8px}
+.dash-panel[data-kind="standings"] .dash-table .teamrow{font-size:10px;gap:3px}
+}
+@container (max-width:275px){
+.dash-panel[data-kind="standings"] .dash-table th:first-child,.dash-panel[data-kind="standings"] .dash-table td:first-child{width:33px}
+.dash-panel[data-kind="standings"] .dash-table .dash-stat{width:18px}
+.dash-panel[data-kind="standings"] .dash-table .dash-gd{width:23px}
+.dash-panel[data-kind="standings"] .dash-table .dash-pts,.dash-panel[data-kind="standings"] .dash-table .points{width:21px}
+.dash-panel[data-kind="standings"] .dash-table th.form-cell,.dash-panel[data-kind="standings"] .dash-table td.form-cell{width:58px}
+.dash-panel[data-kind="standings"] .dash-table .form-chip{width:10px;height:14px;font-size:8px}
+}
+
 /* All clubs remain in the race plot; compact legend with optional emphasis. */
 .club-grid:has(.club-race-legend){grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
 .club-race-legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:3px 6px;padding:5px 0}
