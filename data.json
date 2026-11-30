@@ -117,7 +117,7 @@
         }
       },
       "expectedMatches": 9,
-      "snapshotWeek": 12,
+      "snapshotWeek": 13,
       "snapshot": null,
       "matches": [
         {
@@ -5641,10 +5641,127 @@
           "week": 13,
           "home": "Gaziantep FK",
           "away": "Amed SK",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "DBjePvqYip0",
           "videoTitle": "Gaziantep FK - Amed SK | FC 27 Süper Lig Simülasyonu | 13. Hafta",
-          "videoUpcoming": true
+          "videoUpcoming": true,
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "playerStats": [
+            {
+              "team": "Amed SK",
+              "player": "Dia Saba",
+              "goals": 1,
+              "assists": 2
+            },
+            {
+              "team": "Amed SK",
+              "player": "Gift Orban",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Gaziantep FK",
+              "player": "Kacper Kozlowski",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Gaziantep FK",
+              "player": "V. Gidado",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Amed SK",
+              "player": "Yira Collins Sor",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Amed SK",
+              "scorerTeam": "Amed SK",
+              "scorer": "Dia Saba",
+              "assist": "Gift Orban",
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "Gaziantep FK",
+              "scorerTeam": "Gaziantep FK",
+              "scorer": "Kacper Kozlowski",
+              "assist": "V. Gidado",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Amed SK",
+              "scorerTeam": "Amed SK",
+              "scorer": "Gift Orban",
+              "assist": "Dia Saba",
+              "type": "Normal",
+              "score": "1-2"
+            },
+            {
+              "team": "Amed SK",
+              "scorerTeam": "Amed SK",
+              "scorer": "Yira Collins Sor",
+              "assist": "Dia Saba",
+              "type": "Normal",
+              "score": "1-3"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 4,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Gaziantep FK": [
+              "Alexandru Maxim",
+              "Trivante Vincent Stewart",
+              "Deian Sorescu",
+              "Halil Dervişoğlu",
+              "V. Gidado",
+              "Abena",
+              "Drissa Camara",
+              "Juninho Bacuna",
+              "Luis Perez",
+              "Arda Kızıldağ",
+              "Efe Sarikaya",
+              "Ulrich Meleke",
+              "Kacper Kozlowski",
+              "Mirza Cihan",
+              "Karamba Gassama",
+              "Serdar Dursun",
+              "Abakar Sylla",
+              "Sontje Hansen"
+            ],
+            "Amed SK": [
+              "Gift Orban",
+              "Dia Saba",
+              "Yira Collins Sor",
+              "Samuel Ballet",
+              "Mehmet Yeşil",
+              "Diagne",
+              "Emmanuel Orban",
+              "Miraç Acer",
+              "David Robert Bates",
+              "Lumbardh Dellova",
+              "Cem Üstündağ",
+              "Ermal Krasniqi",
+              "Furkan Soyalp",
+              "Cengiz Umut Meraş",
+              "Gökhan Gül",
+              "Muhammed Hasan Yıldırım",
+              "Rayan Ny Alna Arnaldo Raveloson",
+              "Mustafa Burak Bozan"
+            ]
+          },
+          "recordedAt": "2026-11-30T12:02:03.011Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-13-5",
@@ -7009,1603 +7126,1624 @@
         {
           "team": "Galatasaray",
           "player": "Victor Osimhen",
-          "count": 11,
           "goals": 11,
-          "assists": 4
+          "assists": 4,
+          "count": 11
         },
         {
           "team": "Kasımpaşa",
           "player": "Adrian Benedyczak",
-          "count": 10,
           "goals": 10,
-          "assists": 2
+          "assists": 2,
+          "count": 10
         },
         {
           "team": "Çaykur Rizespor",
           "player": "Ali Sowe",
-          "count": 10,
           "goals": 10,
-          "assists": 1
+          "assists": 1,
+          "count": 10
         },
         {
           "team": "Çorum FK",
           "player": "Jesús Andrés Ramírez",
-          "count": 9,
           "goals": 9,
-          "assists": 4
+          "assists": 4,
+          "count": 9
         },
         {
           "team": "Galatasaray",
           "player": "Rafael Leão",
-          "count": 8,
           "goals": 8,
-          "assists": 1
+          "assists": 1,
+          "count": 8
         },
         {
           "team": "Başakşehir",
           "player": "Eldor Shomurodov",
-          "count": 7,
           "goals": 7,
-          "assists": 4
+          "assists": 4,
+          "count": 7
         },
         {
           "team": "Fenerbahçe",
           "player": "Mason Greenwood",
-          "count": 7,
           "goals": 7,
-          "assists": 3
+          "assists": 3,
+          "count": 7
         },
         {
           "team": "Beşiktaş",
           "player": "Dušan Vlahović",
-          "count": 7,
           "goals": 7,
-          "assists": 2
+          "assists": 2,
+          "count": 7
         },
         {
           "team": "Trabzonspor",
           "player": "Ernest Muçi",
-          "count": 6,
           "goals": 6,
-          "assists": 4
+          "assists": 4,
+          "count": 6
         },
         {
           "team": "Fenerbahçe",
           "player": "Romelu Lukaku",
-          "count": 6,
           "goals": 6,
-          "assists": 4
+          "assists": 4,
+          "count": 6
         },
         {
           "team": "Başakşehir",
           "player": "Andreas Skov Olsen",
-          "count": 6,
           "goals": 6,
-          "assists": 3
+          "assists": 3,
+          "count": 6
         },
         {
           "team": "Göztepe",
           "player": "Juan",
-          "count": 5,
           "goals": 5,
-          "assists": 5
+          "assists": 5,
+          "count": 5
         },
         {
           "team": "Fenerbahçe",
           "player": "Oğuz Aydın",
-          "count": 5,
           "goals": 5,
-          "assists": 5
+          "assists": 5,
+          "count": 5
         },
         {
           "team": "Trabzonspor",
           "player": "Paul Onuachu",
-          "count": 5,
           "goals": 5,
-          "assists": 5
+          "assists": 5,
+          "count": 5
         },
         {
           "team": "Fenerbahçe",
           "player": "Kerem Aktürkoğlu",
-          "count": 5,
           "goals": 5,
-          "assists": 3
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Barış Alper Yılmaz",
-          "count": 5,
-          "goals": 5,
-          "assists": 1
-        },
-        {
-          "team": "Konyaspor",
-          "player": "Jackson Muleka",
-          "count": 5,
-          "goals": 5,
-          "assists": 1
-        },
-        {
-          "team": "Erzurum FK",
-          "player": "Eren Tozlu",
-          "count": 5,
-          "goals": 5,
-          "assists": 0
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Mohamed Salah",
-          "count": 4,
-          "goals": 4,
-          "assists": 4
-        },
-        {
-          "team": "Eyüpspor",
-          "player": "Bilal Boutobba",
-          "count": 4,
-          "goals": 4,
-          "assists": 2
+          "assists": 3,
+          "count": 5
         },
         {
           "team": "Amed SK",
           "player": "Gift Orban",
-          "count": 4,
+          "goals": 5,
+          "assists": 2,
+          "count": 5
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Barış Alper Yılmaz",
+          "goals": 5,
+          "assists": 1,
+          "count": 5
+        },
+        {
+          "team": "Konyaspor",
+          "player": "Jackson Muleka",
+          "goals": 5,
+          "assists": 1,
+          "count": 5
+        },
+        {
+          "team": "Erzurum FK",
+          "player": "Eren Tozlu",
+          "goals": 5,
+          "assists": 0,
+          "count": 5
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Mohamed Salah",
           "goals": 4,
-          "assists": 1
+          "assists": 4,
+          "count": 4
+        },
+        {
+          "team": "Eyüpspor",
+          "player": "Bilal Boutobba",
+          "goals": 4,
+          "assists": 2,
+          "count": 4
         },
         {
           "team": "Göztepe",
           "player": "Janderson",
-          "count": 4,
           "goals": 4,
-          "assists": 0
+          "assists": 0,
+          "count": 4
         },
         {
           "team": "Kasımpaşa",
           "player": "Jesurun Rak-Sakyi",
-          "count": 3,
           "goals": 3,
-          "assists": 4
-        },
-        {
-          "team": "Kocaelispor",
-          "player": "Florian Ayé",
-          "count": 3,
-          "goals": 3,
-          "assists": 1
-        },
-        {
-          "team": "Erzurum FK",
-          "player": "Gyrano Kerk",
-          "count": 3,
-          "goals": 3,
-          "assists": 1
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Leroy Sané",
-          "count": 3,
-          "goals": 3,
-          "assists": 1
-        },
-        {
-          "team": "Kocaelispor",
-          "player": "Makana Rudi Baku",
-          "count": 3,
-          "goals": 3,
-          "assists": 1
-        },
-        {
-          "team": "Samsunspor",
-          "player": "Mohamed Bayo",
-          "count": 3,
-          "goals": 3,
-          "assists": 1
-        },
-        {
-          "team": "Gaziantep FK",
-          "player": "Trivante Vincent Stewart",
-          "count": 3,
-          "goals": 3,
-          "assists": 0
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Aleksey Batrakov",
-          "count": 2,
-          "goals": 2,
-          "assists": 8
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Yunus Akgün",
-          "count": 2,
-          "goals": 2,
-          "assists": 5
-        },
-        {
-          "team": "Kocaelispor",
-          "player": "Daniel Agyei",
-          "count": 2,
-          "goals": 2,
-          "assists": 4
-        },
-        {
-          "team": "Kocaelispor",
-          "player": "Gonçalo Santos Sousa",
-          "count": 2,
-          "goals": 2,
-          "assists": 4
-        },
-        {
-          "team": "Başakşehir",
-          "player": "Davie Selke",
-          "count": 2,
-          "goals": 2,
-          "assists": 3
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Deniz Gül",
-          "count": 2,
-          "goals": 2,
-          "assists": 3
-        },
-        {
-          "team": "Gaziantep FK",
-          "player": "Alexandru Maxim",
-          "count": 2,
-          "goals": 2,
-          "assists": 2
-        },
-        {
-          "team": "Çorum FK",
-          "player": "Cengiz Ünder",
-          "count": 2,
-          "goals": 2,
-          "assists": 2
+          "assists": 4,
+          "count": 3
         },
         {
           "team": "Amed SK",
           "player": "Dia Saba",
-          "count": 2,
+          "goals": 3,
+          "assists": 4,
+          "count": 3
+        },
+        {
+          "team": "Kocaelispor",
+          "player": "Florian Ayé",
+          "goals": 3,
+          "assists": 1,
+          "count": 3
+        },
+        {
+          "team": "Erzurum FK",
+          "player": "Gyrano Kerk",
+          "goals": 3,
+          "assists": 1,
+          "count": 3
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Leroy Sané",
+          "goals": 3,
+          "assists": 1,
+          "count": 3
+        },
+        {
+          "team": "Kocaelispor",
+          "player": "Makana Rudi Baku",
+          "goals": 3,
+          "assists": 1,
+          "count": 3
+        },
+        {
+          "team": "Samsunspor",
+          "player": "Mohamed Bayo",
+          "goals": 3,
+          "assists": 1,
+          "count": 3
+        },
+        {
+          "team": "Gaziantep FK",
+          "player": "Trivante Vincent Stewart",
+          "goals": 3,
+          "assists": 0,
+          "count": 3
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Aleksey Batrakov",
           "goals": 2,
-          "assists": 2
+          "assists": 8,
+          "count": 2
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Yunus Akgün",
+          "goals": 2,
+          "assists": 5,
+          "count": 2
+        },
+        {
+          "team": "Kocaelispor",
+          "player": "Daniel Agyei",
+          "goals": 2,
+          "assists": 4,
+          "count": 2
+        },
+        {
+          "team": "Kocaelispor",
+          "player": "Gonçalo Santos Sousa",
+          "goals": 2,
+          "assists": 4,
+          "count": 2
+        },
+        {
+          "team": "Başakşehir",
+          "player": "Davie Selke",
+          "goals": 2,
+          "assists": 3,
+          "count": 2
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Deniz Gül",
+          "goals": 2,
+          "assists": 3,
+          "count": 2
+        },
+        {
+          "team": "Gaziantep FK",
+          "player": "Alexandru Maxim",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Çorum FK",
+          "player": "Cengiz Ünder",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
         },
         {
           "team": "Alanyaspor",
           "player": "Iván Cédric",
-          "count": 2,
           "goals": 2,
-          "assists": 2
+          "assists": 2,
+          "count": 2
         },
         {
           "team": "Beşiktaş",
           "player": "Leandro Trossard",
-          "count": 2,
           "goals": 2,
-          "assists": 2
+          "assists": 2,
+          "count": 2
         },
         {
           "team": "Fenerbahçe",
           "player": "Vedat Muriqi",
-          "count": 2,
           "goals": 2,
-          "assists": 2
+          "assists": 2,
+          "count": 2
         },
         {
           "team": "Beşiktaş",
           "player": "Václav Černý",
-          "count": 2,
           "goals": 2,
-          "assists": 2
+          "assists": 2,
+          "count": 2
         },
         {
           "team": "Eyüpspor",
           "player": "Ahmed Abdullahi",
-          "count": 2,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 2
         },
         {
           "team": "Çorum FK",
           "player": "Alexandros Kyziridis",
-          "count": 2,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 2
         },
         {
           "team": "Trabzonspor",
           "player": "Franculino",
-          "count": 2,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 2
         },
         {
           "team": "Alanyaspor",
           "player": "Hwang Ui-jo",
-          "count": 2,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 2
         },
         {
           "team": "Eyüpspor",
           "player": "Lenny Pintor",
-          "count": 2,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 2
         },
         {
           "team": "Başakşehir",
           "player": "Umut Bozok",
-          "count": 2,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 2
         },
         {
           "team": "Göztepe",
           "player": "Armstrong",
-          "count": 2,
           "goals": 2,
-          "assists": 0
+          "assists": 0,
+          "count": 2
         },
         {
           "team": "Galatasaray",
           "player": "Davinson Sánchez",
-          "count": 2,
           "goals": 2,
-          "assists": 0
+          "assists": 0,
+          "count": 2
         },
         {
           "team": "Fenerbahçe",
           "player": "Dorgeles Nene",
-          "count": 2,
           "goals": 2,
-          "assists": 0
+          "assists": 0,
+          "count": 2
         },
         {
           "team": "Samsunspor",
           "player": "Emre Kılınç",
-          "count": 2,
           "goals": 2,
-          "assists": 0
+          "assists": 0,
+          "count": 2
         },
         {
           "team": "Çaykur Rizespor",
           "player": "Emrecan Bulut",
-          "count": 2,
           "goals": 2,
-          "assists": 0
+          "assists": 0,
+          "count": 2
         },
         {
           "team": "Göztepe",
           "player": "Faustino Anjorin",
-          "count": 2,
           "goals": 2,
-          "assists": 0
+          "assists": 0,
+          "count": 2
         },
         {
           "team": "Fenerbahçe",
           "player": "Mattéo Guendouzi",
-          "count": 2,
           "goals": 2,
-          "assists": 0
+          "assists": 0,
+          "count": 2
         },
         {
           "team": "Çorum FK",
           "player": "Youssoufa Moukoko",
-          "count": 2,
           "goals": 2,
-          "assists": 0
+          "assists": 0,
+          "count": 2
         },
         {
           "team": "Eyüpspor",
           "player": "Yusuf Barası",
-          "count": 2,
           "goals": 2,
-          "assists": 0
+          "assists": 0,
+          "count": 2
         },
         {
           "team": "Fenerbahçe",
           "player": "İrfan Can Kahveci",
-          "count": 1,
           "goals": 1,
-          "assists": 8
+          "assists": 8,
+          "count": 1
         },
         {
           "team": "Çaykur Rizespor",
           "player": "Ahmed Kutucu",
-          "count": 1,
           "goals": 1,
-          "assists": 4
+          "assists": 4,
+          "count": 1
         },
         {
           "team": "Çaykur Rizespor",
           "player": "Qazim Laçi",
-          "count": 1,
           "goals": 1,
-          "assists": 4
+          "assists": 4,
+          "count": 1
         },
         {
           "team": "Eyüpspor",
           "player": "Abdelhamid Sabiri",
-          "count": 1,
           "goals": 1,
-          "assists": 3
+          "assists": 3,
+          "count": 1
         },
         {
           "team": "Göztepe",
           "player": "Arda Okan Kurtulan",
-          "count": 1,
           "goals": 1,
-          "assists": 3
+          "assists": 3,
+          "count": 1
         },
         {
           "team": "Konyaspor",
           "player": "D. Gonçalves",
-          "count": 1,
           "goals": 1,
-          "assists": 3
+          "assists": 3,
+          "count": 1
         },
         {
           "team": "Başakşehir",
           "player": "Ivan Brnić",
-          "count": 1,
           "goals": 1,
-          "assists": 3
+          "assists": 3,
+          "count": 1
         },
         {
           "team": "Beşiktaş",
           "player": "Oh Hyeon Gyu",
-          "count": 1,
           "goals": 1,
-          "assists": 3
+          "assists": 3,
+          "count": 1
+        },
+        {
+          "team": "Amed SK",
+          "player": "Yira Collins Sor",
+          "goals": 1,
+          "assists": 3,
+          "count": 1
         },
         {
           "team": "Göztepe",
           "player": "André Henrique",
-          "count": 1,
           "goals": 1,
-          "assists": 2
+          "assists": 2,
+          "count": 1
         },
         {
           "team": "Gaziantep FK",
           "player": "Deian Sorescu",
-          "count": 1,
           "goals": 1,
-          "assists": 2
+          "assists": 2,
+          "count": 1
         },
         {
           "team": "Alanyaspor",
           "player": "Florent Hadergjonaj",
-          "count": 1,
           "goals": 1,
-          "assists": 2
+          "assists": 2,
+          "count": 1
         },
         {
           "team": "Göztepe",
           "player": "Alexis Antunes",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Kasımpaşa",
           "player": "Ali Yavuz Kol",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Trabzonspor",
           "player": "Aral Şimşir",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Alanyaspor",
           "player": "Ben Ali",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Başakşehir",
           "player": "Edin Višća",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Göztepe",
           "player": "Efkan Bekiroğlu",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Konyaspor",
           "player": "Enis Destan",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Beşiktaş",
           "player": "Ernest Poku",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Gençlerbirliği",
           "player": "Franco Daryl Tongya",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Gaziantep FK",
           "player": "Halil Dervişoğlu",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Eyüpspor",
           "player": "Konrad Michalak",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Erzurum FK",
           "player": "M. Rodríguez",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Beşiktaş",
           "player": "Orkun Kökçü",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Alanyaspor",
           "player": "Ruan Pereira Duarte",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Amed SK",
           "player": "Samuel Ballet",
-          "count": 1,
           "goals": 1,
-          "assists": 1
-        },
-        {
-          "team": "Gaziantep FK",
-          "player": "Abena",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Çaykur Rizespor",
-          "player": "Adedire Mebude",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Alanyaspor",
-          "player": "Baran Ali Gezek",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Kocaelispor",
-          "player": "Berkan Kutlu",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Erzurum FK",
-          "player": "Brandon Baiye",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "C. Nwaiwu",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Konyaspor",
-          "player": "Colley",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Amed SK",
-          "player": "Diagne",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Çorum FK",
-          "player": "E. Gürlük",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Eyüpspor",
-          "player": "El Yamiq",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Emirhan Topçu",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Alanyaspor",
-          "player": "Ianis Hagi",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Konyaspor",
-          "player": "Jevtović",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Konyaspor",
-          "player": "Luc Diarra Dompé",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Amed SK",
-          "player": "Mehmet Yeşil",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Kocaelispor",
-          "player": "Metehan Altunbaş",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Metehan Mimaroğlu",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Erzurum FK",
-          "player": "Owusu",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Gençlerbirliği",
-          "player": "Pedro Mendes",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Rashica",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Gençlerbirliği",
-          "player": "Sékou Koïta",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "team": "Samsunspor",
-          "player": "Tanguy Coulibaly",
-          "count": 1,
-          "goals": 1,
-          "assists": 0
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Gaziantep FK",
           "player": "V. Gidado",
-          "count": 1,
           "goals": 1,
-          "assists": 0
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Gaziantep FK",
+          "player": "Abena",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Çaykur Rizespor",
+          "player": "Adedire Mebude",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Alanyaspor",
+          "player": "Baran Ali Gezek",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Kocaelispor",
+          "player": "Berkan Kutlu",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Erzurum FK",
+          "player": "Brandon Baiye",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "C. Nwaiwu",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Konyaspor",
+          "player": "Colley",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Amed SK",
+          "player": "Diagne",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Çorum FK",
+          "player": "E. Gürlük",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Eyüpspor",
+          "player": "El Yamiq",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Emirhan Topçu",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Alanyaspor",
+          "player": "Ianis Hagi",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Konyaspor",
+          "player": "Jevtović",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Konyaspor",
+          "player": "Luc Diarra Dompé",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Amed SK",
+          "player": "Mehmet Yeşil",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Kocaelispor",
+          "player": "Metehan Altunbaş",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Metehan Mimaroğlu",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Erzurum FK",
+          "player": "Owusu",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Gençlerbirliği",
+          "player": "Pedro Mendes",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Rashica",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Gençlerbirliği",
+          "player": "Sékou Koïta",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Samsunspor",
+          "player": "Tanguy Coulibaly",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Gaziantep FK",
+          "player": "Kacper Kozlowski",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
         }
       ],
       "assists": [
         {
           "team": "Galatasaray",
           "player": "Aleksey Batrakov",
-          "count": 8,
           "goals": 2,
-          "assists": 8
+          "assists": 8,
+          "count": 8
         },
         {
           "team": "Fenerbahçe",
           "player": "İrfan Can Kahveci",
-          "count": 8,
           "goals": 1,
-          "assists": 8
+          "assists": 8,
+          "count": 8
         },
         {
           "team": "Göztepe",
           "player": "Juan",
-          "count": 5,
           "goals": 5,
-          "assists": 5
+          "assists": 5,
+          "count": 5
         },
         {
           "team": "Fenerbahçe",
           "player": "Oğuz Aydın",
-          "count": 5,
           "goals": 5,
-          "assists": 5
+          "assists": 5,
+          "count": 5
         },
         {
           "team": "Trabzonspor",
           "player": "Paul Onuachu",
-          "count": 5,
           "goals": 5,
-          "assists": 5
+          "assists": 5,
+          "count": 5
         },
         {
           "team": "Galatasaray",
           "player": "Yunus Akgün",
-          "count": 5,
           "goals": 2,
-          "assists": 5
+          "assists": 5,
+          "count": 5
         },
         {
           "team": "Galatasaray",
           "player": "Victor Osimhen",
-          "count": 4,
           "goals": 11,
-          "assists": 4
+          "assists": 4,
+          "count": 4
         },
         {
           "team": "Çorum FK",
           "player": "Jesús Andrés Ramírez",
-          "count": 4,
           "goals": 9,
-          "assists": 4
+          "assists": 4,
+          "count": 4
         },
         {
           "team": "Başakşehir",
           "player": "Eldor Shomurodov",
-          "count": 4,
           "goals": 7,
-          "assists": 4
+          "assists": 4,
+          "count": 4
         },
         {
           "team": "Trabzonspor",
           "player": "Ernest Muçi",
-          "count": 4,
           "goals": 6,
-          "assists": 4
+          "assists": 4,
+          "count": 4
         },
         {
           "team": "Fenerbahçe",
           "player": "Romelu Lukaku",
-          "count": 4,
           "goals": 6,
-          "assists": 4
+          "assists": 4,
+          "count": 4
         },
         {
           "team": "Trabzonspor",
           "player": "Mohamed Salah",
-          "count": 4,
           "goals": 4,
-          "assists": 4
+          "assists": 4,
+          "count": 4
         },
         {
           "team": "Kasımpaşa",
           "player": "Jesurun Rak-Sakyi",
-          "count": 4,
           "goals": 3,
-          "assists": 4
-        },
-        {
-          "team": "Kocaelispor",
-          "player": "Daniel Agyei",
-          "count": 4,
-          "goals": 2,
-          "assists": 4
-        },
-        {
-          "team": "Kocaelispor",
-          "player": "Gonçalo Santos Sousa",
-          "count": 4,
-          "goals": 2,
-          "assists": 4
-        },
-        {
-          "team": "Çaykur Rizespor",
-          "player": "Ahmed Kutucu",
-          "count": 4,
-          "goals": 1,
-          "assists": 4
-        },
-        {
-          "team": "Çaykur Rizespor",
-          "player": "Qazim Laçi",
-          "count": 4,
-          "goals": 1,
-          "assists": 4
-        },
-        {
-          "team": "Fenerbahçe",
-          "player": "Mason Greenwood",
-          "count": 3,
-          "goals": 7,
-          "assists": 3
-        },
-        {
-          "team": "Başakşehir",
-          "player": "Andreas Skov Olsen",
-          "count": 3,
-          "goals": 6,
-          "assists": 3
-        },
-        {
-          "team": "Fenerbahçe",
-          "player": "Kerem Aktürkoğlu",
-          "count": 3,
-          "goals": 5,
-          "assists": 3
-        },
-        {
-          "team": "Başakşehir",
-          "player": "Davie Selke",
-          "count": 3,
-          "goals": 2,
-          "assists": 3
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Deniz Gül",
-          "count": 3,
-          "goals": 2,
-          "assists": 3
-        },
-        {
-          "team": "Eyüpspor",
-          "player": "Abdelhamid Sabiri",
-          "count": 3,
-          "goals": 1,
-          "assists": 3
-        },
-        {
-          "team": "Göztepe",
-          "player": "Arda Okan Kurtulan",
-          "count": 3,
-          "goals": 1,
-          "assists": 3
-        },
-        {
-          "team": "Konyaspor",
-          "player": "D. Gonçalves",
-          "count": 3,
-          "goals": 1,
-          "assists": 3
-        },
-        {
-          "team": "Başakşehir",
-          "player": "Ivan Brnić",
-          "count": 3,
-          "goals": 1,
-          "assists": 3
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Oh Hyeon Gyu",
-          "count": 3,
-          "goals": 1,
-          "assists": 3
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Gabriel Sara",
-          "count": 3,
-          "goals": 0,
-          "assists": 3
-        },
-        {
-          "team": "Erzurum FK",
-          "player": "Ibrahim Diabaté",
-          "count": 3,
-          "goals": 0,
-          "assists": 3
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Roland Sallai",
-          "count": 3,
-          "goals": 0,
-          "assists": 3
-        },
-        {
-          "team": "Amed SK",
-          "player": "Yira Collins Sor",
-          "count": 3,
-          "goals": 0,
-          "assists": 3
-        },
-        {
-          "team": "Kasımpaşa",
-          "player": "Adrian Benedyczak",
-          "count": 2,
-          "goals": 10,
-          "assists": 2
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Dušan Vlahović",
-          "count": 2,
-          "goals": 7,
-          "assists": 2
-        },
-        {
-          "team": "Eyüpspor",
-          "player": "Bilal Boutobba",
-          "count": 2,
-          "goals": 4,
-          "assists": 2
-        },
-        {
-          "team": "Gaziantep FK",
-          "player": "Alexandru Maxim",
-          "count": 2,
-          "goals": 2,
-          "assists": 2
-        },
-        {
-          "team": "Çorum FK",
-          "player": "Cengiz Ünder",
-          "count": 2,
-          "goals": 2,
-          "assists": 2
+          "assists": 4,
+          "count": 4
         },
         {
           "team": "Amed SK",
           "player": "Dia Saba",
-          "count": 2,
-          "goals": 2,
-          "assists": 2
+          "goals": 3,
+          "assists": 4,
+          "count": 4
         },
         {
-          "team": "Alanyaspor",
-          "player": "Iván Cédric",
-          "count": 2,
+          "team": "Kocaelispor",
+          "player": "Daniel Agyei",
           "goals": 2,
-          "assists": 2
+          "assists": 4,
+          "count": 4
         },
         {
-          "team": "Beşiktaş",
-          "player": "Leandro Trossard",
-          "count": 2,
+          "team": "Kocaelispor",
+          "player": "Gonçalo Santos Sousa",
           "goals": 2,
-          "assists": 2
+          "assists": 4,
+          "count": 4
+        },
+        {
+          "team": "Çaykur Rizespor",
+          "player": "Ahmed Kutucu",
+          "goals": 1,
+          "assists": 4,
+          "count": 4
+        },
+        {
+          "team": "Çaykur Rizespor",
+          "player": "Qazim Laçi",
+          "goals": 1,
+          "assists": 4,
+          "count": 4
         },
         {
           "team": "Fenerbahçe",
-          "player": "Vedat Muriqi",
-          "count": 2,
+          "player": "Mason Greenwood",
+          "goals": 7,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Başakşehir",
+          "player": "Andreas Skov Olsen",
+          "goals": 6,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Fenerbahçe",
+          "player": "Kerem Aktürkoğlu",
+          "goals": 5,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Başakşehir",
+          "player": "Davie Selke",
           "goals": 2,
-          "assists": 2
+          "assists": 3,
+          "count": 3
         },
         {
-          "team": "Beşiktaş",
-          "player": "Václav Černý",
-          "count": 2,
+          "team": "Galatasaray",
+          "player": "Deniz Gül",
           "goals": 2,
-          "assists": 2
-        },
-        {
-          "team": "Göztepe",
-          "player": "André Henrique",
-          "count": 2,
-          "goals": 1,
-          "assists": 2
-        },
-        {
-          "team": "Gaziantep FK",
-          "player": "Deian Sorescu",
-          "count": 2,
-          "goals": 1,
-          "assists": 2
-        },
-        {
-          "team": "Alanyaspor",
-          "player": "Florent Hadergjonaj",
-          "count": 2,
-          "goals": 1,
-          "assists": 2
+          "assists": 3,
+          "count": 3
         },
         {
           "team": "Eyüpspor",
-          "player": "Charles Raux-Yao",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Konyaspor",
-          "player": "Deniz Türüç",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Çorum FK",
-          "player": "Ermin Mahmiç",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Erzurum FK",
-          "player": "Guram Giorbelidze",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Kasımpaşa",
-          "player": "Güven Yalçın",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Kasımpaşa",
-          "player": "Haris Hajradinović",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Çaykur Rizespor",
-          "player": "Ibrahim Olawoyin",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Alanyaspor",
-          "player": "Makouta",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Çorum FK",
-          "player": "Mohamed Diomande",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Noah Saviolo",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
+          "player": "Abdelhamid Sabiri",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
         },
         {
           "team": "Göztepe",
-          "player": "Richard Akonnor",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Galatasaray",
-          "player": "İlkay Gündoğan",
-          "count": 2,
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "team": "Çaykur Rizespor",
-          "player": "Ali Sowe",
-          "count": 1,
-          "goals": 10,
-          "assists": 1
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Rafael Leão",
-          "count": 1,
-          "goals": 8,
-          "assists": 1
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Barış Alper Yılmaz",
-          "count": 1,
-          "goals": 5,
-          "assists": 1
+          "player": "Arda Okan Kurtulan",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
         },
         {
           "team": "Konyaspor",
-          "player": "Jackson Muleka",
-          "count": 1,
-          "goals": 5,
-          "assists": 1
+          "player": "D. Gonçalves",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Başakşehir",
+          "player": "Ivan Brnić",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Oh Hyeon Gyu",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Amed SK",
+          "player": "Yira Collins Sor",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Gabriel Sara",
+          "goals": 0,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Erzurum FK",
+          "player": "Ibrahim Diabaté",
+          "goals": 0,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Roland Sallai",
+          "goals": 0,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Kasımpaşa",
+          "player": "Adrian Benedyczak",
+          "goals": 10,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Dušan Vlahović",
+          "goals": 7,
+          "assists": 2,
+          "count": 2
         },
         {
           "team": "Amed SK",
           "player": "Gift Orban",
-          "count": 1,
+          "goals": 5,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Eyüpspor",
+          "player": "Bilal Boutobba",
           "goals": 4,
-          "assists": 1
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Gaziantep FK",
+          "player": "Alexandru Maxim",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Çorum FK",
+          "player": "Cengiz Ünder",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Alanyaspor",
+          "player": "Iván Cédric",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Leandro Trossard",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Fenerbahçe",
+          "player": "Vedat Muriqi",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Václav Černý",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Göztepe",
+          "player": "André Henrique",
+          "goals": 1,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Gaziantep FK",
+          "player": "Deian Sorescu",
+          "goals": 1,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Alanyaspor",
+          "player": "Florent Hadergjonaj",
+          "goals": 1,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Eyüpspor",
+          "player": "Charles Raux-Yao",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Konyaspor",
+          "player": "Deniz Türüç",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Çorum FK",
+          "player": "Ermin Mahmiç",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Erzurum FK",
+          "player": "Guram Giorbelidze",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Kasımpaşa",
+          "player": "Güven Yalçın",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Kasımpaşa",
+          "player": "Haris Hajradinović",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Çaykur Rizespor",
+          "player": "Ibrahim Olawoyin",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Alanyaspor",
+          "player": "Makouta",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Çorum FK",
+          "player": "Mohamed Diomande",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Noah Saviolo",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Göztepe",
+          "player": "Richard Akonnor",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Galatasaray",
+          "player": "İlkay Gündoğan",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Çaykur Rizespor",
+          "player": "Ali Sowe",
+          "goals": 10,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Rafael Leão",
+          "goals": 8,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Barış Alper Yılmaz",
+          "goals": 5,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Konyaspor",
+          "player": "Jackson Muleka",
+          "goals": 5,
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Kocaelispor",
           "player": "Florian Ayé",
-          "count": 1,
           "goals": 3,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Erzurum FK",
           "player": "Gyrano Kerk",
-          "count": 1,
           "goals": 3,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Galatasaray",
           "player": "Leroy Sané",
-          "count": 1,
           "goals": 3,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Kocaelispor",
           "player": "Makana Rudi Baku",
-          "count": 1,
           "goals": 3,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Samsunspor",
           "player": "Mohamed Bayo",
-          "count": 1,
           "goals": 3,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Eyüpspor",
           "player": "Ahmed Abdullahi",
-          "count": 1,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Çorum FK",
           "player": "Alexandros Kyziridis",
-          "count": 1,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Trabzonspor",
           "player": "Franculino",
-          "count": 1,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Alanyaspor",
           "player": "Hwang Ui-jo",
-          "count": 1,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Eyüpspor",
           "player": "Lenny Pintor",
-          "count": 1,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Başakşehir",
           "player": "Umut Bozok",
-          "count": 1,
           "goals": 2,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Göztepe",
           "player": "Alexis Antunes",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Kasımpaşa",
           "player": "Ali Yavuz Kol",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Trabzonspor",
           "player": "Aral Şimşir",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Alanyaspor",
           "player": "Ben Ali",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Başakşehir",
           "player": "Edin Višća",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Göztepe",
           "player": "Efkan Bekiroğlu",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Konyaspor",
           "player": "Enis Destan",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Beşiktaş",
           "player": "Ernest Poku",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Gençlerbirliği",
           "player": "Franco Daryl Tongya",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Gaziantep FK",
           "player": "Halil Dervişoğlu",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Eyüpspor",
           "player": "Konrad Michalak",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Erzurum FK",
           "player": "M. Rodríguez",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Beşiktaş",
           "player": "Orkun Kökçü",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Alanyaspor",
           "player": "Ruan Pereira Duarte",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Amed SK",
           "player": "Samuel Ballet",
-          "count": 1,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Gaziantep FK",
+          "player": "V. Gidado",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Samsunspor",
           "player": "Afonso Sousa",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Konyaspor",
           "player": "Arthur Masuaku",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Fenerbahçe",
           "player": "Asensio",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Başakşehir",
           "player": "Bantic",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Konyaspor",
           "player": "Bardhi",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Çorum FK",
           "player": "Berat Özdemir",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Çorum FK",
           "player": "Borza",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Samsunspor",
           "player": "Celil Yüksel",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Eyüpspor",
           "player": "David Costa",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Gaziantep FK",
           "player": "Drissa Camara",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Amed SK",
           "player": "Emmanuel Orban",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Eyüpspor",
           "player": "Hamza Akman",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Galatasaray",
           "player": "Ismail Jakobs",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Beşiktaş",
           "player": "J. Olaitan",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Başakşehir",
           "player": "Jakub Kamiński",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Samsunspor",
           "player": "Josafat Mendes",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Gaziantep FK",
           "player": "Juninho Bacuna",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Erzurum FK",
           "player": "Lawrence Agyekum",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Çorum FK",
           "player": "Mame Thiam",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Fenerbahçe",
           "player": "Mert Müldür",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Başakşehir",
           "player": "Michał Karbownik",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Göztepe",
           "player": "Miroshi",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Çaykur Rizespor",
           "player": "Moussa Diakité",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Trabzonspor",
           "player": "Mustafa Eskihellaç",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Trabzonspor",
           "player": "Ozan Tufan",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Gençlerbirliği",
           "player": "Oğuzhan Ülgün",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Konyaspor",
           "player": "R. Tóth",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Kasımpaşa",
           "player": "Rafferty",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Göztepe",
           "player": "Rhaldney",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Erzurum FK",
           "player": "S. Akgün",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Çaykur Rizespor",
           "player": "T. Şahin",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Gençlerbirliği",
           "player": "Tiago Gouveia",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Çaykur Rizespor",
           "player": "V. Mihăilă",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Beşiktaş",
           "player": "Wilfred Ndidi",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         },
         {
           "team": "Samsunspor",
           "player": "Yalçın Kayan",
-          "count": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "count": 1
         }
       ],
-      "statsWeek": 12,
+      "statsWeek": 13,
       "statsComplete": true,
       "weeklyAssists": {
         "1": 11,
@@ -8619,7 +8757,8 @@
         "9": 21,
         "10": 23,
         "11": 36,
-        "12": 37
+        "12": 37,
+        "13": 4
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -8683,6 +8822,11 @@
           "matches": 9,
           "goals": 43,
           "assists": 37
+        },
+        "13": {
+          "matches": 1,
+          "goals": 4,
+          "assists": 4
         }
       },
       "source": {
