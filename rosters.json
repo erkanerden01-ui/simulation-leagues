@@ -829,7 +829,16 @@
         "Brian Madjo",
         "Triston Rowe",
         "Bradley Burrowes",
-        "Luka Lynch"
+        "Luka Lynch",
+        "Lennon Moss",
+        "Cole Brannigan",
+        "Rodrigo Fortes",
+        "Vinnie Hayward",
+        "Keilan Quinn",
+        "Woody Burgess",
+        "Jahmi Kellyman",
+        "Olly Lloyd",
+        "Lennon Melhuish"
       ],
       "suggested18": [
         "Nicolas Jackson",
@@ -969,7 +978,8 @@
         }
       },
       "additionalSources": [
-        "https://www.premierleague.com/en/news/4725682"
+        "https://www.premierleague.com/en/news/4725682",
+        "https://www.uefa.com/uefachampionsleague/match/2049694/lineups/"
       ]
     },
     "Atlético Madrid": {
@@ -2351,7 +2361,12 @@
         "Maxence Caqueret",
         "Samuele Ricci",
         "Mattia Liberali",
-        "Moise Kean"
+        "Moise Kean",
+        "Lorenzo Ginelli",
+        "Federico Grilli",
+        "Riccardo Cassano",
+        "Matteo Papaccioli",
+        "Cristian Mazzara"
       ],
       "suggested18": [
         "Anastasios Douvikas",
@@ -2462,7 +2477,10 @@
           "assists": 0
         }
       },
-      "sourceChecked": "2026-11-30"
+      "sourceChecked": "2026-11-30",
+      "additionalSources": [
+        "https://www.uefa.com/uefachampionsleague/clubs/79946--como/squad/"
+      ]
     },
     "Çaykur Rizespor": {
       "status": "club-source",
@@ -3157,7 +3175,15 @@
         "Kuzey Sapaz",
         "Ognjen Mimovic",
         "N'Golo Kanté",
-        "Çağrı Balta"
+        "Çağrı Balta",
+        "Yasir Caklı",
+        "Çağan Sarıdikmen",
+        "Bedirhan Korkmaz",
+        "Gökmen Özdemir",
+        "Efe Fettahoğlu",
+        "Emin Sayar",
+        "Güner Ekici",
+        "Emirhan Ateş"
       ],
       "suggested18": [
         "Oğuz Aydın",
@@ -3304,7 +3330,10 @@
           "goals": 0,
           "assists": 0
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.uefa.com/uefachampionsleague/clubs/52692--fenerbahce/squad/"
+      ]
     },
     "Feyenoord": {
       "status": "club-source",
@@ -3514,7 +3543,14 @@
         "Berat Luş",
         "Renato Nhaga",
         "Can Armando Güner",
-        "Ada Yüzgeç"
+        "Ada Yüzgeç",
+        "Dağhan Kahraman",
+        "Cihan Akgün",
+        "Oğulcan Yançel",
+        "Eyüp Karasu",
+        "Furkan Koçak",
+        "Onur Yıldız",
+        "Arda Tagay"
       ],
       "suggested18": [
         "Victor Osimhen",
@@ -3668,7 +3704,10 @@
           "goals": 0,
           "assists": 0
         }
-      }
+      },
+      "additionalSources": [
+        "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/"
+      ]
     },
     "Gaziantep FK": {
       "status": "club-source",
@@ -4869,7 +4908,17 @@
         "Alessandro Schöpf",
         "Christoph Lang",
         "Florian Flecker",
-        "Nael Kane"
+        "Nael Kane",
+        "Christof Katzmayr",
+        "Fabian Schillinger",
+        "Jakob Wansch",
+        "Ryan Rodriguez German",
+        "Luca Ortner",
+        "Armin Midzic",
+        "Jonas Ilk",
+        "Alan Wimmer",
+        "Matthias Hartl",
+        "Paul Krapf"
       ],
       "suggested18": [
         "Kasper Jørgensen",
@@ -4984,7 +5033,10 @@
           "assists": 0
         }
       },
-      "sourceChecked": "2026-11-30"
+      "sourceChecked": "2026-11-30",
+      "additionalSources": [
+        "https://www.uefa.com/uefachampionsleague/clubs/63405--lask/squad/"
+      ]
     },
     "Lille": {
       "status": "club-source",
@@ -6920,7 +6972,8 @@
         "Christian Nwachukwu",
         "Veljko Simić",
         "Xander Severina",
-        "Orphé Mbina"
+        "Orphé Mbina",
+        "Shahin Ibrahimov"
       ],
       "suggested18": [
         "Patrik Orphe Mboma",
@@ -7049,7 +7102,10 @@
           "assists": 0
         }
       },
-      "sourceChecked": "2026-11-30"
+      "sourceChecked": "2026-11-30",
+      "additionalSources": [
+        "https://www.uefa.com/uefachampionsleague/match/2049642--sabah-vs-barcelona/lineups/"
+      ]
     },
     "Samsunspor": {
       "status": "club-source",
@@ -7416,7 +7472,14 @@
         "David Jurásek",
         "Eliáš Piták",
         "Adonija Ouanda",
-        "Tomáš Chorý"
+        "Tomáš Chorý",
+        "Jakub Kolísek",
+        "David Barčot",
+        "Štěpán Chaluš",
+        "Filip Kočvara",
+        "Martin Kovář",
+        "Jáchym Palivec",
+        "Vít Skokan"
       ],
       "suggested18": [
         "Mojmír Chytil",
@@ -7559,7 +7622,10 @@
           "assists": 0
         }
       },
-      "sourceChecked": "2026-11-30"
+      "sourceChecked": "2026-11-30",
+      "additionalSources": [
+        "https://www.uefa.com/uefachampionsleague/match/2049664--porto-vs-slavia-praha/lineups/"
+      ]
     },
     "Slovan Bratislava": {
       "status": "club-source",
@@ -7588,7 +7654,9 @@
         "Alasana Yirajang",
         "Alexej Maroš",
         "Adam Griger",
-        "Andraž Šporar"
+        "Andraž Šporar",
+        "Matúš Tomáško",
+        "Robert Tománek"
       ],
       "suggested18": [
         "Sulejman Camara",
@@ -7711,7 +7779,10 @@
           "assists": 0
         }
       },
-      "sourceChecked": "2026-11-30"
+      "sourceChecked": "2026-11-30",
+      "additionalSources": [
+        "https://www.uefa.com/uefachampionsleague/match/2049657--s-bratislava-vs-shakhtar/lineups/"
+      ]
     },
     "Sporting CP": {
       "status": "club-source",
