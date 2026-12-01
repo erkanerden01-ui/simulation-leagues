@@ -4851,7 +4851,8 @@
           "goalEventsComplete": true,
           "assists": 4,
           "unassisted": 1,
-          "videoId": "rZuri2SbLZo"
+          "videoId": "rZuri2SbLZo",
+          "videoPublication": "published"
         },
         {
           "id": "sl-12-4",
@@ -4953,7 +4954,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 3,
-          "videoId": "A31M0rD1vbE"
+          "videoId": "A31M0rD1vbE",
+          "videoPublication": "published"
         },
         {
           "id": "sl-12-3",
@@ -5049,7 +5051,8 @@
           "goalEventsComplete": true,
           "assists": 5,
           "unassisted": 1,
-          "videoId": "srw6_yGp2eo"
+          "videoId": "srw6_yGp2eo",
+          "videoPublication": "published"
         },
         {
           "id": "sl-12-7",
@@ -5138,7 +5141,8 @@
           "goalEventsComplete": true,
           "assists": 5,
           "unassisted": 0,
-          "videoId": "dnPrrlwP7ys"
+          "videoId": "dnPrrlwP7ys",
+          "videoPublication": "published"
         },
         {
           "id": "sl-12-8",
@@ -5188,7 +5192,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "Mk-7GGFROxg"
+          "videoId": "Mk-7GGFROxg",
+          "videoPublication": "published"
         },
         {
           "id": "sl-12-2",
@@ -5284,7 +5289,8 @@
           "goalEventsComplete": true,
           "assists": 6,
           "unassisted": 0,
-          "videoId": "ghTR7R2y0OE"
+          "videoId": "ghTR7R2y0OE",
+          "videoPublication": "published"
         },
         {
           "id": "sl-12-5",
@@ -5360,7 +5366,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 1,
-          "videoId": "ltBhjKV9zh0"
+          "videoId": "ltBhjKV9zh0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-12-9",
@@ -5416,7 +5423,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "lPQ2V9_TU9E"
+          "videoId": "lPQ2V9_TU9E",
+          "videoPublication": "published"
         },
         {
           "id": "sl-12-1",
@@ -5545,7 +5553,8 @@
           "goalEventsComplete": true,
           "assists": 8,
           "unassisted": 1,
-          "videoId": "LW0p0DriOP0"
+          "videoId": "LW0p0DriOP0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-12-6",
@@ -5608,7 +5617,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "8cx6FA2UvEU"
+          "videoId": "8cx6FA2UvEU",
+          "videoPublication": "published"
         },
         {
           "id": "sl-13-1",
@@ -5711,7 +5721,8 @@
             ]
           },
           "recordedAt": "2026-11-30T13:12:45.246Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "sl-13-2",
@@ -5802,7 +5813,8 @@
             ]
           },
           "recordedAt": "2026-11-30T13:18:33.089Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "sl-13-3",
@@ -5887,7 +5899,7 @@
           },
           "recordedAt": "2026-11-30T13:07:15.641Z",
           "recordedBy": "match-editor",
-          "videoPublication": "unknown"
+          "videoPublication": "published"
         },
         {
           "id": "sl-13-4",
@@ -6014,7 +6026,7 @@
           },
           "recordedAt": "2026-11-30T12:02:03.011Z",
           "recordedBy": "match-editor",
-          "videoPublication": "unknown"
+          "videoPublication": "published"
         },
         {
           "id": "sl-13-5",
@@ -6059,7 +6071,8 @@
           "away": "Galatasaray",
           "status": "scheduled",
           "videoId": "h24Qodrtn40",
-          "videoTitle": "Beşiktaş - Galatasaray | FC 27 Süper Lig Simülasyonu | 13. Hafta"
+          "videoTitle": "Beşiktaş - Galatasaray | FC 27 Süper Lig Simülasyonu | 13. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "sl-13-9",
@@ -6205,7 +6218,8 @@
             ]
           },
           "recordedAt": "2026-12-01T12:51:42.804Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "sl-14-1",
@@ -13882,7 +13896,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "0QTt23BfCBo",
-          "videoTitle": "Shakhtar Donetsk - Sporting CP | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Shakhtar Donetsk - Sporting CP | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-6",
@@ -14168,7 +14183,8 @@
           "unassisted": 2,
           "ownGoals": 0,
           "videoId": "KONAEJjZXY4",
-          "videoTitle": "Barcelona - Aston Villa | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Barcelona - Aston Villa | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-9",
@@ -14240,7 +14256,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "DN_Ou6CZHuM",
-          "videoTitle": "Manchester United - AS Roma | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Manchester United - AS Roma | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-10",
@@ -14338,7 +14355,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "OKClekY_nzI",
-          "videoTitle": "AEK Athens - Real Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "AEK Athens - Real Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-11",
@@ -14417,7 +14435,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "NOwOZlktgW4",
-          "videoTitle": "RB Leipzig - Manchester City | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "RB Leipzig - Manchester City | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-12",
@@ -14457,7 +14476,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "JIC8GE_D688",
-          "videoTitle": "Villarreal - PSG | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Villarreal - PSG | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-13",
@@ -14510,7 +14530,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "swfdIKzVtMA",
-          "videoTitle": "PSV - Club Brugge | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "PSV - Club Brugge | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-14",
@@ -14576,7 +14597,8 @@
           "unassisted": 2,
           "ownGoals": 0,
           "videoId": "ggKsJKSAVl4",
-          "videoTitle": "Porto - Napoli | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Porto - Napoli | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-15",
@@ -14595,7 +14617,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "YGzKsqQHTfM",
-          "videoTitle": "Bodø/Glimt - Lille | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Bodø/Glimt - Lille | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-16",
@@ -14655,7 +14678,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "MyYSy0QO8aw",
-          "videoTitle": "Borussia Dortmund - Real Betis | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Borussia Dortmund - Real Betis | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-17",
@@ -14740,7 +14764,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "g_u-LUhDEIc",
-          "videoTitle": "Feyenoord - Inter | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Feyenoord - Inter | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-18",
@@ -14806,7 +14831,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "UYnFzKqlIKE",
-          "videoTitle": "Slavia Prag - Arsenal | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Slavia Prag - Arsenal | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-1",
@@ -14945,7 +14971,8 @@
             ]
           },
           "recordedAt": "2026-11-30T20:19:46.885Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-2",
@@ -15042,7 +15069,8 @@
             ]
           },
           "recordedAt": "2026-11-30T19:57:04.667Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-3",
@@ -15163,7 +15191,8 @@
             ]
           },
           "recordedAt": "2026-11-30T20:28:56.030Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-4",
@@ -15246,7 +15275,8 @@
             ]
           },
           "recordedAt": "2026-11-30T19:53:33.170Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-5",
@@ -15330,7 +15360,8 @@
             ]
           },
           "recordedAt": "2026-11-30T12:39:05.276Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-6",
@@ -15455,7 +15486,8 @@
             ]
           },
           "recordedAt": "2026-11-30T12:55:53.081Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-7",
@@ -15610,7 +15642,8 @@
             ]
           },
           "recordedAt": "2026-11-30T13:03:45.851Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-8",
@@ -15721,7 +15754,8 @@
             ]
           },
           "recordedAt": "2026-11-30T12:40:40.582Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-9",
@@ -15838,7 +15872,8 @@
             ]
           },
           "recordedAt": "2026-11-30T19:49:19.518Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-13",
@@ -15846,7 +15881,8 @@
           "home": "Real Madrid",
           "away": "PSV",
           "status": "unverified",
-          "videoId": "l4v4bStvOXc"
+          "videoId": "l4v4bStvOXc",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-14",
@@ -15980,7 +16016,8 @@
             ]
           },
           "recordedAt": "2026-11-30T12:58:29.906Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-17",
@@ -16041,7 +16078,8 @@
             ]
           },
           "recordedAt": "2026-11-30T12:45:05.576Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-18",
@@ -16049,7 +16087,8 @@
           "home": "Como",
           "away": "AEK Athens",
           "status": "unverified",
-          "videoId": "z15itohvA6w"
+          "videoId": "z15itohvA6w",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-6-1",
