@@ -6066,9 +6066,146 @@
           "week": 13,
           "home": "Göztepe",
           "away": "Trabzonspor",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "Wn1oM43oebc",
-          "videoTitle": "Göztepe - Trabzonspor | FC 27 Süper Lig Simülasyonu | 13. Hafta"
+          "videoTitle": "Göztepe - Trabzonspor | FC 27 Süper Lig Simülasyonu | 13. Hafta",
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "playerStats": [
+            {
+              "team": "Trabzonspor",
+              "player": "Paul Onuachu",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Mohamed Salah",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Ernest Muçi",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Fabinho Tavares",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Noah Saviolo",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Göztepe",
+              "player": "Alexis Antunes",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Göztepe",
+              "player": "Janderson",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Paul Onuachu",
+              "assist": null,
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Mohamed Salah",
+              "assist": "Ernest Muçi",
+              "type": "Normal",
+              "score": "0-2"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Ernest Muçi",
+              "assist": "Fabinho Tavares",
+              "type": "Normal",
+              "score": "0-3"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Noah Saviolo",
+              "assist": "Paul Onuachu",
+              "type": "Normal",
+              "score": "0-4"
+            },
+            {
+              "team": "Göztepe",
+              "scorerTeam": "Göztepe",
+              "scorer": "Alexis Antunes",
+              "assist": "Janderson",
+              "type": "Normal",
+              "score": "1-4"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 4,
+          "unassisted": 1,
+          "rosterSnapshots": {
+            "Göztepe": [
+              "Alexis Antunes",
+              "Janderson",
+              "Juan",
+              "Arda Okan Kurtulan",
+              "André Henrique",
+              "Faustino Anjorin",
+              "Armstrong",
+              "Efkan Bekiroğlu",
+              "Richard Akonnor",
+              "Miroshi",
+              "Rhaldney",
+              "Arda Özçimen",
+              "Luka Gugeshashvili",
+              "Mehmet Şamil Öztürk",
+              "Nevzat Üzel",
+              "Taha Altıkardeş",
+              "Ege Yıldırım",
+              "Ogün Bayrak"
+            ],
+            "Trabzonspor": [
+              "Paul Onuachu",
+              "Mohamed Salah",
+              "Ernest Muçi",
+              "Fabinho Tavares",
+              "Noah Saviolo",
+              "Franculino",
+              "Aral Şimşir",
+              "C. Nwaiwu",
+              "Metehan Mimaroğlu",
+              "Mustafa Eskihellaç",
+              "Ozan Tufan",
+              "Ahmet Doğan Yıldırım",
+              "Andre Onana",
+              "Onuralp Çevikkan",
+              "Erol Can Çolak",
+              "Samet Akaydin",
+              "Stefan Savic",
+              "Wagner Pina"
+            ]
+          },
+          "recordedAt": "2026-12-01T12:51:42.804Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-14-1",
@@ -7431,6 +7568,13 @@
           "count": 8
         },
         {
+          "team": "Trabzonspor",
+          "player": "Ernest Muçi",
+          "goals": 7,
+          "assists": 5,
+          "count": 7
+        },
+        {
           "team": "Başakşehir",
           "player": "Eldor Shomurodov",
           "goals": 7,
@@ -7453,9 +7597,9 @@
         },
         {
           "team": "Trabzonspor",
-          "player": "Ernest Muçi",
+          "player": "Paul Onuachu",
           "goals": 6,
-          "assists": 4,
+          "assists": 6,
           "count": 6
         },
         {
@@ -7488,9 +7632,9 @@
         },
         {
           "team": "Trabzonspor",
-          "player": "Paul Onuachu",
+          "player": "Mohamed Salah",
           "goals": 5,
-          "assists": 5,
+          "assists": 4,
           "count": 5
         },
         {
@@ -7529,13 +7673,6 @@
           "count": 5
         },
         {
-          "team": "Trabzonspor",
-          "player": "Mohamed Salah",
-          "goals": 4,
-          "assists": 4,
-          "count": 4
-        },
-        {
           "team": "Eyüpspor",
           "player": "Bilal Boutobba",
           "goals": 4,
@@ -7553,7 +7690,7 @@
           "team": "Göztepe",
           "player": "Janderson",
           "goals": 4,
-          "assists": 0,
+          "assists": 1,
           "count": 4
         },
         {
@@ -7733,6 +7870,13 @@
         },
         {
           "team": "Göztepe",
+          "player": "Alexis Antunes",
+          "goals": 2,
+          "assists": 1,
+          "count": 2
+        },
+        {
+          "team": "Göztepe",
           "player": "Armstrong",
           "goals": 2,
           "assists": 0,
@@ -7893,10 +8037,10 @@
           "count": 1
         },
         {
-          "team": "Göztepe",
-          "player": "Alexis Antunes",
+          "team": "Trabzonspor",
+          "player": "Noah Saviolo",
           "goals": 1,
-          "assists": 1,
+          "assists": 2,
           "count": 1
         },
         {
@@ -8175,6 +8319,20 @@
           "count": 8
         },
         {
+          "team": "Trabzonspor",
+          "player": "Paul Onuachu",
+          "goals": 6,
+          "assists": 6,
+          "count": 6
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Ernest Muçi",
+          "goals": 7,
+          "assists": 5,
+          "count": 5
+        },
+        {
           "team": "Göztepe",
           "player": "Juan",
           "goals": 5,
@@ -8184,13 +8342,6 @@
         {
           "team": "Fenerbahçe",
           "player": "Oğuz Aydın",
-          "goals": 5,
-          "assists": 5,
-          "count": 5
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Paul Onuachu",
           "goals": 5,
           "assists": 5,
           "count": 5
@@ -8224,13 +8375,6 @@
           "count": 4
         },
         {
-          "team": "Trabzonspor",
-          "player": "Ernest Muçi",
-          "goals": 6,
-          "assists": 4,
-          "count": 4
-        },
-        {
           "team": "Fenerbahçe",
           "player": "Romelu Lukaku",
           "goals": 6,
@@ -8240,7 +8384,7 @@
         {
           "team": "Trabzonspor",
           "player": "Mohamed Salah",
-          "goals": 4,
+          "goals": 5,
           "assists": 4,
           "count": 4
         },
@@ -8497,6 +8641,13 @@
           "count": 2
         },
         {
+          "team": "Trabzonspor",
+          "player": "Noah Saviolo",
+          "goals": 1,
+          "assists": 2,
+          "count": 2
+        },
+        {
           "team": "Eyüpspor",
           "player": "Charles Raux-Yao",
           "goals": 0,
@@ -8546,13 +8697,6 @@
           "count": 2
         },
         {
-          "team": "Trabzonspor",
-          "player": "Noah Saviolo",
-          "goals": 0,
-          "assists": 2,
-          "count": 2
-        },
-        {
           "team": "Göztepe",
           "player": "Richard Akonnor",
           "goals": 0,
@@ -8597,6 +8741,13 @@
         {
           "team": "Samsunspor",
           "player": "Mohamed Bayo",
+          "goals": 4,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Göztepe",
+          "player": "Janderson",
           "goals": 4,
           "assists": 1,
           "count": 1
@@ -8667,7 +8818,7 @@
         {
           "team": "Göztepe",
           "player": "Alexis Antunes",
-          "goals": 1,
+          "goals": 2,
           "assists": 1,
           "count": 1
         },
@@ -9034,6 +9185,13 @@
           "goals": 0,
           "assists": 1,
           "count": 1
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Fabinho Tavares",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
         }
       ],
       "statsWeek": 13,
@@ -9051,7 +9209,7 @@
         "10": 23,
         "11": 36,
         "12": 37,
-        "13": 8
+        "13": 12
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -9117,9 +9275,9 @@
           "assists": 37
         },
         "13": {
-          "matches": 4,
-          "goals": 9,
-          "assists": 8
+          "matches": 5,
+          "goals": 14,
+          "assists": 12
         }
       },
       "source": {
