@@ -19757,13 +19757,14 @@ function renderClubCenter(){
 function route(){let [a,b]=location.hash.slice(1).split('/');let next=D.leagues[a]?a:'sl';if(next!==league)week=null;league=next;if(b==='goals'||b==='assists')b='rankings';tab=tabs.some(t=>t[0]===b)?b:'overview';if(tab==='matches'&&pendingMatchWeek?.league===league){week=pendingMatchWeek.week;pendingMatchWeek=null;}render()}window.addEventListener('hashchange',()=>{closeTeamFixture();closePlayerStats();route()});bindTeamFixture();bindPlayerStats();document.addEventListener('error',e=>{if(e.target?.matches?.('.match-thumbnail img')){const cover=e.target.closest('.match-thumbnail');if(cover)cover.hidden=true}},true);route();if(location.protocol==='https:'||location.protocol==='http:'){
  let checking=false;
  const newest=(d,k)=>Math.max(0,...d.leagues[k].matches.filter(fin).map(m=>m.week));
+function retainPublishedVideos(previous,incoming){for(const [key,l] of Object.entries(previous.leagues||{})){const verified=new Map(l.matches.filter(m=>m.videoId&&m.videoPublication==="published"&&!m.videoUpcoming).map(m=>[m.id,m.videoId]));for(const m of incoming.leagues?.[key]?.matches||[]){if(verified.has(m.id)&&verified.get(m.id)===m.videoId&&m.videoPublication!=="published"){m.videoPublication="published";delete m.videoUpcoming;delete m.videoScheduledAt}}}return incoming}
  async function refreshData(){
   if(checking||document.hidden)return;checking=true;
   try{
    const sources=['https://raw.githubusercontent.com/erkanerden01-ui/simulation-leagues/main/data.json','./data.json'];
    let d;
-   for(const url of sources){try{const res=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!res.ok)continue;const value=await res.json();if(value.season===D.season&&value.leagues?.sl&&value.leagues?.ucl){d=value;break}}catch{}}
-   if(!d||JSON.stringify(d)===JSON.stringify(D))return;
+   for(const url of sources){try{const res=await fetch(url+'?v='+Math.floor(Date.now()/120000),{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!res.ok)continue;const value=await res.json();if(value.season===D.season&&value.leagues?.sl&&value.leagues?.ucl){d=value;break}}catch{}}
+   if(!d)return;retainPublishedVideos(D,d);if(JSON.stringify(d)===JSON.stringify(D))return;
    const count=x=>Object.values(x.leagues).flatMap(l=>l.matches).filter(fin).length;
    const links=x=>Object.values(x.leagues).flatMap(l=>l.matches).filter(m=>m.videoId).length;
    if(count(d)<count(D)||links(d)<links(D))return;

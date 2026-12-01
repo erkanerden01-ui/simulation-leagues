@@ -113,6 +113,8 @@ async function refreshPublication(d,added){
    const r=await fetch('https://www.youtube.com/watch?v='+encodeURIComponent(m.videoId),{signal:AbortSignal.timeout(10000),headers:{'User-Agent':'Mozilla/5.0','Accept-Language':'en-US,en;q=0.9'}});
    if(!r.ok){unknown++;if(clearStalePlan(m))updated++;return}const player=playerResponse(await r.text()),state=publicationStatus(player,m.videoId);
    if(!state){unknown++;if(clearStalePlan(m))updated++;return}checked++;
+   // A completed, verified video cannot become a scheduled premiere again for the same ID.
+   if(m.videoPublication==='published'&&!m.videoUpcoming&&state==='upcoming')return;
    const date=state==='upcoming'?scheduledVideoTime(player):null;
    const changed=m.videoPublication!==state||(state==='upcoming')!==Boolean(m.videoUpcoming)||(date!==null&&m.videoScheduledAt!==date)||(state==='published'&&m.videoScheduledAt!==undefined);
    if(changed){m.videoPublication=state;if(state==='upcoming'){m.videoUpcoming=true;if(date)m.videoScheduledAt=date}else{delete m.videoUpcoming;delete m.videoScheduledAt}updated++}
