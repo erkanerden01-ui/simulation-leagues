@@ -6069,10 +6069,135 @@
           "week": 13,
           "home": "Beşiktaş",
           "away": "Galatasaray",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "h24Qodrtn40",
           "videoTitle": "Beşiktaş - Galatasaray | FC 27 Süper Lig Simülasyonu | 13. Hafta",
-          "videoPublication": "published"
+          "videoPublication": "published",
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "playerStats": [
+            {
+              "team": "Galatasaray",
+              "player": "Barış Alper Yılmaz",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Dušan Vlahović",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Leandro Trossard",
+              "goals": 0,
+              "assists": 2
+            },
+            {
+              "team": "Galatasaray",
+              "player": "Gabriel Sara",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Salih Özcan",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Galatasaray",
+              "scorerTeam": "Galatasaray",
+              "scorer": "Barış Alper Yılmaz",
+              "assist": null,
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Dušan Vlahović",
+              "assist": null,
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Dušan Vlahović",
+              "assist": "Leandro Trossard",
+              "type": "Normal",
+              "score": "2-1"
+            },
+            {
+              "team": "Galatasaray",
+              "scorerTeam": "Galatasaray",
+              "scorer": "Gabriel Sara",
+              "assist": "Barış Alper Yılmaz",
+              "type": "Normal",
+              "score": "2-2"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Salih Özcan",
+              "assist": "Leandro Trossard",
+              "type": "Normal",
+              "score": "3-2"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 3,
+          "unassisted": 2,
+          "rosterSnapshots": {
+            "Beşiktaş": [
+              "Dušan Vlahović",
+              "Leandro Trossard",
+              "Salih Özcan",
+              "Václav Černý",
+              "Oh Hyeon Gyu",
+              "Orkun Kökçü",
+              "Ernest Poku",
+              "Emirhan Topçu",
+              "Rashica",
+              "J. Olaitan",
+              "Wilfred Ndidi",
+              "Emir Yaşar",
+              "Doğan Alemdar",
+              "Alexander Nübel",
+              "Amir Murillo",
+              "Rıdvan Yılmaz",
+              "Yasin Özcan",
+              "Tiago Djalo"
+            ],
+            "Galatasaray": [
+              "Barış Alper Yılmaz",
+              "Gabriel Sara",
+              "Victor Osimhen",
+              "Aleksey Batrakov",
+              "Yunus Akgün",
+              "Rafael Leão",
+              "Leroy Sané",
+              "Deniz Gül",
+              "Roland Sallai",
+              "Davinson Sánchez",
+              "İlkay Gündoğan",
+              "Ismail Jakobs",
+              "Mario Lemina",
+              "Uğurcan Çakır",
+              "Günay Güvenç",
+              "Jankat Yılmaz",
+              "Arda Yılmaz",
+              "Enes Emre Büyük"
+            ]
+          },
+          "recordedAt": "2026-12-01T13:53:51.595Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-13-9",
@@ -7575,6 +7700,13 @@
           "count": 9
         },
         {
+          "team": "Beşiktaş",
+          "player": "Dušan Vlahović",
+          "goals": 9,
+          "assists": 2,
+          "count": 9
+        },
+        {
           "team": "Galatasaray",
           "player": "Rafael Leão",
           "goals": 8,
@@ -7603,13 +7735,6 @@
           "count": 7
         },
         {
-          "team": "Beşiktaş",
-          "player": "Dušan Vlahović",
-          "goals": 7,
-          "assists": 2,
-          "count": 7
-        },
-        {
           "team": "Trabzonspor",
           "player": "Paul Onuachu",
           "goals": 6,
@@ -7628,6 +7753,13 @@
           "player": "Andreas Skov Olsen",
           "goals": 6,
           "assists": 3,
+          "count": 6
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Barış Alper Yılmaz",
+          "goals": 6,
+          "assists": 2,
           "count": 6
         },
         {
@@ -7663,13 +7795,6 @@
           "player": "Gift Orban",
           "goals": 5,
           "assists": 2,
-          "count": 5
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Barış Alper Yılmaz",
-          "goals": 5,
-          "assists": 1,
           "count": 5
         },
         {
@@ -7785,6 +7910,13 @@
           "count": 2
         },
         {
+          "team": "Beşiktaş",
+          "player": "Leandro Trossard",
+          "goals": 2,
+          "assists": 4,
+          "count": 2
+        },
+        {
           "team": "Başakşehir",
           "player": "Davie Selke",
           "goals": 2,
@@ -7815,13 +7947,6 @@
         {
           "team": "Alanyaspor",
           "player": "Iván Cédric",
-          "goals": 2,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Leandro Trossard",
           "goals": 2,
           "assists": 2,
           "count": 2
@@ -8018,6 +8143,13 @@
         {
           "team": "Amed SK",
           "player": "Yira Collins Sor",
+          "goals": 1,
+          "assists": 3,
+          "count": 1
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Gabriel Sara",
           "goals": 1,
           "assists": 3,
           "count": 1
@@ -8315,6 +8447,13 @@
           "goals": 1,
           "assists": 0,
           "count": 1
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Salih Özcan",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
         }
       ],
       "assists": [
@@ -8431,6 +8570,13 @@
           "count": 4
         },
         {
+          "team": "Beşiktaş",
+          "player": "Leandro Trossard",
+          "goals": 2,
+          "assists": 4,
+          "count": 4
+        },
+        {
           "team": "Çaykur Rizespor",
           "player": "Ahmed Kutucu",
           "goals": 1,
@@ -8524,7 +8670,7 @@
         {
           "team": "Galatasaray",
           "player": "Gabriel Sara",
-          "goals": 0,
+          "goals": 1,
           "assists": 3,
           "count": 3
         },
@@ -8559,7 +8705,14 @@
         {
           "team": "Beşiktaş",
           "player": "Dušan Vlahović",
-          "goals": 7,
+          "goals": 9,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Galatasaray",
+          "player": "Barış Alper Yılmaz",
+          "goals": 6,
           "assists": 2,
           "count": 2
         },
@@ -8594,13 +8747,6 @@
         {
           "team": "Alanyaspor",
           "player": "Iván Cédric",
-          "goals": 2,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Leandro Trossard",
           "goals": 2,
           "assists": 2,
           "count": 2
@@ -8735,13 +8881,6 @@
           "team": "Galatasaray",
           "player": "Rafael Leão",
           "goals": 8,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Galatasaray",
-          "player": "Barış Alper Yılmaz",
-          "goals": 5,
           "assists": 1,
           "count": 1
         },
@@ -9223,7 +9362,7 @@
         "10": 23,
         "11": 36,
         "12": 37,
-        "13": 12
+        "13": 15
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -9289,9 +9428,9 @@
           "assists": 37
         },
         "13": {
-          "matches": 5,
-          "goals": 14,
-          "assists": 12
+          "matches": 6,
+          "goals": 19,
+          "assists": 15
         }
       },
       "source": {
