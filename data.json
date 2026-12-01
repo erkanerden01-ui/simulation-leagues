@@ -6023,7 +6023,9 @@
           "away": "Başakşehir",
           "status": "scheduled",
           "videoId": "gYXkcVvn-ak",
-          "videoTitle": "Eyüpspor - Başakşehir | FC 27 Süper Lig Simülasyonu | 13. Hafta"
+          "videoTitle": "Eyüpspor - Başakşehir | FC 27 Süper Lig Simülasyonu | 13. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true
         },
         {
           "id": "sl-13-6",
@@ -6041,7 +6043,9 @@
           "away": "Kocaelispor",
           "status": "scheduled",
           "videoId": "2kWEslF0xIs",
-          "videoTitle": "Çorum FK - Kocaelispor | FC 27 Süper Lig Simülasyonu | 13. Hafta"
+          "videoTitle": "Çorum FK - Kocaelispor | FC 27 Süper Lig Simülasyonu | 13. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true
         },
         {
           "id": "sl-13-8",
@@ -15580,7 +15584,8 @@
           "status": "unverified",
           "videoId": "_eGAWPvdCXw",
           "videoTitle": "Slavia Prag - Villarreal | FC 27 Şampiyonlar Ligi Simülasyonu | 5. Hafta",
-          "videoUpcoming": true
+          "videoUpcoming": true,
+          "videoPublication": "upcoming"
         },
         {
           "id": "ucl-5-12",
@@ -15679,7 +15684,9 @@
           "home": "Atlético Madrid",
           "away": "Viking FK",
           "status": "unverified",
-          "videoId": "5aCD0l9IvlI"
+          "videoId": "5aCD0l9IvlI",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true
         },
         {
           "id": "ucl-5-15",
