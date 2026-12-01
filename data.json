@@ -6048,9 +6048,7 @@
           "status": "scheduled",
           "videoId": "KMMXvlUHiAI",
           "videoTitle": "Fenerbahçe - Erzurum FK | FC 27 Süper Lig Simülasyonu | 13. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-01T17:00:00.000Z"
+          "videoPublication": "published"
         },
         {
           "id": "sl-13-7",

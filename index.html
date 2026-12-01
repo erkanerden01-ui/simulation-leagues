@@ -6562,9 +6562,7 @@ body.league-detail-mode{height:100vh;height:100dvh;min-height:0;overflow:hidden;
           "status": "scheduled",
           "videoId": "KMMXvlUHiAI",
           "videoTitle": "Fenerbahçe - Erzurum FK | FC 27 Süper Lig Simülasyonu | 13. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-01T17:00:00.000Z"
+          "videoPublication": "published"
         },
         {
           "id": "sl-13-7",
@@ -20067,7 +20065,7 @@ function retainPublishedVideos(previous,incoming){for(const [key,l] of Object.en
   try{
    const sources=['https://raw.githubusercontent.com/erkanerden01-ui/simulation-leagues/main/data.json','./data.json'];
    let d;
-   for(const url of sources){try{const res=await fetch(url+'?v='+Math.floor(Date.now()/120000),{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!res.ok)continue;const value=await res.json();if(value.season===D.season&&value.leagues?.sl&&value.leagues?.ucl){d=value;break}}catch{}}
+   for(const url of sources){try{const res=await fetch(url+'?v='+Math.floor(Date.now()/60000),{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!res.ok)continue;const value=await res.json();if(value.season===D.season&&value.leagues?.sl&&value.leagues?.ucl){d=value;break}}catch{}}
    if(!d)return;retainPublishedVideos(D,d);if(JSON.stringify(d)===JSON.stringify(D))return;
    const count=x=>Object.values(x.leagues).flatMap(l=>l.matches).filter(fin).length;
    const links=x=>Object.values(x.leagues).flatMap(l=>l.matches).filter(m=>m.videoId).length;
@@ -20080,6 +20078,6 @@ function retainPublishedVideos(previous,incoming){for(const [key,l] of Object.en
    D=d;route();if(fixtureSelection&&$("team-fixture-dialog").open)renderTeamFixture(fixtureSelection.key,fixtureSelection.team,true);if(playerSelection&&$("player-stat-dialog").open)renderPlayerStats(playerSelection.key,playerSelection.team,playerSelection.player,true);for(const [id,top] of Object.entries(positions)){const el=$(id);if(el)el.scrollTop=top}
   }catch{console.warn('Using last verified data')}finally{checking=false}
  }
- refreshData();setInterval(refreshData,120000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshData()});
+ refreshData();setInterval(refreshData,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshData()});
 }
 </script></body></html>
