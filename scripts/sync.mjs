@@ -56,13 +56,49 @@ function linkVideos(d,videos){
   const w=+(wk[1]||wk[2]),matches=d.leagues[k].matches.filter(m=>m.week===w&&variants(m.home).includes(norm(parts[0]))&&variants(m.away).includes(norm(parts[1])));
   if(matches.length!==1||matches[0].videoId)continue;
   // Attach only exact full-match titles from the long-form uploads playlist; prepublished fixtures may receive a link too.
-  const m=matches[0];m.videoId=v.id;m.videoTitle=v.title;used.add(v.id);added.push(m.id);
+  const m=matches[0];m.videoId=v.id;m.videoTitle=v.title;m.videoPublication='unknown';used.add(v.id);added.push(m.id);
  }
  return added;
 }
+// A feed entry can exist before a scheduled premiere; only mark verified playable VODs as ready.
+function playerResponse(html){
+ const marker=/\bytInitialPlayerResponse\s*=\s*(\{)/.exec(html);
+ if(!marker)return null;
+ const start=marker.index+marker[0].length-1;let depth=0,quoted=false,escaped=false;
+ for(let i=start;i<html.length;i++){
+  const c=html[i];if(quoted){if(escaped)escaped=false;else if(c==='\\')escaped=true;else if(c==='"')quoted=false;continue}
+  if(c==='"')quoted=true;else if(c==='{')depth++;else if(c==='}'&&--depth===0){try{return JSON.parse(html.slice(start,i+1))}catch{return null}}
+ }
+ return null;
+}
+function publicationStatus(p,id,now=Date.now()){
+ const v=p?.videoDetails||{},micro=p?.microformat?.playerMicroformatRenderer||{},live=micro.liveBroadcastDetails||{},play=p?.playabilityStatus||{};
+ // Do not infer publication from upload-feed timestamps, or from blocked/bot-check pages.
+ if(v.videoId!==id||v.channelId!==channel)return null;
+ const start=Date.parse(live.startTimestamp||'');
+ if(v.isUpcoming===true||live.isUpcoming===true||live.isLiveNow===true||v.isLive===true||(Number.isFinite(start)&&start>now)||play.liveStreamability&&play.status==='LIVE_STREAM_OFFLINE')return 'upcoming';
+ if(play.status==='OK'&&Number(v.lengthSeconds)>0&&v.isPrivate!==true&&v.isLiveNow!==true&&(!v.isLiveContent||live.endTimestamp))return 'published';
+ return null;
+}
+async function refreshPublication(d,added){
+ const matches=Object.values(d.leagues).flatMap(l=>l.matches).filter(m=>m.videoId&&(!fin(m)||m.videoUpcoming===true||m.videoPublication==='upcoming'||m.videoPublication==='unknown'||added.includes(m.id)));
+ let checked=0,updated=0,unknown=0;
+ // Bound concurrency and request time, preserve previous known metadata on transient failures.
+ for(let i=0;i<matches.length;i+=5)await Promise.all(matches.slice(i,i+5).map(async m=>{
+  try{
+   const r=await fetch('https://www.youtube.com/watch?v='+encodeURIComponent(m.videoId),{signal:AbortSignal.timeout(10000),headers:{'User-Agent':'Mozilla/5.0','Accept-Language':'en-US,en;q=0.9'}});
+   if(!r.ok){unknown++;return}const state=publicationStatus(playerResponse(await r.text()),m.videoId);
+   if(!state){unknown++;return}checked++;
+   if(m.videoPublication!==state||(state==='upcoming')!==Boolean(m.videoUpcoming)){
+    m.videoPublication=state;if(state==='upcoming')m.videoUpcoming=true;else delete m.videoUpcoming;updated++;
+   }
+  }catch{unknown++}
+ }));
+ return {checked,updated,unknown};
+}
 async function main(){
  const raw=fs.readFileSync('data.json','utf8'),d=JSON.parse(raw),before=JSON.stringify(d),report=audit(d);
- let added=[],feedError=null;
+ let added=[],feedError=null,publicationReport=null;
  try{
   // The long-form uploads playlist excludes Shorts. Do not fall back to the general feed.
   const u='https://www.youtube.com/feeds/videos.xml?playlist_id=UULF'+channel.slice(2);
@@ -71,12 +107,13 @@ async function main(){
   const xml=await response.text(),videos=parseFeed(xml);if(!xml.includes('<feed')||!videos.length)throw Error('No verified long-form feed entries');
   added=linkVideos(d,videos);audit(d);
  }catch(e){feedError=e.message;console.warn(feedError)}
+ publicationReport=await refreshPublication(d,added);
  if(JSON.stringify(d)!==before){
   const next=JSON.stringify(d,null,2)+'\n',html=fs.readFileSync('index.html','utf8'),pattern=/<script id="data" type="application\/json">[\s\S]*?<\/script>/;
   assert(pattern.test(html),'Missing bundled data');const updated=html.replace(pattern,()=>'<script id="data" type="application/json">\n'+next.replace(/</g,'\\u003c')+'</script>');
   fs.writeFileSync('data.json',next);fs.writeFileSync('index.html',updated);
  }
- console.log(JSON.stringify({report,added,feedError,changed:JSON.stringify(d)!==before}));
+ console.log(JSON.stringify({report,added,feedError,publicationReport,changed:JSON.stringify(d)!==before}));
  if(feedError)process.exitCode=2;
 }
 if(process.argv.includes('--run'))await main();
