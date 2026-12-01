@@ -19158,7 +19158,7 @@ const matchYoutubeLogo='<svg class="match-youtube-logo" viewBox="0 0 24 17" aria
 function matchPublicationState(x){if(!x||!/^[A-Za-z0-9_-]{11}$/.test(x.videoId||""))return "none";if(x.videoUpcoming===true||x.videoPublication==="upcoming")return "upcoming";if(x.videoPublication==="unknown"||x.videoPublication==="unavailable")return "unknown";return "published"}
 function matchScheduleLabel(x){const value=x?.videoScheduledAt;if(typeof value!=="string"||!Number.isFinite(Date.parse(value)))return "";const d=new Date(value),day=new Intl.DateTimeFormat("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",weekday:"long"}).format(d),time=new Intl.DateTimeFormat("tr-TR",{timeZone:"Europe/Istanbul",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(d);return day+" · "+time}
 function matchCard(x){
- const state=matchPublicationState(x),completed=fin(x),url=state!=="none"?"https://www.youtube.com/watch?v="+x.videoId:"",thumbnail=state==="published"&&completed;
+ const state=matchPublicationState(x),completed=fin(x),url=state!=="none"?"https://www.youtube.com/watch?v="+x.videoId:"",thumbnail=state==="published";
  const cover=thumbnail?'<span class="match-thumbnail"><img src="https://i.ytimg.com/vi/'+esc(x.videoId)+'/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="" referrerpolicy="no-referrer"><span class="thumbnail-play" aria-hidden="true">▶</span></span>':'';
  let action="";
  if(state==="published"){action='<a class="watch match-watch'+(thumbnail?' with-thumbnail':'')+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(x.home+' - '+x.away+' maçını izle')+'">'+cover+'<span class="match-watch-label">'+matchYoutubeLogo+'Maçı izle</span></a>'}
