@@ -83,12 +83,26 @@ function scheduledVideoTime(p){
 }
 function publicationStatus(p,id,now=Date.now()){
  const v=p?.videoDetails||{},micro=p?.microformat?.playerMicroformatRenderer||{},live=micro.liveBroadcastDetails||{},play=p?.playabilityStatus||{};
- // Do not infer publication from upload-feed timestamps, or from blocked/bot-check pages.
  if(v.videoId!==id||v.channelId!==channel)return null;
- const start=Date.parse(scheduledVideoTime(p)||'');
- if(v.isUpcoming===true||live.isUpcoming===true||live.isLiveNow===true||v.isLive===true||(Number.isFinite(start)&&start>now)||play.liveStreamability&&play.status==='LIVE_STREAM_OFFLINE')return 'upcoming';
- if(play.status==='OK'&&Number(v.lengthSeconds)>0&&v.isPrivate!==true&&v.isLiveNow!==true&&(!v.isLiveContent||live.endTimestamp))return 'published';
+ const start=Date.parse(scheduledVideoTime(p)||''),end=Date.parse(live.endTimestamp||'');
+ const playable=play.status==='OK'&&Number(v.lengthSeconds)>0&&v.isPrivate!==true;
+ // Premiere metadata and isLiveContent can remain present long after the video becomes a replay.
+ if(playable&&Number.isFinite(end)&&end<=now&&live.isLiveNow!==true&&v.isLiveNow!==true)return 'published';
+ if(Number.isFinite(start)&&start>now)return 'upcoming';
+ if(live.isLiveNow===true||v.isLiveNow===true||v.isLive===true)return 'upcoming';
+ if(playable&&v.isUpcoming!==true&&live.isUpcoming!==true)return 'published';
+ if(v.isUpcoming===true||live.isUpcoming===true||play.status==='LIVE_STREAM_OFFLINE')return 'upcoming';
  return null;
+}
+function stalePlan(m,now=Date.now()){
+ const t=Date.parse(m.videoScheduledAt||'');
+ return (m.videoUpcoming===true||m.videoPublication==='upcoming')&&(!Number.isFinite(t)||t<=now);
+}
+function clearStalePlan(m,now=Date.now()){
+ if(!stalePlan(m,now))return false;
+ m.videoPublication='unknown';delete m.videoUpcoming;
+ // Retain any old scheduled timestamp for subsequent checks, not as a current confirmed release date.
+ return true;
 }
 async function refreshPublication(d,added){
  const matches=Object.values(d.leagues).flatMap(l=>l.matches).filter(m=>m.videoId&&(!fin(m)||m.videoUpcoming===true||m.videoPublication==='upcoming'||m.videoPublication==='unknown'||added.includes(m.id)));
@@ -97,13 +111,13 @@ async function refreshPublication(d,added){
  for(let i=0;i<matches.length;i+=5)await Promise.all(matches.slice(i,i+5).map(async m=>{
   try{
    const r=await fetch('https://www.youtube.com/watch?v='+encodeURIComponent(m.videoId),{signal:AbortSignal.timeout(10000),headers:{'User-Agent':'Mozilla/5.0','Accept-Language':'en-US,en;q=0.9'}});
-   if(!r.ok){unknown++;return}const player=playerResponse(await r.text()),state=publicationStatus(player,m.videoId);
-   if(!state){unknown++;return}checked++;
+   if(!r.ok){unknown++;if(clearStalePlan(m))updated++;return}const player=playerResponse(await r.text()),state=publicationStatus(player,m.videoId);
+   if(!state){unknown++;if(clearStalePlan(m))updated++;return}checked++;
    const date=state==='upcoming'?scheduledVideoTime(player):null;
    const changed=m.videoPublication!==state||(state==='upcoming')!==Boolean(m.videoUpcoming)||(date!==null&&m.videoScheduledAt!==date)||(state==='published'&&m.videoScheduledAt!==undefined);
    if(changed){m.videoPublication=state;if(state==='upcoming'){m.videoUpcoming=true;if(date)m.videoScheduledAt=date}else{delete m.videoUpcoming;delete m.videoScheduledAt}updated++}
 
-  }catch{unknown++}
+  }catch{unknown++;if(clearStalePlan(m))updated++}
  }));
  return {checked,updated,unknown};
 }
