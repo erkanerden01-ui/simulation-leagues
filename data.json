@@ -5812,7 +5812,6 @@
           "status": "finished",
           "videoId": "KAFVfpwrhGo",
           "videoTitle": "Samsunspor - Gençlerbirliği | FC 27 Süper Lig Simülasyonu | 13. Hafta",
-          "videoUpcoming": true,
           "homeGoals": 1,
           "awayGoals": 0,
           "playerStats": [
@@ -5887,7 +5886,8 @@
             ]
           },
           "recordedAt": "2026-11-30T13:07:15.641Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "unknown"
         },
         {
           "id": "sl-13-4",
@@ -5897,7 +5897,6 @@
           "status": "finished",
           "videoId": "DBjePvqYip0",
           "videoTitle": "Gaziantep FK - Amed SK | FC 27 Süper Lig Simülasyonu | 13. Hafta",
-          "videoUpcoming": true,
           "homeGoals": 1,
           "awayGoals": 3,
           "playerStats": [
@@ -6014,7 +6013,8 @@
             ]
           },
           "recordedAt": "2026-11-30T12:02:03.011Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "videoPublication": "unknown"
         },
         {
           "id": "sl-13-5",
