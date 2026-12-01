@@ -16019,9 +16019,98 @@
           "week": 5,
           "home": "Real Madrid",
           "away": "PSV",
-          "status": "unverified",
+          "status": "finished",
           "videoId": "l4v4bStvOXc",
-          "videoPublication": "published"
+          "videoPublication": "published",
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "playerStats": [
+            {
+              "team": "PSV",
+              "player": "Ivan Perišić",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "PSV",
+              "player": "Guus Til",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "PSV",
+              "player": "Filip Kostić",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "PSV",
+              "scorerTeam": "PSV",
+              "scorer": "Ivan Perišić",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "0-1"
+            },
+            {
+              "team": "PSV",
+              "scorerTeam": "PSV",
+              "scorer": "Guus Til",
+              "assist": "Filip Kostić",
+              "type": "Normal",
+              "score": "0-2"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 1,
+          "unassisted": 1,
+          "rosterSnapshots": {
+            "Real Madrid": [
+              "Kylian Mbappé",
+              "Jude Bellingham",
+              "Vinícius Júnior",
+              "Yan Diomande",
+              "Eduardo Camavinga",
+              "Aurélien Tchouaméni",
+              "Arda Güler",
+              "Bernardo Silva",
+              "Thibaut Courtois",
+              "Andriy Lunin",
+              "Asencio",
+              "Éder Militão",
+              "Huijsen",
+              "Trent",
+              "Konaté",
+              "Cucurella",
+              "Á. Carreras",
+              "Rüdiger"
+            ],
+            "PSV": [
+              "Ivan Perišić",
+              "Guus Til",
+              "Filip Kostić",
+              "Dennis Man",
+              "Nick Olij",
+              "Matěj Kovář",
+              "Lutsharel Geertruida",
+              "Yarek Gasiorowski",
+              "Armando Obispo",
+              "Ryan Flamingo",
+              "Sergiño Dest",
+              "Mauro Júnior",
+              "Kiliann Sildillia",
+              "Paul Wanner",
+              "Sven Mijnans",
+              "Kodai Sano",
+              "Noah Fernandez",
+              "Ayoni Santos"
+            ]
+          },
+          "recordedAt": "2026-12-01T17:05:02.725Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "ucl-5-14",
@@ -16910,6 +16999,13 @@
           "count": 2
         },
         {
+          "team": "PSV",
+          "player": "Ivan Perišić",
+          "goals": 2,
+          "assists": 0,
+          "count": 2
+        },
+        {
           "team": "Bodø/Glimt",
           "player": "Jens Petter Hauge",
           "goals": 2,
@@ -17274,6 +17370,13 @@
           "count": 1
         },
         {
+          "team": "PSV",
+          "player": "Guus Til",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "Inter",
           "player": "Hakan Çalhanoğlu",
           "goals": 1,
@@ -17290,13 +17393,6 @@
         {
           "team": "Manchester City",
           "player": "Iliman Ndiaye",
-          "goals": 1,
-          "assists": 0,
-          "count": 1
-        },
-        {
-          "team": "PSV",
-          "player": "Ivan Perišić",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -17878,6 +17974,13 @@
           "count": 2
         },
         {
+          "team": "PSV",
+          "player": "Filip Kostić",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
           "team": "RC Lens",
           "player": "Florian Thauvin",
           "goals": 0,
@@ -18263,13 +18366,6 @@
           "count": 1
         },
         {
-          "team": "PSV",
-          "player": "Filip Kostić",
-          "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Sporting CP",
           "player": "Fotis Ioannidis",
           "goals": 0,
@@ -18321,7 +18417,7 @@
         {
           "team": "PSV",
           "player": "Guus Til",
-          "goals": 0,
+          "goals": 1,
           "assists": 1,
           "count": 1
         },
@@ -18921,10 +19017,10 @@
         },
         {
           "week": 5,
-          "matches": 11,
-          "goals": 32,
-          "assists": 29,
-          "penalties": 1,
+          "matches": 12,
+          "goals": 34,
+          "assists": 30,
+          "penalties": 2,
           "ownGoals": 0
         }
       ],
@@ -18947,7 +19043,7 @@
         },
         {
           "week": 5,
-          "assists": 29
+          "assists": 30
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
