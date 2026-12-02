@@ -16219,10 +16219,107 @@
           "week": 5,
           "home": "Slavia Prag",
           "away": "Villarreal",
-          "status": "unverified",
+          "status": "finished",
           "videoId": "_eGAWPvdCXw",
           "videoTitle": "Slavia Prag - Villarreal | FC 27 Şampiyonlar Ligi Simülasyonu | 5. Hafta",
-          "videoPublication": "published"
+          "videoPublication": "published",
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "playerStats": [
+            {
+              "team": "Slavia Prag",
+              "player": "Mojmír Chytil",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Villarreal",
+              "player": "Pape Gueye",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Villarreal",
+              "player": "Sergi Cardona",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Slavia Prag",
+              "scorerTeam": "Slavia Prag",
+              "scorer": "Mojmír Chytil",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "1-0"
+            },
+            {
+              "team": "Villarreal",
+              "scorerTeam": "Villarreal",
+              "scorer": "Pape Gueye",
+              "assist": "Sergi Cardona",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Slavia Prag",
+              "scorerTeam": "Slavia Prag",
+              "scorer": "Mojmír Chytil",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "2-1"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 1,
+          "unassisted": 2,
+          "rosterSnapshots": {
+            "Slavia Prag": [
+              "Mojmír Chytil",
+              "Wiktor Nowak",
+              "Danijel Šturm",
+              "Mubarak Suleiman",
+              "Emmanuel Dennis",
+              "Emmanuel Ayaosi",
+              "Michal Sadílek",
+              "Oscar Kubrak (?)",
+              "Samuel K. (?)",
+              "Nazar Domchak",
+              "Jakub Markovič",
+              "Štěpán Chaloupek",
+              "Tomáš Holeš",
+              "David Zima",
+              "Ange N'Guessan",
+              "Tomáš Vlček",
+              "Mikuláš Konečný",
+              "Oskar Kubiak"
+            ],
+            "Villarreal": [
+              "Pape Gueye",
+              "Sergi Cardona",
+              "Georges Mikautadze",
+              "Gerard Moreno",
+              "Tani Oluwaseyi",
+              "Luiz Júnior",
+              "Rubén Gómez",
+              "Péter Gulácsi",
+              "Logan Costa",
+              "Alex Freeman",
+              "Pau Navarro",
+              "Juan Foyth",
+              "Renato Veiga",
+              "Santiago Mouriño",
+              "Carlos Romero",
+              "Diatta Alassane",
+              "Alberto Moleiro",
+              "Santi Comesaña"
+            ]
+          },
+          "recordedAt": "2026-12-02T20:27:18.185Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "ucl-5-12",
@@ -17136,6 +17233,13 @@
           "count": 5
         },
         {
+          "team": "Slavia Prag",
+          "player": "Mojmír Chytil",
+          "goals": 5,
+          "assists": 1,
+          "count": 5
+        },
+        {
           "team": "Aston Villa",
           "player": "Nicolas Jackson",
           "goals": 5,
@@ -17245,13 +17349,6 @@
           "player": "Lautaro Martínez",
           "goals": 3,
           "assists": 0,
-          "count": 3
-        },
-        {
-          "team": "Slavia Prag",
-          "player": "Mojmír Chytil",
-          "goals": 3,
-          "assists": 1,
           "count": 3
         },
         {
@@ -18013,6 +18110,13 @@
         {
           "team": "Shakhtar Donetsk",
           "player": "Oleh Ocheretko",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Villarreal",
+          "player": "Pape Gueye",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -19100,7 +19204,7 @@
         {
           "team": "Slavia Prag",
           "player": "Mojmír Chytil",
-          "goals": 3,
+          "goals": 5,
           "assists": 1,
           "count": 1
         },
@@ -19233,6 +19337,13 @@
         {
           "team": "PSG",
           "player": "Senny Mayulu",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Villarreal",
+          "player": "Sergi Cardona",
           "goals": 0,
           "assists": 1,
           "count": 1
@@ -19378,10 +19489,10 @@
         },
         {
           "week": 5,
-          "matches": 13,
-          "goals": 35,
-          "assists": 30,
-          "penalties": 2,
+          "matches": 14,
+          "goals": 38,
+          "assists": 31,
+          "penalties": 4,
           "ownGoals": 0
         }
       ],
@@ -19404,7 +19515,7 @@
         },
         {
           "week": 5,
-          "assists": 30
+          "assists": 31
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
