@@ -6036,9 +6036,7 @@
           "status": "scheduled",
           "videoId": "gYXkcVvn-ak",
           "videoTitle": "Eyüpspor - Başakşehir | FC 27 Süper Lig Simülasyonu | 13. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-02T07:30:00.000Z"
+          "videoPublication": "published"
         },
         {
           "id": "sl-13-6",
@@ -16262,9 +16260,7 @@
           "away": "Viking FK",
           "status": "unverified",
           "videoId": "5aCD0l9IvlI",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-01T19:30:00.000Z"
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-15",
