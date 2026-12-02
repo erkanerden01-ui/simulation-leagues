@@ -148,7 +148,8 @@
           "assists": 2,
           "unassisted": 0,
           "videoId": "9BQMeRuNtok",
-          "videoTitle": "Galatasaray - Çorum FK | FC 27 Süper Lig Simülasyonu | Hafta 1"
+          "videoTitle": "Galatasaray - Çorum FK | FC 27 Süper Lig Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "sl-1-2",
@@ -184,7 +185,8 @@
           "assists": 3,
           "unassisted": 0,
           "videoId": "aUuefJm9D6Y",
-          "videoTitle": "Gençlerbirliği - Fenerbahçe | FC 27 Süper Lig Simülasyonu | Hafta 1"
+          "videoTitle": "Gençlerbirliği - Fenerbahçe | FC 27 Süper Lig Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "sl-1-3",
@@ -214,7 +216,8 @@
           "assists": 1,
           "unassisted": 0,
           "videoId": "_O4suINZFOs",
-          "videoTitle": "Kasımpaşa - Trabzonspor | FC 27 Simülasyon | Süper Lig | Week 1"
+          "videoTitle": "Kasımpaşa - Trabzonspor | FC 27 Simülasyon | Süper Lig | Week 1",
+          "videoPublication": "published"
         },
         {
           "id": "sl-1-4",
@@ -231,7 +234,8 @@
           "assists": 0,
           "unassisted": 0,
           "videoId": "YsOyhkFZsmE",
-          "videoTitle": "Beşiktaş - Eyüpspor | FC 27 Süper Lig Simülasyonu | Hafta 1"
+          "videoTitle": "Beşiktaş - Eyüpspor | FC 27 Süper Lig Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "sl-1-5",
@@ -261,7 +265,8 @@
           "assists": 1,
           "unassisted": 0,
           "videoId": "cevDs2vyTks",
-          "videoTitle": "Amed SK - Erzurum FK | FC 27 Süper Lig Simülasyonu | Hafta 1"
+          "videoTitle": "Amed SK - Erzurum FK | FC 27 Süper Lig Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "sl-1-6",
@@ -277,7 +282,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "f_1giXiX7yQ"
+          "videoId": "f_1giXiX7yQ",
+          "videoPublication": "published"
         },
         {
           "id": "sl-1-7",
@@ -324,7 +330,8 @@
           "goalEventsComplete": false,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "kftdPhUroXY"
+          "videoId": "kftdPhUroXY",
+          "videoPublication": "published"
         },
         {
           "id": "sl-1-8",
@@ -342,7 +349,8 @@
           "unassisted": 0,
           "videoId": "KdMYawnuLDo",
           "videoTitle": "Çaykur Rizespor - Konyaspor | FC 27 Süper Lig Simülasyonu | Hafta 1",
-          "videoMatchNote": "YouTube başlığında ev sahibi ve deplasman sırası Excel kaydının tersidir. Aynı hafta ve benzersiz takım eşleşmesi; 0-0 skor korunmuştur."
+          "videoMatchNote": "YouTube başlığında ev sahibi ve deplasman sırası Excel kaydının tersidir. Aynı hafta ve benzersiz takım eşleşmesi; 0-0 skor korunmuştur.",
+          "videoPublication": "published"
         },
         {
           "id": "sl-1-9",
@@ -371,7 +379,8 @@
           "goalEventsComplete": false,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "k9aaFGh67I0"
+          "videoId": "k9aaFGh67I0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-2-1",
@@ -424,7 +433,8 @@
           "goalEventsComplete": false,
           "assists": 3,
           "unassisted": 1,
-          "videoId": "4dLZ-VphykI"
+          "videoId": "4dLZ-VphykI",
+          "videoPublication": "published"
         },
         {
           "id": "sl-2-2",
@@ -459,7 +469,8 @@
           "goalEventsComplete": false,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "lz9F8p01lvo"
+          "videoId": "lz9F8p01lvo",
+          "videoPublication": "published"
         },
         {
           "id": "sl-2-3",
@@ -488,7 +499,8 @@
           "goalEventsComplete": false,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "_auDle9jX3s"
+          "videoId": "_auDle9jX3s",
+          "videoPublication": "published"
         },
         {
           "id": "sl-2-4",
@@ -523,7 +535,8 @@
           "goalEventsComplete": false,
           "assists": 1,
           "unassisted": 1,
-          "videoId": "CeVyDLE7pGU"
+          "videoId": "CeVyDLE7pGU",
+          "videoPublication": "published"
         },
         {
           "id": "sl-2-5",
@@ -558,7 +571,8 @@
           "goalEventsComplete": false,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "ZwK4X_qQxjY"
+          "videoId": "ZwK4X_qQxjY",
+          "videoPublication": "published"
         },
         {
           "id": "sl-2-6",
@@ -587,7 +601,8 @@
           "goalEventsComplete": false,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "La9pno7_6XM"
+          "videoId": "La9pno7_6XM",
+          "videoPublication": "published"
         },
         {
           "id": "sl-2-7",
@@ -616,7 +631,8 @@
           "goalEventsComplete": false,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "wWyjeZIHjc0"
+          "videoId": "wWyjeZIHjc0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-2-8",
@@ -632,7 +648,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "234gADeJwwA"
+          "videoId": "234gADeJwwA",
+          "videoPublication": "published"
         },
         {
           "id": "sl-2-9",
@@ -648,7 +665,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "43GgNd5zqEI"
+          "videoId": "43GgNd5zqEI",
+          "videoPublication": "published"
         },
         {
           "id": "sl-3-1",
@@ -749,7 +767,8 @@
           "goalEventsComplete": true,
           "assists": 5,
           "unassisted": 0,
-          "videoId": "a3sBbWy6LkA"
+          "videoId": "a3sBbWy6LkA",
+          "videoPublication": "published"
         },
         {
           "id": "sl-3-2",
@@ -786,7 +805,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "bnbR6jZhv68"
+          "videoId": "bnbR6jZhv68",
+          "videoPublication": "published"
         },
         {
           "id": "sl-3-3",
@@ -823,7 +843,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "VTpYFbS8ENI"
+          "videoId": "VTpYFbS8ENI",
+          "videoPublication": "published"
         },
         {
           "id": "sl-3-4",
@@ -911,7 +932,8 @@
           "goalEventsComplete": true,
           "assists": 4,
           "unassisted": 0,
-          "videoId": "PFogfh6J2es"
+          "videoId": "PFogfh6J2es",
+          "videoPublication": "published"
         },
         {
           "id": "sl-3-5",
@@ -974,7 +996,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "32ph7Ynjm9s"
+          "videoId": "32ph7Ynjm9s",
+          "videoPublication": "published"
         },
         {
           "id": "sl-3-6",
@@ -1011,7 +1034,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "_HCqDDQ-a7w"
+          "videoId": "_HCqDDQ-a7w",
+          "videoPublication": "published"
         },
         {
           "id": "sl-3-7",
@@ -1048,7 +1072,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "x6O30pjLClE"
+          "videoId": "x6O30pjLClE",
+          "videoPublication": "published"
         },
         {
           "id": "sl-3-8",
@@ -1098,7 +1123,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "474l7ANmkSk"
+          "videoId": "474l7ANmkSk",
+          "videoPublication": "published"
         },
         {
           "id": "sl-3-9",
@@ -1114,7 +1140,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "-o0FWaDv1GA"
+          "videoId": "-o0FWaDv1GA",
+          "videoPublication": "published"
         },
         {
           "id": "sl-4-1",
@@ -1149,7 +1176,8 @@
           "goalEventsComplete": false,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "QFy9pfaE9Wg"
+          "videoId": "QFy9pfaE9Wg",
+          "videoPublication": "published"
         },
         {
           "id": "sl-4-2",
@@ -1186,7 +1214,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "ugZz87JjgNs"
+          "videoId": "ugZz87JjgNs",
+          "videoPublication": "published"
         },
         {
           "id": "sl-4-3",
@@ -1223,7 +1252,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "gV80JIoR5z4"
+          "videoId": "gV80JIoR5z4",
+          "videoPublication": "published"
         },
         {
           "id": "sl-4-4",
@@ -1260,7 +1290,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "WHUeEb_bSnI"
+          "videoId": "WHUeEb_bSnI",
+          "videoPublication": "published"
         },
         {
           "id": "sl-4-5",
@@ -1304,7 +1335,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 1,
-          "videoId": "Mrqww2f1F1s"
+          "videoId": "Mrqww2f1F1s",
+          "videoPublication": "published"
         },
         {
           "id": "sl-4-6",
@@ -1341,7 +1373,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "H0hr9CkFsx4"
+          "videoId": "H0hr9CkFsx4",
+          "videoPublication": "published"
         },
         {
           "id": "sl-4-7",
@@ -1378,7 +1411,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "aYshnOlVfsM"
+          "videoId": "aYshnOlVfsM",
+          "videoPublication": "published"
         },
         {
           "id": "sl-4-8",
@@ -1415,7 +1449,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "3O3xgUykMSU"
+          "videoId": "3O3xgUykMSU",
+          "videoPublication": "published"
         },
         {
           "id": "sl-4-9",
@@ -1471,7 +1506,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "X3npY-mjG_E"
+          "videoId": "X3npY-mjG_E",
+          "videoPublication": "published"
         },
         {
           "id": "sl-5-1",
@@ -1524,7 +1560,8 @@
           "goalEventsComplete": false,
           "assists": 5,
           "unassisted": 0,
-          "videoId": "Z_DmGAMVWQ8"
+          "videoId": "Z_DmGAMVWQ8",
+          "videoPublication": "published"
         },
         {
           "id": "sl-5-2",
@@ -1559,7 +1596,8 @@
           "goalEventsComplete": false,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "izNZiPB93ZQ"
+          "videoId": "izNZiPB93ZQ",
+          "videoPublication": "published"
         },
         {
           "id": "sl-5-3",
@@ -1575,7 +1613,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "sBsSLD2czWY"
+          "videoId": "sBsSLD2czWY",
+          "videoPublication": "published"
         },
         {
           "id": "sl-5-4",
@@ -1591,7 +1630,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "vNju1lyk3hQ"
+          "videoId": "vNju1lyk3hQ",
+          "videoPublication": "published"
         },
         {
           "id": "sl-5-5",
@@ -1632,7 +1672,8 @@
           "goalEventsComplete": false,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "x46D3p1YOZ4"
+          "videoId": "x46D3p1YOZ4",
+          "videoPublication": "published"
         },
         {
           "id": "sl-5-6",
@@ -1661,7 +1702,8 @@
           "goalEventsComplete": false,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "wPDjUAgF5E4"
+          "videoId": "wPDjUAgF5E4",
+          "videoPublication": "published"
         },
         {
           "id": "sl-5-7",
@@ -1690,7 +1732,8 @@
           "goalEventsComplete": false,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "JoVwZDGZZas"
+          "videoId": "JoVwZDGZZas",
+          "videoPublication": "published"
         },
         {
           "id": "sl-5-8",
@@ -1725,7 +1768,8 @@
           "goalEventsComplete": false,
           "assists": 1,
           "unassisted": 1,
-          "videoId": "fFw48wf3msk"
+          "videoId": "fFw48wf3msk",
+          "videoPublication": "published"
         },
         {
           "id": "sl-5-9",
@@ -1766,7 +1810,8 @@
           "goalEventsComplete": false,
           "assists": 2,
           "unassisted": 1,
-          "videoId": "f46G3v3Zdqo"
+          "videoId": "f46G3v3Zdqo",
+          "videoPublication": "published"
         },
         {
           "id": "sl-6-1",
@@ -1803,7 +1848,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "6L5RwCGG8AU"
+          "videoId": "6L5RwCGG8AU",
+          "videoPublication": "published"
         },
         {
           "id": "sl-6-2",
@@ -1819,7 +1865,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "rEMANISti9A"
+          "videoId": "rEMANISti9A",
+          "videoPublication": "published"
         },
         {
           "id": "sl-6-3",
@@ -1869,7 +1916,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "3j59nrhW1v0"
+          "videoId": "3j59nrhW1v0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-6-4",
@@ -1932,7 +1980,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "FIZ7dsvRz8o"
+          "videoId": "FIZ7dsvRz8o",
+          "videoPublication": "published"
         },
         {
           "id": "sl-6-5",
@@ -1969,7 +2018,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "KiL-n42eHgk"
+          "videoId": "KiL-n42eHgk",
+          "videoPublication": "published"
         },
         {
           "id": "sl-6-6",
@@ -2025,7 +2075,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "7xvh2oNpNIE"
+          "videoId": "7xvh2oNpNIE",
+          "videoPublication": "published"
         },
         {
           "id": "sl-6-7",
@@ -2107,7 +2158,8 @@
           "goalEventsComplete": true,
           "assists": 4,
           "unassisted": 0,
-          "videoId": "HagfoxS-1WY"
+          "videoId": "HagfoxS-1WY",
+          "videoPublication": "published"
         },
         {
           "id": "sl-6-8",
@@ -2176,7 +2228,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "3ZrFIBfnSTY"
+          "videoId": "3ZrFIBfnSTY",
+          "videoPublication": "published"
         },
         {
           "id": "sl-6-9",
@@ -2240,7 +2293,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 1,
-          "videoId": "gCQtcUXSGho"
+          "videoId": "gCQtcUXSGho",
+          "videoPublication": "published"
         },
         {
           "id": "sl-7-1",
@@ -2277,7 +2331,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "dpsEG6r40rI"
+          "videoId": "dpsEG6r40rI",
+          "videoPublication": "published"
         },
         {
           "id": "sl-7-2",
@@ -2293,7 +2348,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "Ub3k-bvHbDo"
+          "videoId": "Ub3k-bvHbDo",
+          "videoPublication": "published"
         },
         {
           "id": "sl-7-3",
@@ -2330,7 +2386,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "2t5xHtGEEIU"
+          "videoId": "2t5xHtGEEIU",
+          "videoPublication": "published"
         },
         {
           "id": "sl-7-4",
@@ -2386,7 +2443,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "GCE-Pzi3Yto"
+          "videoId": "GCE-Pzi3Yto",
+          "videoPublication": "published"
         },
         {
           "id": "sl-7-5",
@@ -2449,7 +2507,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 1,
-          "videoId": "7fYtJCTviWQ"
+          "videoId": "7fYtJCTviWQ",
+          "videoPublication": "published"
         },
         {
           "id": "sl-7-6",
@@ -2480,7 +2539,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 1,
-          "videoId": "h-OgDVe0UG8"
+          "videoId": "h-OgDVe0UG8",
+          "videoPublication": "published"
         },
         {
           "id": "sl-7-7",
@@ -2517,7 +2577,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "Gtk_xh_-LBU"
+          "videoId": "Gtk_xh_-LBU",
+          "videoPublication": "published"
         },
         {
           "id": "sl-7-8",
@@ -2533,7 +2594,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "PxbRODRhuiQ"
+          "videoId": "PxbRODRhuiQ",
+          "videoPublication": "published"
         },
         {
           "id": "sl-7-9",
@@ -2570,7 +2632,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "c9wG6QmRWPU"
+          "videoId": "c9wG6QmRWPU",
+          "videoPublication": "published"
         },
         {
           "id": "sl-8-1",
@@ -2686,7 +2749,8 @@
           "goalEventsComplete": true,
           "assists": 8,
           "unassisted": 0,
-          "videoId": "BkMc1UslJKQ"
+          "videoId": "BkMc1UslJKQ",
+          "videoPublication": "published"
         },
         {
           "id": "sl-8-2",
@@ -2721,7 +2785,8 @@
           "goalEventsComplete": false,
           "assists": 4,
           "unassisted": 0,
-          "videoId": "ATY4168KPsc"
+          "videoId": "ATY4168KPsc",
+          "videoPublication": "published"
         },
         {
           "id": "sl-8-3",
@@ -2756,7 +2821,8 @@
           "goalEventsComplete": false,
           "assists": 3,
           "unassisted": 1,
-          "videoId": "BDcAyAjpQW8"
+          "videoId": "BDcAyAjpQW8",
+          "videoPublication": "published"
         },
         {
           "id": "sl-8-4",
@@ -2806,7 +2872,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "kcjsASLWN24"
+          "videoId": "kcjsASLWN24",
+          "videoPublication": "published"
         },
         {
           "id": "sl-8-5",
@@ -2841,7 +2908,8 @@
           "goalEventsComplete": false,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "UGnWyE1wqik"
+          "videoId": "UGnWyE1wqik",
+          "videoPublication": "published"
         },
         {
           "id": "sl-8-6",
@@ -2910,7 +2978,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "RocqozIpVVg"
+          "videoId": "RocqozIpVVg",
+          "videoPublication": "published"
         },
         {
           "id": "sl-8-7",
@@ -2939,7 +3008,8 @@
           "goalEventsComplete": false,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "_nFHGJpTvDw"
+          "videoId": "_nFHGJpTvDw",
+          "videoPublication": "published"
         },
         {
           "id": "sl-8-8",
@@ -2980,7 +3050,8 @@
           "goalEventsComplete": false,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "87g6T-g29hg"
+          "videoId": "87g6T-g29hg",
+          "videoPublication": "published"
         },
         {
           "id": "sl-8-9",
@@ -3021,7 +3092,8 @@
           "goalEventsComplete": false,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "gpkxD14Lj1A"
+          "videoId": "gpkxD14Lj1A",
+          "videoPublication": "published"
         },
         {
           "id": "sl-9-1",
@@ -3125,7 +3197,8 @@
           "assists": 5,
           "unassisted": 2,
           "videoId": "UehkJOI72c4",
-          "videoTitle": "Galatasaray - Fenerbahçe | FC 27 Süper Lig Simülasyonu | 9. Hafta"
+          "videoTitle": "Galatasaray - Fenerbahçe | FC 27 Süper Lig Simülasyonu | 9. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "sl-9-2",
@@ -3200,7 +3273,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "ifWIuBJ4xF0"
+          "videoId": "ifWIuBJ4xF0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-9-3",
@@ -3231,7 +3305,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 1,
-          "videoId": "XJO4_1jwDlg"
+          "videoId": "XJO4_1jwDlg",
+          "videoPublication": "published"
         },
         {
           "id": "sl-9-4",
@@ -3326,7 +3401,8 @@
           "goalEventsComplete": true,
           "assists": 5,
           "unassisted": 0,
-          "videoId": "XQpYLIFf3GE"
+          "videoId": "XQpYLIFf3GE",
+          "videoPublication": "published"
         },
         {
           "id": "sl-9-5",
@@ -3382,7 +3458,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "U10No7gn3Q0"
+          "videoId": "U10No7gn3Q0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-9-6",
@@ -3419,7 +3496,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "Hkm9jqGGhso"
+          "videoId": "Hkm9jqGGhso",
+          "videoPublication": "published"
         },
         {
           "id": "sl-9-7",
@@ -3482,7 +3560,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 1,
-          "videoId": "W-6TDQ4Uuu0"
+          "videoId": "W-6TDQ4Uuu0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-9-8",
@@ -3519,7 +3598,8 @@
           "goalEventsComplete": true,
           "assists": 1,
           "unassisted": 0,
-          "videoId": "_mdXoCECCDQ"
+          "videoId": "_mdXoCECCDQ",
+          "videoPublication": "published"
         },
         {
           "id": "sl-9-9",
@@ -3575,7 +3655,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "j54XVq98fF4"
+          "videoId": "j54XVq98fF4",
+          "videoPublication": "published"
         },
         {
           "id": "sl-10-1",
@@ -3651,7 +3732,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 1,
-          "videoId": "OH2jLhdDWxw"
+          "videoId": "OH2jLhdDWxw",
+          "videoPublication": "published"
         },
         {
           "id": "sl-10-2",
@@ -3667,7 +3749,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "TX70YzblXn0"
+          "videoId": "TX70YzblXn0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-10-3",
@@ -3730,7 +3813,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "yyM0p53Cb_Q"
+          "videoId": "yyM0p53Cb_Q",
+          "videoPublication": "published"
         },
         {
           "id": "sl-10-4",
@@ -3746,7 +3830,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "gZY6IhQtYFM"
+          "videoId": "gZY6IhQtYFM",
+          "videoPublication": "published"
         },
         {
           "id": "sl-10-5",
@@ -3802,7 +3887,8 @@
           "goalEventsComplete": true,
           "assists": 2,
           "unassisted": 0,
-          "videoId": "fuoJU5h_2qM"
+          "videoId": "fuoJU5h_2qM",
+          "videoPublication": "published"
         },
         {
           "id": "sl-10-6",
@@ -3872,7 +3958,8 @@
           "goalEventsComplete": true,
           "assists": 4,
           "unassisted": 0,
-          "videoId": "mDL69MbEH_Q"
+          "videoId": "mDL69MbEH_Q",
+          "videoPublication": "published"
         },
         {
           "id": "sl-10-7",
@@ -3974,7 +4061,8 @@
           "goalEventsComplete": true,
           "assists": 5,
           "unassisted": 1,
-          "videoId": "UfqeR6EmkO8"
+          "videoId": "UfqeR6EmkO8",
+          "videoPublication": "published"
         },
         {
           "id": "sl-10-8",
@@ -4082,7 +4170,8 @@
           "goalEventsComplete": true,
           "assists": 6,
           "unassisted": 0,
-          "videoId": "1Aj19qJLb-Y"
+          "videoId": "1Aj19qJLb-Y",
+          "videoPublication": "published"
         },
         {
           "id": "sl-10-9",
@@ -4098,7 +4187,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "0e25BRFbA64"
+          "videoId": "0e25BRFbA64",
+          "videoPublication": "published"
         },
         {
           "id": "sl-11-6",
@@ -4207,7 +4297,8 @@
           "goalEventsComplete": true,
           "assists": 5,
           "unassisted": 2,
-          "videoId": "K89FC1hyn94"
+          "videoId": "K89FC1hyn94",
+          "videoPublication": "published"
         },
         {
           "id": "sl-11-7",
@@ -4277,7 +4368,8 @@
           "goalEventsComplete": true,
           "assists": 4,
           "unassisted": 0,
-          "videoId": "185weE6qexg"
+          "videoId": "185weE6qexg",
+          "videoPublication": "published"
         },
         {
           "id": "sl-11-8",
@@ -4460,7 +4552,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 1,
-          "videoId": "4XxjoLnUvgQ"
+          "videoId": "4XxjoLnUvgQ",
+          "videoPublication": "published"
         },
         {
           "id": "sl-11-1",
@@ -4589,7 +4682,8 @@
           "goalEventsComplete": true,
           "assists": 8,
           "unassisted": 1,
-          "videoId": "V_QbDOVJuHQ"
+          "videoId": "V_QbDOVJuHQ",
+          "videoPublication": "published"
         },
         {
           "id": "sl-11-2",
@@ -4671,7 +4765,8 @@
           "goalEventsComplete": true,
           "assists": 4,
           "unassisted": 0,
-          "videoId": "8NZEQoAHpNo"
+          "videoId": "8NZEQoAHpNo",
+          "videoPublication": "published"
         },
         {
           "id": "sl-11-3",
@@ -4740,7 +4835,8 @@
           "goalEventsComplete": true,
           "assists": 3,
           "unassisted": 0,
-          "videoId": "uQLqYvp4K0k"
+          "videoId": "uQLqYvp4K0k",
+          "videoPublication": "published"
         },
         {
           "id": "sl-11-4",
@@ -4756,7 +4852,8 @@
           "goalEventsComplete": true,
           "assists": 0,
           "unassisted": 0,
-          "videoId": "VrHxXitGCt0"
+          "videoId": "VrHxXitGCt0",
+          "videoPublication": "published"
         },
         {
           "id": "sl-11-5",
@@ -9906,7 +10003,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "4SOA7wecjgM",
-          "videoTitle": "Fenerbahçe - AS Roma | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Fenerbahçe - AS Roma | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-2",
@@ -9984,7 +10082,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "VkUFXtGur68",
-          "videoTitle": "Sporting CP - Galatasaray | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Sporting CP - Galatasaray | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-3",
@@ -10024,7 +10123,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "xalGBVh4-YQ",
-          "videoTitle": "Real Madrid - Inter | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Real Madrid - Inter | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-4",
@@ -10156,7 +10256,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "inDINpbLzGE",
-          "videoTitle": "Lille - Real Betis | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Lille - Real Betis | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-6",
@@ -10235,7 +10336,8 @@
           "unassisted": 2,
           "ownGoals": 0,
           "videoId": "b9gF-7lfvu0",
-          "videoTitle": "Napoli - Arsenal | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Napoli - Arsenal | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-7",
@@ -10346,7 +10448,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "w5slSWl_Xrs",
-          "videoTitle": "Club Brugge - Aston Villa | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Club Brugge - Aston Villa | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-8",
@@ -10630,7 +10733,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "4XU2I7KVawQ",
-          "videoTitle": "AEK Athens - LASK | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "AEK Athens - LASK | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-11",
@@ -10683,7 +10787,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "xwjY0Hn2bvw",
-          "videoTitle": "Bayern Münih - Bodø/Glimt | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Bayern Münih - Bodø/Glimt | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-12",
@@ -10723,7 +10828,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "BzYbX2wyhUk",
-          "videoTitle": "Porto - Manchester City | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Porto - Manchester City | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-13",
@@ -10782,7 +10888,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "HLL_Aj38QS4",
-          "videoTitle": "Barcelona - Feyenoord | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Barcelona - Feyenoord | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-14",
@@ -10829,7 +10936,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "36A24OzSvn8",
-          "videoTitle": "Borussia Dortmund - Villarreal | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Borussia Dortmund - Villarreal | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-15",
@@ -10934,7 +11042,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "PEakkux4mxg",
-          "videoTitle": "Slavia Prag - Lens | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Slavia Prag - Lens | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-17",
@@ -10974,7 +11083,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "AjgX2Eky-n8",
-          "videoTitle": "Stuttgart - Viking | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Stuttgart - Viking | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-1-18",
@@ -11085,7 +11195,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "3mBvt9VUkqk",
-          "videoTitle": "Liverpool - Atlético Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1"
+          "videoTitle": "Liverpool - Atlético Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 1",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-1",
@@ -11183,7 +11294,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "8RU2Brc8b0k",
-          "videoTitle": "Galatasaray - Barcelona | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Galatasaray - Barcelona | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-2",
@@ -11223,7 +11335,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "vUe9TtQATD4",
-          "videoTitle": "Lens - Sporting Lizbon | FC 27 Şampiyonlar Ligi Simülasyonu | 2. Hafta"
+          "videoTitle": "Lens - Sporting Lizbon | FC 27 Şampiyonlar Ligi Simülasyonu | 2. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-3",
@@ -11320,7 +11433,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "UUd2vGf1acQ",
-          "videoTitle": "Arsenal - Lille | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Arsenal - Lille | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-5",
@@ -11418,7 +11532,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "1m68GurEgkM",
-          "videoTitle": "RB Leipzig - PSV | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "RB Leipzig - PSV | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-6",
@@ -11490,7 +11605,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "FAhRDoU0ttk",
-          "videoTitle": "Viking FK - Bayern Münih | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Viking FK - Bayern Münih | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-7",
@@ -11569,7 +11685,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "LPYba8m5Po4",
-          "videoTitle": "Inter - Club Brugge | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Inter - Club Brugge | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-8",
@@ -11654,7 +11771,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "WunAroluNQA",
-          "videoTitle": "Atletico Madrid - Manchester United | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Atletico Madrid - Manchester United | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-9",
@@ -11701,7 +11819,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "FG6M-Z0_BMU",
-          "videoTitle": "Aston Villa - Fenerbahçe | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Aston Villa - Fenerbahçe | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-10",
@@ -11794,7 +11913,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "rFVWtGplbmY",
-          "videoTitle": "Villarreal - Napoli | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Villarreal - Napoli | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-11",
@@ -11872,7 +11992,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "FA2BFJw09fw",
-          "videoTitle": "LASK - Liverpool | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "LASK - Liverpool | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-12",
@@ -11970,7 +12091,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "jPdi1cp5q-A",
-          "videoTitle": "Feyenoord - Como | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Feyenoord - Como | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-13",
@@ -12061,7 +12183,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "ESQuWjFb4B0",
-          "videoTitle": "Real Betis - Porto | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Real Betis - Porto | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-14",
@@ -12179,7 +12302,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "szUcU4sbeBw",
-          "videoTitle": "Roma - Real Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Roma - Real Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-15",
@@ -12239,7 +12363,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "bV0AnhE7URY",
-          "videoTitle": "Shakhtar Donetsk - AEK Atina | FC 27 Şampiyonlar Ligi Simülasyonu | 2. Hafta"
+          "videoTitle": "Shakhtar Donetsk - AEK Atina | FC 27 Şampiyonlar Ligi Simülasyonu | 2. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-16",
@@ -12337,7 +12462,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "KsW1-yC3z18",
-          "videoTitle": "Manchester City - PSG | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2"
+          "videoTitle": "Manchester City - PSG | FC 27 Şampiyonlar Ligi Simülasyonu | Hafta 2",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-17",
@@ -12384,7 +12510,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "aYjqOZFAGic",
-          "videoTitle": "Bodø/Glimt - Borussia Dortmund | FC 27 Şampiyonlar Ligi Simülasyonu | 2. Hafta"
+          "videoTitle": "Bodø/Glimt - Borussia Dortmund | FC 27 Şampiyonlar Ligi Simülasyonu | 2. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-2-18",
@@ -12514,7 +12641,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "1ZLx_UK_Q6g",
-          "videoTitle": "Como - Manchester United | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Como - Manchester United | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-2",
@@ -12612,7 +12740,8 @@
           "unassisted": 2,
           "ownGoals": 0,
           "videoId": "7HwuF5xfCuQ",
-          "videoTitle": "Inter - Shakhtar Donetsk | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Inter - Shakhtar Donetsk | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-3",
@@ -12684,7 +12813,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "ZXdGIZPSFiw",
-          "videoTitle": "Real Madrid - RB Leipzig | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Real Madrid - RB Leipzig | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-4",
@@ -12724,7 +12854,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "d8LOg6HULiw",
-          "videoTitle": "Bayern Münih - Arsenal | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Bayern Münih - Arsenal | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-5",
@@ -12849,7 +12980,8 @@
           "unassisted": 2,
           "ownGoals": 0,
           "videoId": "VQItPL6zQxY",
-          "videoTitle": "PSG - Barcelona | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "PSG - Barcelona | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-6",
@@ -12928,7 +13060,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "91FEJ6fePQY",
-          "videoTitle": "Stuttgart - Atlético Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Stuttgart - Atlético Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-7",
@@ -12975,7 +13108,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "fMd8NlRuk9g",
-          "videoTitle": "Porto - PSV | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Porto - PSV | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-8",
@@ -13015,7 +13149,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "468ElQAh0nk",
-          "videoTitle": "Liverpool - Villarreal | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Liverpool - Villarreal | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-9",
@@ -13068,7 +13203,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "D0xo6ltXdEI",
-          "videoTitle": "Lille - Galatasaray | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Lille - Galatasaray | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-10",
@@ -13140,7 +13276,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "mt03P-ylxq8",
-          "videoTitle": "Fenerbahçe - Slavia Prag | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Fenerbahçe - Slavia Prag | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-11",
@@ -13341,7 +13478,8 @@
           "unassisted": 2,
           "ownGoals": 0,
           "videoId": "DjQdPtskiec",
-          "videoTitle": "Manchester City - AEK | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Manchester City - AEK | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-14",
@@ -13432,7 +13570,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "yWmjzkqIz-A",
-          "videoTitle": "Napoli - Bodo/Glimt | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Napoli - Bodo/Glimt | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-15",
@@ -13537,7 +13676,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "NSiOvXLurlA",
-          "videoTitle": "Aston Villa - Viking FK | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Aston Villa - Viking FK | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-16",
@@ -13687,7 +13827,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "SExl3pEwN2o",
-          "videoTitle": "Club Brugge - Lens | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Club Brugge - Lens | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-17",
@@ -13721,7 +13862,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "Qt1Br54FQaY",
-          "videoTitle": "Real Betis - Feyenoord | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Real Betis - Feyenoord | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-3-18",
@@ -13807,7 +13949,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "swD-jSa-cc8",
-          "videoTitle": "Sporting CP - LASK | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta"
+          "videoTitle": "Sporting CP - LASK | FC 27 Şampiyonlar Ligi Simülasyonu | 3. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-1",
@@ -13900,7 +14043,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "IOXGcxQua9w",
-          "videoTitle": "Galatasaray - Stuttgart | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Galatasaray - Stuttgart | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-2",
@@ -13953,7 +14097,8 @@
           "unassisted": 0,
           "ownGoals": 0,
           "videoId": "R9uR3U8lf-0",
-          "videoTitle": "Fenerbahçe - Liverpool | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Fenerbahçe - Liverpool | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-3",
@@ -14058,7 +14203,8 @@
           "unassisted": 1,
           "ownGoals": 0,
           "videoId": "w2-mpllRJy8",
-          "videoTitle": "Atlético Madrid - Bayern Münih | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta"
+          "videoTitle": "Atlético Madrid - Bayern Münih | FC 27 Şampiyonlar Ligi Simülasyonu | 4. Hafta",
+          "videoPublication": "published"
         },
         {
           "id": "ucl-4-4",
@@ -16076,9 +16222,7 @@
           "status": "unverified",
           "videoId": "_eGAWPvdCXw",
           "videoTitle": "Slavia Prag - Villarreal | FC 27 Şampiyonlar Ligi Simülasyonu | 5. Hafta",
-          "videoUpcoming": true,
-          "videoPublication": "upcoming",
-          "videoScheduledAt": "2026-12-02T16:00:00.000Z"
+          "videoPublication": "published"
         },
         {
           "id": "ucl-5-12",
