@@ -149,24 +149,92 @@ async function refreshPublication(d,added){
  }));
  return {checked,updated,unknown};
 }
+// Discover the entire upload history through the official API when configured.
+// Use the channel's uploads playlist, then let exact league/week/team matching reject unrelated videos.
+async function officialUploads(){
+ const key=process.env.YOUTUBE_API_KEY;
+ if(!key)return null;
+ const out=[];let page='';
+ for(let i=0;i<12;i++){
+  const u=new URL('https://www.googleapis.com/youtube/v3/playlistItems');
+  u.search=new URLSearchParams({part:'snippet,contentDetails',playlistId:'UU'+channel.slice(2),maxResults:'50',key});
+  if(page)u.searchParams.set('pageToken',page);
+  const r=await fetch(u,{signal:AbortSignal.timeout(12000)});
+  if(!r.ok)throw Error('YouTube uploads API HTTP '+r.status);
+  const body=await r.json();
+  for(const x of body.items||[]){
+   const sn=x.snippet||{},id=x.contentDetails?.videoId;
+   if(sn.videoOwnerChannelId===channel&&/^[\w-]{11}$/.test(id||'')&&sn.title)out.push({id,channel,title:sn.title});
+  }
+  page=body.nextPageToken;if(!page)break;
+ }
+ return out;
+}
+// Public channel page fallback: only video renderers with a real full-match duration are evidence of publication.
+// Do not use thumbnail existence or a past scheduled time alone as proof.
+async function publicUploads(){
+ const r=await fetch('https://www.youtube.com/channel/'+channel+'/videos',{signal:AbortSignal.timeout(12000),headers:{'User-Agent':'Mozilla/5.0','Accept-Language':'en-US,en;q=0.9'}});
+ if(!r.ok)throw Error('YouTube channel page HTTP '+r.status);
+ const html=await r.text(),match=/\bytInitialData\s*=\s*(\{)/.exec(html);
+ if(!match)throw Error('No channel video metadata');
+ const start=match.index+match[0].length-1;let depth=0,quoted=false,escaped=false,end=-1;
+ for(let i=start;i<html.length;i++){const c=html[i];if(quoted){if(escaped)escaped=false;else if(c==='\\')escaped=true;else if(c==='"')quoted=false;continue}if(c==='"')quoted=true;else if(c==='{')depth++;else if(c==='}'&&--depth===0){end=i+1;break}}
+ if(end<0)throw Error('Incomplete channel video metadata');
+ const data=JSON.parse(html.slice(start,end));
+ if(data.metadata?.channelMetadataRenderer?.externalId!==channel)throw Error('Unverified channel metadata');
+ const out=[],stack=[data.contents];
+ while(stack.length){
+  const x=stack.pop();if(!x||typeof x!=='object')continue;
+  if(x.videoRenderer){
+   const v=x.videoRenderer,id=v.videoId,title=v.title?.runs?.map(y=>y.text).join('')||v.title?.simpleText||'';
+   const len=v.lengthText?.simpleText||v.lengthText?.runs?.map(y=>y.text).join('')||'';
+   const parts=len.split(':').map(Number),seconds=parts.reduce((a,b)=>a*60+b,0);
+   const badges=JSON.stringify([v.badges,v.thumbnailOverlays]);
+   if(/^[\w-]{11}$/.test(id||'')&&title&&/^\d+(?::\d{2}){1,2}$/.test(len)&&seconds>=300&&!v.upcomingEventData&&!/UPCOMING|LIVE_NOW|BADGE_STYLE_TYPE_LIVE_NOW/i.test(badges))out.push({id,channel,title});
+  }
+  for(const v of Object.values(x))if(v&&typeof v==='object')stack.push(v);
+ }
+ if(!out.length)throw Error('No verified published full-length channel videos');
+ return out;
+}
 async function main(){
  const raw=fs.readFileSync('data.json','utf8'),d=JSON.parse(raw),before=JSON.stringify(d),report=audit(d);
- let added=[],feedError=null,publicationReport=null;
+ let added=[],feedError=null,publicationReport=null,discovered=0;const errors=[],sources=[];
  try{
-  // The long-form uploads playlist excludes Shorts. Do not fall back to the general feed.
   const u='https://www.youtube.com/feeds/videos.xml?playlist_id=UULF'+channel.slice(2);
-  const response=await fetch(u,{signal:AbortSignal.timeout(20000),headers:{'User-Agent':'Simulation-Leagues-Stats/1.0'}});
+  const response=await fetch(u,{signal:AbortSignal.timeout(12000),headers:{'User-Agent':'Simulation-Leagues-Stats/1.0'}});
   if(!response.ok)throw Error('YouTube feed HTTP '+response.status);
   const xml=await response.text(),videos=parseFeed(xml);if(!xml.includes('<feed')||!videos.length)throw Error('No verified long-form feed entries');
-  added=linkVideos(d,videos);audit(d);
- }catch(e){feedError=e.message;console.warn(feedError)}
+  added.push(...linkVideos(d,videos));discovered+=videos.length;sources.push('RSS');
+ }catch(e){errors.push(e.message)}
+ try{
+  const videos=await officialUploads();
+  if(videos){
+   // Match on a copy first. Only attach new official-upload IDs if their video status is verified.
+   const candidate=clone(d),ids=linkVideos(candidate,videos),matches=Object.values(candidate.leagues).flatMap(l=>l.matches).filter(m=>ids.includes(m.id));
+   const verified=await officialPublications(matches);
+   const allowed=videos.filter(v=>verified.has(v.id));
+   added.push(...linkVideos(d,allowed));discovered+=videos.length;sources.push('Data API uploads');
+  }
+ }catch(e){errors.push(e.message)}
+ try{
+  const videos=await publicUploads();
+  added.push(...linkVideos(d,videos));discovered+=videos.length;sources.push('Public video list');
+  const byId=new Map(videos.map(v=>[v.id,v]));
+  for(const m of Object.values(d.leagues).flatMap(l=>l.matches))if(byId.has(m.videoId))applyPublication(m,'published',null);
+ }catch(e){errors.push(e.message)}
+ if(!sources.length)feedError=errors.join('; ')||'No discovery source available';
+ for(const e of errors)console.warn(e);
+ if(!process.env.YOUTUBE_API_KEY)console.warn('YOUTUBE_API_KEY not configured: official upload history and publication verification unavailable');
+ audit(d);
  publicationReport=await refreshPublication(d,added);
- if(JSON.stringify(d)!==before){
+ {
   const next=JSON.stringify(d,null,2)+'\n',html=fs.readFileSync('index.html','utf8'),pattern=/<script id="data" type="application\/json">[\s\S]*?<\/script>/;
   assert(pattern.test(html),'Missing bundled data');const updated=html.replace(pattern,()=>'<script id="data" type="application/json">\n'+next.replace(/</g,'\\u003c')+'</script>');
-  fs.writeFileSync('data.json',next);fs.writeFileSync('index.html',updated);
+  if(JSON.stringify(d)!==before)fs.writeFileSync('data.json',next);
+  if(updated!==html)fs.writeFileSync('index.html',updated);
  }
- console.log(JSON.stringify({report,added,feedError,publicationReport,changed:JSON.stringify(d)!==before}));
+ console.log(JSON.stringify({report,added,feedError,publicationReport,sources,discovered,officialApiConfigured:Boolean(process.env.YOUTUBE_API_KEY),changed:JSON.stringify(d)!==before}));
  if(feedError)process.exitCode=2;
 }
 if(process.argv.includes('--run'))await main();
