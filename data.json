@@ -6312,9 +6312,7 @@
           "status": "finished",
           "videoId": "2kWEslF0xIs",
           "videoTitle": "Çorum FK - Kocaelispor | FC 27 Süper Lig Simülasyonu | 13. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-03T19:00:00.000Z",
+          "videoPublication": "published",
           "homeGoals": 4,
           "awayGoals": 2,
           "playerStats": [
