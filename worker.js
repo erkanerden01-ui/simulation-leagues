@@ -31,7 +31,13 @@ function applyResult(data,rosters,input,recordedAt){
    return {team:e.team,scorerTeam,scorer:e.scorer,assist,type:e.type,score:homeGoals+"-"+awayGoals};
  });
  check(input.homeGoals===homeGoals&&input.awayGoals===awayGoals,"Skor ve gol olayları uyuşmuyor.");
+ let missedPenalties;
+ if(Object.hasOwn(input,"missedPenalties")){
+   check(Array.isArray(input.missedPenalties)&&input.missedPenalties.length<=100,"Geçersiz kaçan penaltı listesi.");
+   missedPenalties=input.missedPenalties.map(e=>{check(e&&[m.home,m.away].includes(e.team)&&typeof e.player==="string"&&snapshots[e.team].includes(e.player),"Penaltıyı kullanan oyuncu takım kadrosunda değil.");return {team:e.team,player:e.player,outcome:"missed",source:"match-editor"};});
+ }
  Object.assign(m,{status:"finished",homeGoals,awayGoals,playerStats:[...stats.values()],goalEvents:events,goalEventsComplete:true,goalOrderKnown:true,ownGoals,assists,unassisted:events.length-assists,rosterSnapshots:snapshots,recordedAt,recordedBy:"match-editor"});
+ if(missedPenalties!==undefined)m.missedPenalties=missedPenalties;
  const finished=l.matches.filter(x=>x.status==="finished"&&Number.isInteger(x.homeGoals)&&Number.isInteger(x.awayGoals));
  const totals=new Map();
  for(const x of finished){
@@ -74,7 +80,7 @@ export default {async fetch(req,env){
    check(env.GITHUB_TOKEN&&env.EDITOR_KEY,"Servis henüz yapılandırılmadı.",503);
    check(await equalKey(req.headers.get("Authorization")?.replace(/^Bearer /,""),env.EDITOR_KEY),"Bağlantı geçersiz veya iptal edilmiş.",401);
    const branch=await gh(env,"/git/ref/heads/"+BRANCH),head=branch.object.sha;
-   if(path==="/check")return json({ok:true,fullRoster:true});
+   if(path==="/check")return json({ok:true,fullRoster:true,missedPenalties:true});
    check(Number(req.headers.get("Content-Length")||0)<=65536,"İstek çok büyük.",413);
    const raw=await req.text();check(raw.length<=65536,"İstek çok büyük.",413);
    let input;try{input=JSON.parse(raw)}catch{throw new Problem(400,"Geçersiz kayıt.")}
