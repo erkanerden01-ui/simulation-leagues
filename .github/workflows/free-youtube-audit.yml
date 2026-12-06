@@ -1,0 +1,74 @@
+name: Free YouTube audit (read only)
+on:
+  push:
+    branches: ['audit/free-youtube-scan']
+    paths: ['.github/workflows/free-youtube-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free scanner
+        run: python -m pip install --disable-pip-version-check yt-dlp
+      - name: Scan public video list and caption sample
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, re, subprocess, tempfile, pathlib, unicodedata
+          from concurrent.futures import ThreadPoolExecutor
+          d=json.load(open('data.json', encoding='utf-8'))
+          def norm(s):
+              return re.sub(r'[^a-z0-9]+',' ',''.join(c for c in unicodedata.normalize('NFKD',s.casefold().replace('ı','i')) if not unicodedata.combining(c))).strip()
+          finished=[(k,m) for k,l in d['leagues'].items() for m in l['matches'] if m['status']=='finished']
+          missing=[(k,m) for k,m in finished if not m.get('videoId')]
+          known={m['videoId'] for k,m in finished if m.get('videoId')}
+          print('MISSING',json.dumps([m['id'] for k,m in missing]),flush=True)
+          channel='https://www.youtube.com/@simulationleagues'
+          def list_videos(tab):
+              try:
+                  p=subprocess.run(['yt-dlp','--ignore-config','--flat-playlist','--playlist-end','400','--no-warnings','--dump-single-json','--socket-timeout','15','--extractor-retries','0',channel+'/'+tab],capture_output=True,text=True,timeout=100)
+                  if p.returncode: print('LIST ERROR',tab,p.stderr[-500:],flush=True)
+                  return (json.loads(p.stdout).get('entries') or []) if p.stdout.strip() else []
+              except Exception as e:
+                  print('LIST ERROR',tab,type(e).__name__,flush=True);return []
+          videos={}
+          for tab in ['videos','streams']:
+              for v in list_videos(tab):
+                  if v and v.get('id'): videos[v['id']]=v
+          print('DISCOVERED',len(videos),flush=True)
+          for vid,v in videos.items():
+              if vid in known or v.get('live_status') in ('is_upcoming','is_live'): continue
+              t=norm(v.get('title') or '')
+              for k,m in missing:
+                  if norm(m['home']) in t and norm(m['away']) in t and re.search(r'\bhafta '+str(m['week'])+r'\b|\b'+str(m['week'])+r' hafta\b',t):
+                      print('LINK CANDIDATE',json.dumps({'match':m['id'],'videoId':vid,'title':v.get('title')},ensure_ascii=False),flush=True)
+          queues={k:[m for lk,m in finished if lk==k and m.get('videoId') and not m.get('penaltyReview')] for k in d['leagues']}
+          sample=queues.get('sl',[])[:8]+queues.get('ucl',[])[:8]
+          term=re.compile(r'\b(penalt[yi]|penalt[yi]yi|penalties|spot kick|spot kicks|twelve yards|on bir metre)\b',re.I)
+          outcome=re.compile(r'\b(miss(?:ed|es)?|saved|save|wide|post|bar|denied|kacirdi|kaciriyor|kurtardi|kurtariyor|direk|auta)\b',re.I)
+          def scan(m):
+              with tempfile.TemporaryDirectory() as td:
+                  try:
+                      p=subprocess.run(['yt-dlp','--ignore-config','--skip-download','--write-subs','--write-auto-subs','--sub-langs','en,tr','--sub-format','json3','--no-playlist','--socket-timeout','12','--extractor-retries','0','--retries','0','-o',td+'/captions','https://www.youtube.com/watch?v='+m['videoId']],capture_output=True,text=True,timeout=65)
+                      fs=list(pathlib.Path(td).glob('*.json3'))
+                      if not fs: return {'match':m['id'],'status':'unavailable','detail':p.stderr[-350:]}
+                      hits=[]
+                      for f in fs:
+                          events=json.loads(f.read_text(encoding='utf-8')).get('events',[])
+                          cues=[(int(e.get('tStartMs',0)/1000),norm(' '.join(s.get('utf8','') for s in e.get('segs',[])))) for e in events]
+                          for i,(t,s) in enumerate(cues):
+                              if term.search(s):
+                                  near=' '.join(x[1] for x in cues[i:] if x[0]<=t+45)[:2000]
+                                  if outcome.search(near): hits.append({'at':t,'language':f.name.split('.')[-2],'reason':'penalty and possible missed/save language'})
+                      return {'match':m['id'],'videoId':m['videoId'],'status':'caption-candidates','candidates':hits[:30]}
+                  except Exception as e: return {'match':m['id'],'status':'unavailable','detail':type(e).__name__}
+          with ThreadPoolExecutor(max_workers=2) as pool:
+              for result in pool.map(scan,sample):
+                  print('CAPTION RESULT',json.dumps(result,ensure_ascii=False),flush=True)
+          PY
