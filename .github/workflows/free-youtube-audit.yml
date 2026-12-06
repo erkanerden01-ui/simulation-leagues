@@ -14,8 +14,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Install free scanner
-        run: python -m pip install --disable-pip-version-check yt-dlp
+        run: |
+          python -m pip install --disable-pip-version-check 'yt-dlp[default]'
+          node --version
+          yt-dlp --version
       - name: Scan public video list and caption sample
         shell: bash
         run: |
@@ -32,16 +38,19 @@ jobs:
           channel='https://www.youtube.com/@simulationleagues'
           def list_videos(tab):
               try:
-                  p=subprocess.run(['yt-dlp','--ignore-config','--flat-playlist','--playlist-end','400','--no-warnings','--dump-single-json','--socket-timeout','15','--extractor-retries','0',channel+'/'+tab],capture_output=True,text=True,timeout=100)
+                  p=subprocess.run(['yt-dlp','--ignore-config','--js-runtimes','node','--flat-playlist','--playlist-end','400','--no-warnings','--dump-single-json','--socket-timeout','15','--extractor-retries','0',channel+'/'+tab],capture_output=True,text=True,timeout=100)
                   if p.returncode: print('LIST ERROR',tab,p.stderr[-500:],flush=True)
-                  return (json.loads(p.stdout).get('entries') or []) if p.stdout.strip() else []
+                  return ((json.loads(p.stdout) or {}).get('entries') or []) if p.stdout.strip() else []
               except Exception as e:
                   print('LIST ERROR',tab,type(e).__name__,flush=True);return []
           videos={}
           for tab in ['videos','streams']:
               for v in list_videos(tab):
                   if v and v.get('id'): videos[v['id']]=v
-          print('DISCOVERED',len(videos),flush=True)
+          print('DISCOVERED',len(videos),'KNOWN FOUND',len(known.intersection(videos)),flush=True)
+          for vid,v in videos.items():
+              if vid not in known:
+                  print('UNMATCHED VIDEO',json.dumps({'id':vid,'title':v.get('title'),'duration':v.get('duration'),'live_status':v.get('live_status')},ensure_ascii=False),flush=True)
           for vid,v in videos.items():
               if vid in known or v.get('live_status') in ('is_upcoming','is_live'): continue
               t=norm(v.get('title') or '')
@@ -49,13 +58,13 @@ jobs:
                   if norm(m['home']) in t and norm(m['away']) in t and re.search(r'\bhafta '+str(m['week'])+r'\b|\b'+str(m['week'])+r' hafta\b',t):
                       print('LINK CANDIDATE',json.dumps({'match':m['id'],'videoId':vid,'title':v.get('title')},ensure_ascii=False),flush=True)
           queues={k:[m for lk,m in finished if lk==k and m.get('videoId') and not m.get('penaltyReview')] for k in d['leagues']}
-          sample=queues.get('sl',[])[:8]+queues.get('ucl',[])[:8]
+          sample=queues.get('sl',[])[:3]+queues.get('ucl',[])[:3]+[m for k,m in finished if m.get('penaltyReview') and m.get('videoId')][:2]
           term=re.compile(r'\b(penalt[yi]|penalt[yi]yi|penalties|spot kick|spot kicks|twelve yards|on bir metre)\b',re.I)
           outcome=re.compile(r'\b(miss(?:ed|es)?|saved|save|wide|post|bar|denied|kacirdi|kaciriyor|kurtardi|kurtariyor|direk|auta)\b',re.I)
           def scan(m):
               with tempfile.TemporaryDirectory() as td:
                   try:
-                      p=subprocess.run(['yt-dlp','--ignore-config','--skip-download','--write-subs','--write-auto-subs','--sub-langs','en,tr','--sub-format','json3','--no-playlist','--socket-timeout','12','--extractor-retries','0','--retries','0','-o',td+'/captions','https://www.youtube.com/watch?v='+m['videoId']],capture_output=True,text=True,timeout=65)
+                      p=subprocess.run(['yt-dlp','--ignore-config','--js-runtimes','node','--skip-download','--write-subs','--write-auto-subs','--sub-langs','en,tr','--sub-format','json3','--no-playlist','--socket-timeout','12','--extractor-retries','0','--retries','0','-o',td+'/captions','https://www.youtube.com/watch?v='+m['videoId']],capture_output=True,text=True,timeout=65)
                       fs=list(pathlib.Path(td).glob('*.json3'))
                       if not fs: return {'match':m['id'],'status':'unavailable','detail':p.stderr[-350:]}
                       hits=[]
