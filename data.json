@@ -117,7 +117,7 @@
         }
       },
       "expectedMatches": 9,
-      "snapshotWeek": 13,
+      "snapshotWeek": 14,
       "snapshot": null,
       "matches": [
         {
@@ -6859,7 +6859,118 @@
           "week": 14,
           "home": "Başakşehir",
           "away": "Fenerbahçe",
-          "status": "scheduled"
+          "status": "finished",
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "playerStats": [
+            {
+              "team": "Fenerbahçe",
+              "player": "Kerem Aktürkoğlu",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Fenerbahçe",
+              "player": "Mason Greenwood",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Başakşehir",
+              "player": "Davie Selke",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Başakşehir",
+              "player": "Andreas Skov Olsen",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Fenerbahçe",
+              "scorerTeam": "Fenerbahçe",
+              "scorer": "Kerem Aktürkoğlu",
+              "assist": "Mason Greenwood",
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "Başakşehir",
+              "scorerTeam": "Başakşehir",
+              "scorer": "Davie Selke",
+              "assist": null,
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Başakşehir",
+              "scorerTeam": "Başakşehir",
+              "scorer": "Andreas Skov Olsen",
+              "assist": "Davie Selke",
+              "type": "Normal",
+              "score": "2-1"
+            },
+            {
+              "team": "Fenerbahçe",
+              "scorerTeam": "Fenerbahçe",
+              "scorer": "Mason Greenwood",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "2-2"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 2,
+          "unassisted": 2,
+          "rosterSnapshots": {
+            "Başakşehir": [
+              "Davie Selke",
+              "Andreas Skov Olsen",
+              "Eldor Shomurodov",
+              "Ivan Brnić",
+              "Umut Bozok",
+              "Edin Višća",
+              "Bertuğ Yıldırım",
+              "Jerome Opoku",
+              "Michał Karbownik",
+              "Bantic",
+              "Jakub Kamiński",
+              "Volkan Babacan",
+              "Muhammed Şengezer",
+              "Luca Stancic",
+              "Ege Öztürk",
+              "Deniz Dilmen",
+              "Onur Bulut",
+              "Hamza Güreler"
+            ],
+            "Fenerbahçe": [
+              "Kerem Aktürkoğlu",
+              "Mason Greenwood",
+              "Oğuz Aydın",
+              "Romelu Lukaku",
+              "İrfan Can Kahveci",
+              "Vedat Muriqi",
+              "Dorgeles Nene",
+              "Mattéo Guendouzi",
+              "Milan Skriniar",
+              "Asensio",
+              "Mert Müldür",
+              "Bartuğ Elmaz",
+              "Archie Brown",
+              "İsmail Yüksek",
+              "Mert Hakan Yandaş",
+              "Tarık Çetin",
+              "Yiğit Efe Demir",
+              "Nathan Aké"
+            ]
+          },
+          "recordedAt": "2026-12-07T12:45:00.001Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-14-5",
@@ -8187,6 +8298,13 @@
           "count": 10
         },
         {
+          "team": "Fenerbahçe",
+          "player": "Mason Greenwood",
+          "goals": 9,
+          "assists": 4,
+          "count": 9
+        },
+        {
           "team": "Beşiktaş",
           "player": "Dušan Vlahović",
           "goals": 9,
@@ -8201,10 +8319,10 @@
           "count": 8
         },
         {
-          "team": "Fenerbahçe",
-          "player": "Mason Greenwood",
+          "team": "Başakşehir",
+          "player": "Andreas Skov Olsen",
           "goals": 8,
-          "assists": 3,
+          "assists": 5,
           "count": 8
         },
         {
@@ -8222,10 +8340,10 @@
           "count": 7
         },
         {
-          "team": "Başakşehir",
-          "player": "Andreas Skov Olsen",
+          "team": "Fenerbahçe",
+          "player": "Kerem Aktürkoğlu",
           "goals": 7,
-          "assists": 5,
+          "assists": 3,
           "count": 7
         },
         {
@@ -8240,13 +8358,6 @@
           "player": "Romelu Lukaku",
           "goals": 6,
           "assists": 5,
-          "count": 6
-        },
-        {
-          "team": "Fenerbahçe",
-          "player": "Kerem Aktürkoğlu",
-          "goals": 6,
-          "assists": 3,
           "count": 6
         },
         {
@@ -8341,6 +8452,13 @@
           "count": 3
         },
         {
+          "team": "Başakşehir",
+          "player": "Davie Selke",
+          "goals": 3,
+          "assists": 4,
+          "count": 3
+        },
+        {
           "team": "Çorum FK",
           "player": "Alexandros Kyziridis",
           "goals": 3,
@@ -8408,13 +8526,6 @@
           "player": "Leandro Trossard",
           "goals": 2,
           "assists": 4,
-          "count": 2
-        },
-        {
-          "team": "Başakşehir",
-          "player": "Davie Selke",
-          "goals": 2,
-          "assists": 3,
           "count": 2
         },
         {
@@ -9036,15 +9147,15 @@
           "count": 5
         },
         {
-          "team": "Trabzonspor",
-          "player": "Ernest Muçi",
-          "goals": 7,
+          "team": "Başakşehir",
+          "player": "Andreas Skov Olsen",
+          "goals": 8,
           "assists": 5,
           "count": 5
         },
         {
-          "team": "Başakşehir",
-          "player": "Andreas Skov Olsen",
+          "team": "Trabzonspor",
+          "player": "Ernest Muçi",
           "goals": 7,
           "assists": 5,
           "count": 5
@@ -9078,6 +9189,13 @@
           "count": 4
         },
         {
+          "team": "Fenerbahçe",
+          "player": "Mason Greenwood",
+          "goals": 9,
+          "assists": 4,
+          "count": 4
+        },
+        {
           "team": "Trabzonspor",
           "player": "Mohamed Salah",
           "goals": 5,
@@ -9101,6 +9219,13 @@
         {
           "team": "Kocaelispor",
           "player": "Gonçalo Santos Sousa",
+          "goals": 3,
+          "assists": 4,
+          "count": 4
+        },
+        {
+          "team": "Başakşehir",
+          "player": "Davie Selke",
           "goals": 3,
           "assists": 4,
           "count": 4
@@ -9135,22 +9260,8 @@
         },
         {
           "team": "Fenerbahçe",
-          "player": "Mason Greenwood",
-          "goals": 8,
-          "assists": 3,
-          "count": 3
-        },
-        {
-          "team": "Fenerbahçe",
           "player": "Kerem Aktürkoğlu",
-          "goals": 6,
-          "assists": 3,
-          "count": 3
-        },
-        {
-          "team": "Başakşehir",
-          "player": "Davie Selke",
-          "goals": 2,
+          "goals": 7,
           "assists": 3,
           "count": 3
         },
@@ -9890,7 +10001,7 @@
           "count": 1
         }
       ],
-      "statsWeek": 13,
+      "statsWeek": 14,
       "statsComplete": true,
       "weeklyAssists": {
         "1": 11,
@@ -9905,7 +10016,8 @@
         "10": 23,
         "11": 36,
         "12": 37,
-        "13": 27
+        "13": 27,
+        "14": 2
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -9974,6 +10086,11 @@
           "matches": 9,
           "goals": 35,
           "assists": 27
+        },
+        "14": {
+          "matches": 1,
+          "goals": 4,
+          "assists": 2
         }
       },
       "source": {
