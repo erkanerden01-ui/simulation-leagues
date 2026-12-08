@@ -7001,12 +7001,115 @@
           "week": 14,
           "home": "Amed SK",
           "away": "Alanyaspor",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "Lr3la2aZvJw",
           "videoTitle": "Amed SK - Alanyaspor | FC 27 Süper Lig Simülasyonu | 14. Hafta",
           "videoPublication": "upcoming",
           "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-08T15:30:00.000Z"
+          "videoScheduledAt": "2026-12-08T15:30:00.000Z",
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "playerStats": [
+            {
+              "team": "Amed SK",
+              "player": "Gift Orban",
+              "goals": 3,
+              "assists": 0
+            },
+            {
+              "team": "Amed SK",
+              "player": "Samuel Ballet",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Amed SK",
+              "player": "Yira Collins Sor",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Amed SK",
+              "player": "Rayan Lutin",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Amed SK",
+              "scorerTeam": "Amed SK",
+              "scorer": "Gift Orban",
+              "assist": "Samuel Ballet",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Amed SK",
+              "scorerTeam": "Amed SK",
+              "scorer": "Gift Orban",
+              "assist": "Yira Collins Sor",
+              "type": "Normal",
+              "score": "2-0"
+            },
+            {
+              "team": "Amed SK",
+              "scorerTeam": "Amed SK",
+              "scorer": "Gift Orban",
+              "assist": "Rayan Lutin",
+              "type": "Normal",
+              "score": "3-0"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 3,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Amed SK": [
+              "Gift Orban",
+              "Samuel Ballet",
+              "Yira Collins Sor",
+              "Rayan Lutin",
+              "Dia Saba",
+              "Mehmet Yeşil",
+              "Diagne",
+              "Emmanuel Orban",
+              "Miraç Acer",
+              "David Robert Bates",
+              "Lumbardh Dellova",
+              "Cem Üstündağ",
+              "Ermal Krasniqi",
+              "Furkan Soyalp",
+              "Cengiz Umut Meraş",
+              "Gökhan Gül",
+              "Muhammed Hasan Yıldırım",
+              "Rayan Ny Alna Arnaldo Raveloson"
+            ],
+            "Alanyaspor": [
+              "Iván Cédric",
+              "Hwang Ui-jo",
+              "Florent Hadergjonaj",
+              "Ianis Hagi",
+              "Ruan Pereira Duarte",
+              "Ben Ali",
+              "Makouta",
+              "Baran Ali Gezek",
+              "Paulo Victor",
+              "Mert Furkan Bayram",
+              "Mahmut Can Kara",
+              "Fatih Aksoy",
+              "Fidan Aliti",
+              "Nuno Lima",
+              "Bedirhan Özyurt",
+              "Bilal Demirağ",
+              "Yusuf Özdemir",
+              "Şahin Dik"
+            ]
+          },
+          "recordedAt": "2026-12-08T21:18:50.055Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-14-4",
@@ -8503,6 +8606,13 @@
           "count": 8
         },
         {
+          "team": "Amed SK",
+          "player": "Gift Orban",
+          "goals": 8,
+          "assists": 2,
+          "count": 8
+        },
+        {
           "team": "Galatasaray",
           "player": "Rafael Leão",
           "goals": 8,
@@ -8556,13 +8666,6 @@
           "player": "Mohamed Salah",
           "goals": 5,
           "assists": 4,
-          "count": 5
-        },
-        {
-          "team": "Amed SK",
-          "player": "Gift Orban",
-          "goals": 5,
-          "assists": 2,
           "count": 5
         },
         {
@@ -8888,6 +8991,13 @@
           "count": 1
         },
         {
+          "team": "Amed SK",
+          "player": "Yira Collins Sor",
+          "goals": 1,
+          "assists": 4,
+          "count": 1
+        },
+        {
           "team": "Eyüpspor",
           "player": "Abdelhamid Sabiri",
           "goals": 1,
@@ -8918,13 +9028,6 @@
         {
           "team": "Beşiktaş",
           "player": "Oh Hyeon Gyu",
-          "goals": 1,
-          "assists": 3,
-          "count": 1
-        },
-        {
-          "team": "Amed SK",
-          "player": "Yira Collins Sor",
           "goals": 1,
           "assists": 3,
           "count": 1
@@ -8995,6 +9098,13 @@
         {
           "team": "Çorum FK",
           "player": "Mame Thiam",
+          "goals": 1,
+          "assists": 2,
+          "count": 1
+        },
+        {
+          "team": "Amed SK",
+          "player": "Samuel Ballet",
           "goals": 1,
           "assists": 2,
           "count": 1
@@ -9079,13 +9189,6 @@
         {
           "team": "Alanyaspor",
           "player": "Ruan Pereira Duarte",
-          "goals": 1,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Amed SK",
-          "player": "Samuel Ballet",
           "goals": 1,
           "assists": 1,
           "count": 1
@@ -9436,6 +9539,13 @@
           "count": 4
         },
         {
+          "team": "Amed SK",
+          "player": "Yira Collins Sor",
+          "goals": 1,
+          "assists": 4,
+          "count": 4
+        },
+        {
           "team": "Fenerbahçe",
           "player": "Kerem Aktürkoğlu",
           "goals": 7,
@@ -9480,13 +9590,6 @@
         {
           "team": "Beşiktaş",
           "player": "Oh Hyeon Gyu",
-          "goals": 1,
-          "assists": 3,
-          "count": 3
-        },
-        {
-          "team": "Amed SK",
-          "player": "Yira Collins Sor",
           "goals": 1,
           "assists": 3,
           "count": 3
@@ -9543,7 +9646,7 @@
         {
           "team": "Amed SK",
           "player": "Gift Orban",
-          "goals": 5,
+          "goals": 8,
           "assists": 2,
           "count": 2
         },
@@ -9655,6 +9758,13 @@
         {
           "team": "Çorum FK",
           "player": "Mame Thiam",
+          "goals": 1,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Amed SK",
+          "player": "Samuel Ballet",
           "goals": 1,
           "assists": 2,
           "count": 2
@@ -9893,13 +10003,6 @@
         {
           "team": "Alanyaspor",
           "player": "Ruan Pereira Duarte",
-          "goals": 1,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Amed SK",
-          "player": "Samuel Ballet",
           "goals": 1,
           "assists": 1,
           "count": 1
@@ -10176,6 +10279,13 @@
           "goals": 0,
           "assists": 1,
           "count": 1
+        },
+        {
+          "team": "Amed SK",
+          "player": "Rayan Lutin",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
         }
       ],
       "statsWeek": 14,
@@ -10194,7 +10304,7 @@
         "11": 36,
         "12": 37,
         "13": 27,
-        "14": 5
+        "14": 8
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -10265,9 +10375,9 @@
           "assists": 27
         },
         "14": {
-          "matches": 2,
-          "goals": 10,
-          "assists": 5
+          "matches": 3,
+          "goals": 13,
+          "assists": 8
         }
       },
       "source": {
