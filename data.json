@@ -7004,8 +7004,7 @@
           "status": "finished",
           "videoId": "Lr3la2aZvJw",
           "videoTitle": "Amed SK - Alanyaspor | FC 27 Süper Lig Simülasyonu | 14. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
+          "videoPublication": "unknown",
           "videoScheduledAt": "2026-12-08T15:30:00.000Z",
           "homeGoals": 3,
           "awayGoals": 0,
@@ -7258,8 +7257,7 @@
           "status": "scheduled",
           "videoId": "yUWFsd906c4",
           "videoTitle": "Trabzonspor - Çorum FK | FC 27 Süper Lig Simülasyonu | 14. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
+          "videoPublication": "unknown",
           "videoScheduledAt": "2026-12-08T18:45:00.000Z"
         },
         {
