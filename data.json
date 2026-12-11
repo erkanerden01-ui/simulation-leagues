@@ -7236,11 +7236,160 @@
           "week": 14,
           "home": "Beşiktaş",
           "away": "Samsunspor",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "zarPM9c0rzw",
           "videoTitle": "Beşiktaş - Samsunspor | FC 27 Süper Lig Simülasyonu | 14. Hafta",
           "videoPublication": "unknown",
-          "videoScheduledAt": "2026-12-07T19:30:00.000Z"
+          "videoScheduledAt": "2026-12-07T19:30:00.000Z",
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "playerStats": [
+            {
+              "team": "Beşiktaş",
+              "player": "Salih Özcan",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Orkun Kökçü",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Samsunspor",
+              "player": "Tanguy Coulibaly",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Samsunspor",
+              "player": "Mohamed Bayo",
+              "goals": 0,
+              "assists": 2
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Dušan Vlahović",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Václav Černý",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Leandro Trossard",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Fabio Miretti",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Samsunspor",
+              "player": "Emre Kılınç",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Salih Özcan",
+              "assist": "Orkun Kökçü",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Samsunspor",
+              "scorerTeam": "Samsunspor",
+              "scorer": "Tanguy Coulibaly",
+              "assist": "Mohamed Bayo",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Dušan Vlahović",
+              "assist": "Václav Černý",
+              "type": "Normal",
+              "score": "2-1"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Leandro Trossard",
+              "assist": "Fabio Miretti",
+              "type": "Normal",
+              "score": "3-1"
+            },
+            {
+              "team": "Samsunspor",
+              "scorerTeam": "Samsunspor",
+              "scorer": "Emre Kılınç",
+              "assist": "Mohamed Bayo",
+              "type": "Normal",
+              "score": "3-2"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 5,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Beşiktaş": [
+              "Salih Özcan",
+              "Orkun Kökçü",
+              "Dušan Vlahović",
+              "Václav Černý",
+              "Leandro Trossard",
+              "Fabio Miretti",
+              "Oh Hyeon Gyu",
+              "Ernest Poku",
+              "Emirhan Topçu",
+              "Rashica",
+              "J. Olaitan",
+              "Wilfred Ndidi",
+              "Emir Yaşar",
+              "Doğan Alemdar",
+              "Alexander Nübel",
+              "Amir Murillo",
+              "Rıdvan Yılmaz",
+              "Yasin Özcan"
+            ],
+            "Samsunspor": [
+              "Tanguy Coulibaly",
+              "Mohamed Bayo",
+              "Emre Kılınç",
+              "Afonso Sousa",
+              "Celil Yüksel",
+              "Josafat Mendes",
+              "Yalçın Kayan",
+              "Bedirhan Çetin",
+              "Bilal Bayazıt",
+              "Efe Yiğit Üstün",
+              "Elayis Tavşan",
+              "Elliot Watt",
+              "Enes Alkar",
+              "Fatih Kaya",
+              "Gabriele Guarino",
+              "Haluk Mustafa Tan",
+              "Igor Drapinski",
+              "Jaurès Assoumou"
+            ]
+          },
+          "recordedAt": "2026-12-11T10:31:10.307Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-14-6",
@@ -8736,6 +8885,13 @@
           "count": 10
         },
         {
+          "team": "Beşiktaş",
+          "player": "Dušan Vlahović",
+          "goals": 10,
+          "assists": 2,
+          "count": 10
+        },
+        {
           "team": "Çaykur Rizespor",
           "player": "Ali Sowe",
           "goals": 10,
@@ -8747,13 +8903,6 @@
           "player": "Mason Greenwood",
           "goals": 9,
           "assists": 4,
-          "count": 9
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Dušan Vlahović",
-          "goals": 9,
-          "assists": 2,
           "count": 9
         },
         {
@@ -8855,6 +9004,13 @@
           "count": 5
         },
         {
+          "team": "Samsunspor",
+          "player": "Mohamed Bayo",
+          "goals": 4,
+          "assists": 3,
+          "count": 4
+        },
+        {
           "team": "Eyüpspor",
           "player": "Bilal Boutobba",
           "goals": 4,
@@ -8866,13 +9022,6 @@
           "player": "Alexandros Kyziridis",
           "goals": 4,
           "assists": 2,
-          "count": 4
-        },
-        {
-          "team": "Samsunspor",
-          "player": "Mohamed Bayo",
-          "goals": 4,
-          "assists": 1,
           "count": 4
         },
         {
@@ -8925,6 +9074,13 @@
           "count": 3
         },
         {
+          "team": "Beşiktaş",
+          "player": "Leandro Trossard",
+          "goals": 3,
+          "assists": 4,
+          "count": 3
+        },
+        {
           "team": "Galatasaray",
           "player": "Leroy Sané",
           "goals": 3,
@@ -8967,15 +9123,15 @@
           "count": 3
         },
         {
-          "team": "Kocaelispor",
-          "player": "Daniel Agyei",
-          "goals": 2,
-          "assists": 4,
-          "count": 2
+          "team": "Samsunspor",
+          "player": "Emre Kılınç",
+          "goals": 3,
+          "assists": 0,
+          "count": 3
         },
         {
-          "team": "Beşiktaş",
-          "player": "Leandro Trossard",
+          "team": "Kocaelispor",
+          "player": "Daniel Agyei",
           "goals": 2,
           "assists": 4,
           "count": 2
@@ -9002,6 +9158,13 @@
           "count": 2
         },
         {
+          "team": "Beşiktaş",
+          "player": "Václav Černý",
+          "goals": 2,
+          "assists": 3,
+          "count": 2
+        },
+        {
           "team": "Gaziantep FK",
           "player": "Alexandru Maxim",
           "goals": 2,
@@ -9018,13 +9181,6 @@
         {
           "team": "Fenerbahçe",
           "player": "Vedat Muriqi",
-          "goals": 2,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Václav Černý",
           "goals": 2,
           "assists": 2,
           "count": 2
@@ -9079,6 +9235,13 @@
           "count": 2
         },
         {
+          "team": "Samsunspor",
+          "player": "Tanguy Coulibaly",
+          "goals": 2,
+          "assists": 1,
+          "count": 2
+        },
+        {
           "team": "Göztepe",
           "player": "Armstrong",
           "goals": 2,
@@ -9095,13 +9258,6 @@
         {
           "team": "Fenerbahçe",
           "player": "Dorgeles Nene",
-          "goals": 2,
-          "assists": 0,
-          "count": 2
-        },
-        {
-          "team": "Samsunspor",
-          "player": "Emre Kılınç",
           "goals": 2,
           "assists": 0,
           "count": 2
@@ -9144,6 +9300,13 @@
         {
           "team": "Fenerbahçe",
           "player": "Milan Skriniar",
+          "goals": 2,
+          "assists": 0,
+          "count": 2
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Salih Özcan",
           "goals": 2,
           "assists": 0,
           "count": 2
@@ -9282,6 +9445,13 @@
           "count": 1
         },
         {
+          "team": "Beşiktaş",
+          "player": "Orkun Kökçü",
+          "goals": 1,
+          "assists": 2,
+          "count": 1
+        },
+        {
           "team": "Kasımpaşa",
           "player": "Ali Yavuz Kol",
           "goals": 1,
@@ -9352,13 +9522,6 @@
           "count": 1
         },
         {
-          "team": "Beşiktaş",
-          "player": "Orkun Kökçü",
-          "goals": 1,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Alanyaspor",
           "player": "Ruan Pereira Duarte",
           "goals": 1,
@@ -9368,13 +9531,6 @@
         {
           "team": "Gaziantep FK",
           "player": "V. Gidado",
-          "goals": 1,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Samsunspor",
-          "player": "Tanguy Coulibaly",
           "goals": 1,
           "assists": 1,
           "count": 1
@@ -9522,13 +9678,6 @@
         {
           "team": "Gaziantep FK",
           "player": "Kacper Kozlowski",
-          "goals": 1,
-          "assists": 0,
-          "count": 1
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Salih Özcan",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -9690,15 +9839,15 @@
           "count": 4
         },
         {
-          "team": "Kocaelispor",
-          "player": "Daniel Agyei",
-          "goals": 2,
+          "team": "Beşiktaş",
+          "player": "Leandro Trossard",
+          "goals": 3,
           "assists": 4,
           "count": 4
         },
         {
-          "team": "Beşiktaş",
-          "player": "Leandro Trossard",
+          "team": "Kocaelispor",
+          "player": "Daniel Agyei",
           "goals": 2,
           "assists": 4,
           "count": 4
@@ -9739,8 +9888,22 @@
           "count": 3
         },
         {
+          "team": "Samsunspor",
+          "player": "Mohamed Bayo",
+          "goals": 4,
+          "assists": 3,
+          "count": 3
+        },
+        {
           "team": "Çorum FK",
           "player": "Cengiz Ünder",
+          "goals": 2,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Václav Černý",
           "goals": 2,
           "assists": 3,
           "count": 3
@@ -9818,7 +9981,7 @@
         {
           "team": "Beşiktaş",
           "player": "Dušan Vlahović",
-          "goals": 9,
+          "goals": 10,
           "assists": 2,
           "count": 2
         },
@@ -9874,13 +10037,6 @@
         {
           "team": "Fenerbahçe",
           "player": "Vedat Muriqi",
-          "goals": 2,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Václav Černý",
           "goals": 2,
           "assists": 2,
           "count": 2
@@ -9951,6 +10107,13 @@
         {
           "team": "Amed SK",
           "player": "Samuel Ballet",
+          "goals": 1,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Orkun Kökçü",
           "goals": 1,
           "assists": 2,
           "count": 2
@@ -10040,13 +10203,6 @@
           "count": 1
         },
         {
-          "team": "Samsunspor",
-          "player": "Mohamed Bayo",
-          "goals": 4,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Göztepe",
           "player": "Janderson",
           "goals": 4,
@@ -10112,6 +10268,13 @@
         {
           "team": "Başakşehir",
           "player": "Edin Višća",
+          "goals": 2,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Samsunspor",
+          "player": "Tanguy Coulibaly",
           "goals": 2,
           "assists": 1,
           "count": 1
@@ -10187,13 +10350,6 @@
           "count": 1
         },
         {
-          "team": "Beşiktaş",
-          "player": "Orkun Kökçü",
-          "goals": 1,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Alanyaspor",
           "player": "Ruan Pereira Duarte",
           "goals": 1,
@@ -10203,13 +10359,6 @@
         {
           "team": "Gaziantep FK",
           "player": "V. Gidado",
-          "goals": 1,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Samsunspor",
-          "player": "Tanguy Coulibaly",
           "goals": 1,
           "assists": 1,
           "count": 1
@@ -10472,6 +10621,13 @@
           "goals": 0,
           "assists": 1,
           "count": 1
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Fabio Miretti",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
         }
       ],
       "statsWeek": 14,
@@ -10490,7 +10646,7 @@
         "11": 36,
         "12": 37,
         "13": 27,
-        "14": 12
+        "14": 17
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -10561,9 +10717,9 @@
           "assists": 27
         },
         "14": {
-          "matches": 4,
-          "goals": 20,
-          "assists": 12
+          "matches": 5,
+          "goals": 25,
+          "assists": 17
         }
       },
       "source": {
