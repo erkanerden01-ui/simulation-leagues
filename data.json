@@ -7595,11 +7595,114 @@
           "week": 14,
           "home": "Kasımpaşa",
           "away": "Göztepe",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "6low5uEend8",
           "videoTitle": "Kasımpaşa - Göztepe | FC 27 Süper Lig Simülasyonu | 14. Hafta",
           "videoPublication": "unknown",
-          "videoScheduledAt": "2026-12-11T08:00:00.000Z"
+          "videoScheduledAt": "2026-12-11T08:00:00.000Z",
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "playerStats": [
+            {
+              "team": "Kasımpaşa",
+              "player": "Adrian Benedyczak",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Kasımpaşa",
+              "player": "Haris Hajradinović",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Göztepe",
+              "player": "Arda Okan Kurtulan",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Göztepe",
+              "player": "Rhaldney",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Kasımpaşa",
+              "scorerTeam": "Kasımpaşa",
+              "scorer": "Adrian Benedyczak",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "1-0"
+            },
+            {
+              "team": "Kasımpaşa",
+              "scorerTeam": "Kasımpaşa",
+              "scorer": "Adrian Benedyczak",
+              "assist": "Haris Hajradinović",
+              "type": "Normal",
+              "score": "2-0"
+            },
+            {
+              "team": "Göztepe",
+              "scorerTeam": "Göztepe",
+              "scorer": "Arda Okan Kurtulan",
+              "assist": "Rhaldney",
+              "type": "Normal",
+              "score": "2-1"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 2,
+          "unassisted": 1,
+          "rosterSnapshots": {
+            "Kasımpaşa": [
+              "Adrian Benedyczak",
+              "Haris Hajradinović",
+              "Jesurun Rak-Sakyi",
+              "Ali Yavuz Kol",
+              "Güven Yalçın",
+              "Rafferty",
+              "Andreas Gianniotis",
+              "Claudio Winck",
+              "Adam Arous",
+              "Jakob Jessen",
+              "Atakan Müjde",
+              "Thiemoko Diarra",
+              "Mortadha Ben Ouanes",
+              "Kevin Mouanga",
+              "Andri Baldursson",
+              "Ömer Bayram",
+              "Kamil Ahmet Çörekçi",
+              "Sinan Alkaş"
+            ],
+            "Göztepe": [
+              "Arda Okan Kurtulan",
+              "Rhaldney",
+              "Juan",
+              "Janderson",
+              "Alexis Antunes",
+              "André Henrique",
+              "Faustino Anjorin",
+              "Armstrong",
+              "Efkan Bekiroğlu",
+              "Richard Akonnor",
+              "Miroshi",
+              "Arda Özçimen",
+              "Luka Gugeshashvili",
+              "Mehmet Şamil Öztürk",
+              "Nevzat Üzel",
+              "Taha Altıkardeş",
+              "Ege Yıldırım",
+              "Ogün Bayrak"
+            ]
+          },
+          "recordedAt": "2026-12-11T16:26:55.733Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-15-1",
@@ -8864,17 +8967,17 @@
       ],
       "goals": [
         {
+          "team": "Kasımpaşa",
+          "player": "Adrian Benedyczak",
+          "goals": 13,
+          "assists": 2,
+          "count": 13
+        },
+        {
           "team": "Galatasaray",
           "player": "Victor Osimhen",
           "goals": 11,
           "assists": 4,
-          "count": 11
-        },
-        {
-          "team": "Kasımpaşa",
-          "player": "Adrian Benedyczak",
-          "goals": 11,
-          "assists": 2,
           "count": 11
         },
         {
@@ -9165,6 +9268,13 @@
           "count": 2
         },
         {
+          "team": "Göztepe",
+          "player": "Arda Okan Kurtulan",
+          "goals": 2,
+          "assists": 3,
+          "count": 2
+        },
+        {
           "team": "Gaziantep FK",
           "player": "Alexandru Maxim",
           "goals": 2,
@@ -9335,13 +9445,6 @@
         {
           "team": "Eyüpspor",
           "player": "Abdelhamid Sabiri",
-          "goals": 1,
-          "assists": 3,
-          "count": 1
-        },
-        {
-          "team": "Göztepe",
-          "player": "Arda Okan Kurtulan",
           "goals": 1,
           "assists": 3,
           "count": 1
@@ -9881,6 +9984,13 @@
           "count": 4
         },
         {
+          "team": "Kasımpaşa",
+          "player": "Haris Hajradinović",
+          "goals": 0,
+          "assists": 4,
+          "count": 4
+        },
+        {
           "team": "Fenerbahçe",
           "player": "Kerem Aktürkoğlu",
           "goals": 7,
@@ -9909,15 +10019,15 @@
           "count": 3
         },
         {
-          "team": "Eyüpspor",
-          "player": "Abdelhamid Sabiri",
-          "goals": 1,
+          "team": "Göztepe",
+          "player": "Arda Okan Kurtulan",
+          "goals": 2,
           "assists": 3,
           "count": 3
         },
         {
-          "team": "Göztepe",
-          "player": "Arda Okan Kurtulan",
+          "team": "Eyüpspor",
+          "player": "Abdelhamid Sabiri",
           "goals": 1,
           "assists": 3,
           "count": 3
@@ -9966,15 +10076,8 @@
         },
         {
           "team": "Kasımpaşa",
-          "player": "Haris Hajradinović",
-          "goals": 0,
-          "assists": 3,
-          "count": 3
-        },
-        {
-          "team": "Kasımpaşa",
           "player": "Adrian Benedyczak",
-          "goals": 11,
+          "goals": 13,
           "assists": 2,
           "count": 2
         },
@@ -10177,6 +10280,13 @@
         {
           "team": "Trabzonspor",
           "player": "Fabinho Tavares",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Göztepe",
+          "player": "Rhaldney",
           "goals": 0,
           "assists": 2,
           "count": 2
@@ -10560,13 +10670,6 @@
           "count": 1
         },
         {
-          "team": "Göztepe",
-          "player": "Rhaldney",
-          "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Erzurum FK",
           "player": "S. Akgün",
           "goals": 0,
@@ -10646,7 +10749,7 @@
         "11": 36,
         "12": 37,
         "13": 27,
-        "14": 17
+        "14": 19
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -10717,9 +10820,9 @@
           "assists": 27
         },
         "14": {
-          "matches": 5,
-          "goals": 25,
-          "assists": 17
+          "matches": 6,
+          "goals": 28,
+          "assists": 19
         }
       },
       "source": {
