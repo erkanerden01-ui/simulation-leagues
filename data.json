@@ -7259,11 +7259,176 @@
           "week": 14,
           "home": "Trabzonspor",
           "away": "Çorum FK",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "yUWFsd906c4",
           "videoTitle": "Trabzonspor - Çorum FK | FC 27 Süper Lig Simülasyonu | 14. Hafta",
           "videoPublication": "unknown",
-          "videoScheduledAt": "2026-12-08T18:45:00.000Z"
+          "videoScheduledAt": "2026-12-08T18:45:00.000Z",
+          "homeGoals": 5,
+          "awayGoals": 2,
+          "playerStats": [
+            {
+              "team": "Trabzonspor",
+              "player": "Ali Habeşoğlu",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Ernest Muçi",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Çorum FK",
+              "player": "Youssoufa Moukoko",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Çorum FK",
+              "player": "Jesús Andrés Ramírez",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Mohamed Salah",
+              "goals": 2,
+              "assists": 1
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Paul Onuachu",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Çorum FK",
+              "player": "Alexandros Kyziridis",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Ruslan Malinovskyi",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Fabinho Tavares",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Ali Habeşoğlu",
+              "assist": "Ernest Muçi",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Çorum FK",
+              "scorerTeam": "Çorum FK",
+              "scorer": "Youssoufa Moukoko",
+              "assist": "Jesús Andrés Ramírez",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Mohamed Salah",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "2-1"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Mohamed Salah",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "3-1"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Paul Onuachu",
+              "assist": "Mohamed Salah",
+              "type": "Normal",
+              "score": "4-1"
+            },
+            {
+              "team": "Çorum FK",
+              "scorerTeam": "Çorum FK",
+              "scorer": "Alexandros Kyziridis",
+              "assist": null,
+              "type": "Normal",
+              "score": "4-2"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Ruslan Malinovskyi",
+              "assist": "Fabinho Tavares",
+              "type": "Normal",
+              "score": "5-2"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 4,
+          "unassisted": 3,
+          "rosterSnapshots": {
+            "Trabzonspor": [
+              "Ali Habeşoğlu",
+              "Ernest Muçi",
+              "Mohamed Salah",
+              "Paul Onuachu",
+              "Ruslan Malinovskyi",
+              "Fabinho Tavares",
+              "Franculino",
+              "Noah Saviolo",
+              "Aral Şimşir",
+              "C. Nwaiwu",
+              "Metehan Mimaroğlu",
+              "Mustafa Eskihellaç",
+              "Ozan Tufan",
+              "Ahmet Doğan Yıldırım",
+              "Andre Onana",
+              "Onuralp Çevikkan",
+              "Erol Can Çolak",
+              "Samet Akaydin"
+            ],
+            "Çorum FK": [
+              "Youssoufa Moukoko",
+              "Jesús Andrés Ramírez",
+              "Alexandros Kyziridis",
+              "Cengiz Ünder",
+              "Ermin Mahmiç",
+              "Mame Thiam",
+              "Mohamed Diomande",
+              "E. Gürlük",
+              "Borza",
+              "Berat Özdemir",
+              "Marcos Felipe",
+              "Erhan Erentürk",
+              "Arif Şimşir",
+              "Çağlar Söyüncü",
+              "Serdar Saatçı",
+              "Alexandre Penetra",
+              "Hrvoje Smolcic",
+              "Arda Hilmi Şengül"
+            ]
+          },
+          "recordedAt": "2026-12-11T10:25:25.023Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-14-8",
@@ -8567,7 +8732,7 @@
           "team": "Çorum FK",
           "player": "Jesús Andrés Ramírez",
           "goals": 10,
-          "assists": 5,
+          "assists": 6,
           "count": 10
         },
         {
@@ -8630,6 +8795,20 @@
           "team": "Trabzonspor",
           "player": "Ernest Muçi",
           "goals": 7,
+          "assists": 6,
+          "count": 7
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Paul Onuachu",
+          "goals": 7,
+          "assists": 6,
+          "count": 7
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Mohamed Salah",
+          "goals": 7,
           "assists": 5,
           "count": 7
         },
@@ -8639,13 +8818,6 @@
           "goals": 7,
           "assists": 3,
           "count": 7
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Paul Onuachu",
-          "goals": 6,
-          "assists": 6,
-          "count": 6
         },
         {
           "team": "Fenerbahçe",
@@ -8669,13 +8841,6 @@
           "count": 5
         },
         {
-          "team": "Trabzonspor",
-          "player": "Mohamed Salah",
-          "goals": 5,
-          "assists": 4,
-          "count": 5
-        },
-        {
           "team": "Konyaspor",
           "player": "Jackson Muleka",
           "goals": 5,
@@ -8692,6 +8857,13 @@
         {
           "team": "Eyüpspor",
           "player": "Bilal Boutobba",
+          "goals": 4,
+          "assists": 2,
+          "count": 4
+        },
+        {
+          "team": "Çorum FK",
+          "player": "Alexandros Kyziridis",
           "goals": 4,
           "assists": 2,
           "count": 4
@@ -8753,13 +8925,6 @@
           "count": 3
         },
         {
-          "team": "Çorum FK",
-          "player": "Alexandros Kyziridis",
-          "goals": 3,
-          "assists": 2,
-          "count": 3
-        },
-        {
           "team": "Galatasaray",
           "player": "Leroy Sané",
           "goals": 3,
@@ -8790,6 +8955,13 @@
         {
           "team": "Gaziantep FK",
           "player": "Trivante Vincent Stewart",
+          "goals": 3,
+          "assists": 0,
+          "count": 3
+        },
+        {
+          "team": "Çorum FK",
+          "player": "Youssoufa Moukoko",
           "goals": 3,
           "assists": 0,
           "count": 3
@@ -8951,13 +9123,6 @@
         {
           "team": "Fenerbahçe",
           "player": "Mattéo Guendouzi",
-          "goals": 2,
-          "assists": 0,
-          "count": 2
-        },
-        {
-          "team": "Çorum FK",
-          "player": "Youssoufa Moukoko",
           "goals": 2,
           "assists": 0,
           "count": 2
@@ -9381,6 +9546,20 @@
           "goals": 1,
           "assists": 0,
           "count": 1
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Ali Habeşoğlu",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Ruslan Malinovskyi",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
         }
       ],
       "assists": [
@@ -9406,18 +9585,25 @@
           "count": 7
         },
         {
-          "team": "Trabzonspor",
-          "player": "Paul Onuachu",
-          "goals": 6,
+          "team": "Çorum FK",
+          "player": "Jesús Andrés Ramírez",
+          "goals": 10,
           "assists": 6,
           "count": 6
         },
         {
-          "team": "Çorum FK",
-          "player": "Jesús Andrés Ramírez",
-          "goals": 10,
-          "assists": 5,
-          "count": 5
+          "team": "Trabzonspor",
+          "player": "Paul Onuachu",
+          "goals": 7,
+          "assists": 6,
+          "count": 6
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Ernest Muçi",
+          "goals": 7,
+          "assists": 6,
+          "count": 6
         },
         {
           "team": "Başakşehir",
@@ -9435,7 +9621,7 @@
         },
         {
           "team": "Trabzonspor",
-          "player": "Ernest Muçi",
+          "player": "Mohamed Salah",
           "goals": 7,
           "assists": 5,
           "count": 5
@@ -9472,13 +9658,6 @@
           "team": "Fenerbahçe",
           "player": "Mason Greenwood",
           "goals": 9,
-          "assists": 4,
-          "count": 4
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Mohamed Salah",
-          "goals": 5,
           "assists": 4,
           "count": 4
         },
@@ -9667,7 +9846,7 @@
         {
           "team": "Çorum FK",
           "player": "Alexandros Kyziridis",
-          "goals": 3,
+          "goals": 4,
           "assists": 2,
           "count": 2
         },
@@ -9828,6 +10007,13 @@
         {
           "team": "Galatasaray",
           "player": "İlkay Gündoğan",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Fabinho Tavares",
           "goals": 0,
           "assists": 2,
           "count": 2
@@ -10274,13 +10460,6 @@
           "count": 1
         },
         {
-          "team": "Trabzonspor",
-          "player": "Fabinho Tavares",
-          "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Galatasaray",
           "player": "Mario Lemina",
           "goals": 0,
@@ -10311,7 +10490,7 @@
         "11": 36,
         "12": 37,
         "13": 27,
-        "14": 8
+        "14": 12
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -10382,9 +10561,9 @@
           "assists": 27
         },
         "14": {
-          "matches": 3,
-          "goals": 13,
-          "assists": 8
+          "matches": 4,
+          "goals": 20,
+          "assists": 12
         }
       },
       "source": {
