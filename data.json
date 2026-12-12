@@ -19052,10 +19052,149 @@
           "week": 6,
           "home": "Arsenal",
           "away": "Real Madrid",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "uutNOsQi6rk",
           "videoTitle": "Arsenal - Real Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
-          "videoPublication": "unknown"
+          "videoPublication": "unknown",
+          "homeGoals": 5,
+          "awayGoals": 1,
+          "playerStats": [
+            {
+              "team": "Real Madrid",
+              "player": "Kylian Mbappé",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Real Madrid",
+              "player": "Arda Güler",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Arsenal",
+              "player": "Martin Ødegaard",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Arsenal",
+              "player": "Noni Madueke",
+              "goals": 0,
+              "assists": 2
+            },
+            {
+              "team": "Arsenal",
+              "player": "Viktor Gyökeres",
+              "goals": 2,
+              "assists": 2
+            },
+            {
+              "team": "Arsenal",
+              "player": "Christos Tzolis",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Real Madrid",
+              "scorerTeam": "Real Madrid",
+              "scorer": "Kylian Mbappé",
+              "assist": "Arda Güler",
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "Arsenal",
+              "scorerTeam": "Arsenal",
+              "scorer": "Martin Ødegaard",
+              "assist": "Noni Madueke",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Arsenal",
+              "scorerTeam": "Arsenal",
+              "scorer": "Viktor Gyökeres",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "2-1"
+            },
+            {
+              "team": "Arsenal",
+              "scorerTeam": "Arsenal",
+              "scorer": "Viktor Gyökeres",
+              "assist": "Noni Madueke",
+              "type": "Normal",
+              "score": "3-1"
+            },
+            {
+              "team": "Arsenal",
+              "scorerTeam": "Arsenal",
+              "scorer": "Christos Tzolis",
+              "assist": "Viktor Gyökeres",
+              "type": "Normal",
+              "score": "4-1"
+            },
+            {
+              "team": "Arsenal",
+              "scorerTeam": "Arsenal",
+              "scorer": "Martin Ødegaard",
+              "assist": "Viktor Gyökeres",
+              "type": "Normal",
+              "score": "5-1"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 5,
+          "unassisted": 1,
+          "rosterSnapshots": {
+            "Arsenal": [
+              "Martin Ødegaard",
+              "Noni Madueke",
+              "Viktor Gyökeres",
+              "Christos Tzolis",
+              "Gabriel Magalhães",
+              "Bukayo Saka",
+              "Declan Rice",
+              "Eberechi Eze",
+              "Myles Lewis-Skelly",
+              "David Raya",
+              "Kepa Arrizabalaga",
+              "Illan Meslier",
+              "William Saliba",
+              "Cristhian Mosquera",
+              "Ben White",
+              "Piero Hincapié",
+              "Jurriën Timber",
+              "Ezri Konsa"
+            ],
+            "Real Madrid": [
+              "Kylian Mbappé",
+              "Arda Güler",
+              "Jude Bellingham",
+              "Vinícius Júnior",
+              "Yan Diomande",
+              "Eduardo Camavinga",
+              "Aurélien Tchouaméni",
+              "Bernardo Silva",
+              "Thibaut Courtois",
+              "Andriy Lunin",
+              "Asencio",
+              "Éder Militão",
+              "Huijsen",
+              "Trent",
+              "Konaté",
+              "Cucurella",
+              "Á. Carreras",
+              "Rüdiger"
+            ]
+          },
+          "recordedAt": "2026-12-12T20:43:17.011Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "ucl-6-13",
@@ -19561,6 +19700,13 @@
           "count": 6
         },
         {
+          "team": "Arsenal",
+          "player": "Viktor Gyökeres",
+          "goals": 6,
+          "assists": 2,
+          "count": 6
+        },
+        {
           "team": "Como",
           "player": "Anastasios Douvikas",
           "goals": 5,
@@ -19591,6 +19737,13 @@
         {
           "team": "PSG",
           "player": "Ferran Torres",
+          "goals": 5,
+          "assists": 2,
+          "count": 5
+        },
+        {
+          "team": "Real Madrid",
+          "player": "Kylian Mbappé",
           "goals": 5,
           "assists": 2,
           "count": 5
@@ -19652,13 +19805,6 @@
           "count": 4
         },
         {
-          "team": "Real Madrid",
-          "player": "Kylian Mbappé",
-          "goals": 4,
-          "assists": 2,
-          "count": 4
-        },
-        {
           "team": "Inter",
           "player": "Marcus Thuram",
           "goals": 4,
@@ -19691,13 +19837,6 @@
           "player": "Victor Osimhen",
           "goals": 4,
           "assists": 1,
-          "count": 4
-        },
-        {
-          "team": "Arsenal",
-          "player": "Viktor Gyökeres",
-          "goals": 4,
-          "assists": 0,
           "count": 4
         },
         {
@@ -19946,6 +20085,13 @@
           "count": 2
         },
         {
+          "team": "Arsenal",
+          "player": "Martin Ødegaard",
+          "goals": 2,
+          "assists": 1,
+          "count": 2
+        },
+        {
           "team": "Manchester United",
           "player": "Matheus Cunha",
           "goals": 2,
@@ -20132,6 +20278,13 @@
           "player": "Christopher Nkunku",
           "goals": 1,
           "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Arsenal",
+          "player": "Christos Tzolis",
+          "goals": 1,
+          "assists": 0,
           "count": 1
         },
         {
@@ -20523,7 +20676,7 @@
           "team": "Arsenal",
           "player": "Noni Madueke",
           "goals": 1,
-          "assists": 0,
+          "assists": 2,
           "count": 1
         },
         {
@@ -20858,6 +21011,13 @@
           "count": 2
         },
         {
+          "team": "Real Madrid",
+          "player": "Arda Güler",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
           "team": "Galatasaray",
           "player": "Barış Alper Yılmaz",
           "goals": 6,
@@ -21000,7 +21160,7 @@
         {
           "team": "Real Madrid",
           "player": "Kylian Mbappé",
-          "goals": 4,
+          "goals": 5,
           "assists": 2,
           "count": 2
         },
@@ -21036,6 +21196,13 @@
           "team": "Inter",
           "player": "Nicolò Barella",
           "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Arsenal",
+          "player": "Noni Madueke",
+          "goals": 1,
           "assists": 2,
           "count": 2
         },
@@ -21124,6 +21291,13 @@
           "count": 2
         },
         {
+          "team": "Arsenal",
+          "player": "Viktor Gyökeres",
+          "goals": 6,
+          "assists": 2,
+          "count": 2
+        },
+        {
           "team": "Galatasaray",
           "player": "Yunus Akgün",
           "goals": 3,
@@ -21204,13 +21378,6 @@
           "team": "Barcelona",
           "player": "Anthony Gordon",
           "goals": 8,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Real Madrid",
-          "player": "Arda Güler",
-          "goals": 0,
           "assists": 1,
           "count": 1
         },
@@ -21679,7 +21846,7 @@
         {
           "team": "Arsenal",
           "player": "Martin Ødegaard",
-          "goals": 0,
+          "goals": 2,
           "assists": 1,
           "count": 1
         },
@@ -22028,10 +22195,10 @@
         },
         {
           "week": 6,
-          "matches": 1,
-          "goals": 8,
-          "assists": 3,
-          "penalties": 2,
+          "matches": 2,
+          "goals": 14,
+          "assists": 8,
+          "penalties": 3,
           "ownGoals": 1
         }
       ],
@@ -22058,7 +22225,7 @@
         },
         {
           "week": 6,
-          "assists": 3
+          "assists": 8
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
