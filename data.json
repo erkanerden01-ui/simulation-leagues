@@ -19046,11 +19046,100 @@
           "week": 6,
           "home": "Bayern Münih",
           "away": "Slavia Prag",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "rdbjo-inGtU",
           "videoTitle": "Bayern Münih - Slavia Prag | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
           "videoPublication": "unknown",
-          "videoScheduledAt": "2026-12-11T17:00:00.000Z"
+          "videoScheduledAt": "2026-12-11T17:00:00.000Z",
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "playerStats": [
+            {
+              "team": "Bayern Münih",
+              "player": "Luis Díaz",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Bayern Münih",
+              "player": "Lennart Karl",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Bayern Münih",
+              "player": "Joshua Kimmich",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Bayern Münih",
+              "scorerTeam": "Bayern Münih",
+              "scorer": "Luis Díaz",
+              "assist": "Lennart Karl",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Bayern Münih",
+              "scorerTeam": "Bayern Münih",
+              "scorer": "Lennart Karl",
+              "assist": "Joshua Kimmich",
+              "type": "Normal",
+              "score": "2-0"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 2,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Bayern Münih": [
+              "Luis Díaz",
+              "Lennart Karl",
+              "Joshua Kimmich",
+              "Harry Kane",
+              "Nathaniel Brown",
+              "Konrad Laimer",
+              "Jamal Musiala",
+              "Michael Olise",
+              "Manuel Neuer",
+              "Jonas Urbig",
+              "Sven Ulreich",
+              "Dayot Upamecano",
+              "Minjae Kim",
+              "Jonathan Tah",
+              "Hiroki Ito",
+              "Sacha Boey",
+              "Josip Stanišić",
+              "Tom Bischof"
+            ],
+            "Slavia Prag": [
+              "Mojmír Chytil",
+              "Wiktor Nowak",
+              "Danijel Šturm",
+              "Mubarak Suleiman",
+              "Emmanuel Dennis",
+              "Emmanuel Ayaosi",
+              "Michal Sadílek",
+              "Oscar Kubrak (?)",
+              "Samuel K. (?)",
+              "Nazar Domchak",
+              "Jakub Markovič",
+              "Štěpán Chaloupek",
+              "Tomáš Holeš",
+              "David Zima",
+              "Ange N'Guessan",
+              "Tomáš Vlček",
+              "Mikuláš Konečný",
+              "Oskar Kubiak"
+            ]
+          },
+          "recordedAt": "2026-12-12T20:48:47.929Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "ucl-6-8",
@@ -20117,6 +20206,13 @@
           "count": 2
         },
         {
+          "team": "Bayern Münih",
+          "player": "Lennart Karl",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
           "team": "Feyenoord",
           "player": "Luciano Valente",
           "goals": 2,
@@ -20614,13 +20710,6 @@
           "count": 1
         },
         {
-          "team": "Bayern Münih",
-          "player": "Lennart Karl",
-          "goals": 1,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Liverpool",
           "player": "Lewis Koumas",
           "goals": 1,
@@ -20630,6 +20719,13 @@
         {
           "team": "Manchester United",
           "player": "Lisandro Martínez",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Bayern Münih",
+          "player": "Luis Díaz",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -21225,6 +21321,13 @@
           "count": 2
         },
         {
+          "team": "Bayern Münih",
+          "player": "Lennart Karl",
+          "goals": 2,
+          "assists": 2,
+          "count": 2
+        },
+        {
           "team": "Como",
           "player": "Lucas Da Cunha",
           "goals": 0,
@@ -21750,6 +21853,13 @@
           "count": 1
         },
         {
+          "team": "Bayern Münih",
+          "player": "Joshua Kimmich",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "Manchester United",
           "player": "Joshua Zirkzee",
           "goals": 0,
@@ -21809,13 +21919,6 @@
           "team": "Club Brugge",
           "player": "Kyriani Sabbe",
           "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Bayern Münih",
-          "player": "Lennart Karl",
-          "goals": 1,
           "assists": 1,
           "count": 1
         },
@@ -22248,9 +22351,9 @@
         },
         {
           "week": 6,
-          "matches": 3,
-          "goals": 14,
-          "assists": 8,
+          "matches": 4,
+          "goals": 16,
+          "assists": 10,
           "penalties": 3,
           "ownGoals": 1
         }
@@ -22278,7 +22381,7 @@
         },
         {
           "week": 6,
-          "assists": 8
+          "assists": 10
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
