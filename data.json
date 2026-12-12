@@ -7474,8 +7474,7 @@
           "status": "scheduled",
           "videoId": "IL2IhmZpwno",
           "videoTitle": "Gençlerbirliği - Eyüpspor | FC 27 Süper Lig Simülasyonu | 14. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
+          "videoPublication": "unknown",
           "videoScheduledAt": "2026-12-11T12:00:00.000Z"
         },
         {
@@ -18597,7 +18596,7 @@
           "videoTitle": "Barcelona - Manchester City | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
           "videoPublication": "upcoming",
           "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-11T20:30:00.000Z"
+          "videoScheduledAt": "2026-12-12T08:30:00.000Z"
         },
         {
           "id": "ucl-6-7",
@@ -18607,8 +18606,7 @@
           "status": "scheduled",
           "videoId": "rdbjo-inGtU",
           "videoTitle": "Bayern Münih - Slavia Prag | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
+          "videoPublication": "unknown",
           "videoScheduledAt": "2026-12-11T17:00:00.000Z"
         },
         {
