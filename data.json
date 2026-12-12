@@ -18924,14 +18924,24 @@
           "week": 6,
           "home": "Viking FK",
           "away": "Feyenoord",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "p9QssOxKRYE",
+          "videoTitle": "Viking FK - Feyenoord | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-15T18:30:00.000Z"
         },
         {
           "id": "ucl-6-2",
           "week": 6,
           "home": "Villarreal",
           "away": "Sabah FK",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "BvWHJpIEyZk",
+          "videoTitle": "Villarreal - Sabah FK | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-15T17:00:00.000Z"
         },
         {
           "id": "ucl-6-3",
@@ -18948,14 +18958,24 @@
           "week": 6,
           "home": "AS Roma",
           "away": "Sporting CP",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "s4wod0rfMaI",
+          "videoTitle": "AS Roma - Sporting CP | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-14T18:30:00.000Z"
         },
         {
           "id": "ucl-6-5",
           "week": 6,
           "home": "Aston Villa",
           "away": "PSG",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "_Ndn460hVgA",
+          "videoTitle": "Aston Villa - PSG | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-13T15:00:00.000Z"
         },
         {
           "id": "ucl-6-6",
@@ -18965,8 +18985,7 @@
           "status": "scheduled",
           "videoId": "w8yQjqFEZYk",
           "videoTitle": "Barcelona - Manchester City | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
+          "videoPublication": "unknown",
           "videoScheduledAt": "2026-12-12T08:30:00.000Z"
         },
         {
@@ -18985,42 +19004,70 @@
           "week": 6,
           "home": "Manchester United",
           "away": "RB Leipzig",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "fUb-IlFGFvI",
+          "videoTitle": "Manchester United - RB Leipzig | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-13T17:00:00.000Z"
         },
         {
           "id": "ucl-6-9",
           "week": 6,
           "home": "Napoli",
           "away": "Club Brugge",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "rM7dLi0oIzc",
+          "videoTitle": "Napoli - Club Brugge | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-13T19:00:00.000Z"
         },
         {
           "id": "ucl-6-10",
           "week": 6,
           "home": "Real Betis",
           "away": "Como",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "5rcncVRSvxI",
+          "videoTitle": "Real Betis - Como 1907 | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-15T15:30:00.000Z"
         },
         {
           "id": "ucl-6-11",
           "week": 6,
           "home": "Slovan Bratislava",
           "away": "Shakhtar Donetsk",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "I4TAsAs-PUk",
+          "videoTitle": "Slovan Bratislava - Shakhtar Donetsk | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-15T14:00:00.000Z"
         },
         {
           "id": "ucl-6-12",
           "week": 6,
           "home": "Arsenal",
           "away": "Real Madrid",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "uutNOsQi6rk",
+          "videoTitle": "Arsenal - Real Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "unknown"
         },
         {
           "id": "ucl-6-13",
           "week": 6,
           "home": "Borussia Dortmund",
           "away": "Inter",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "YxuAybmdVL4",
+          "videoTitle": "Borussia Dortmund - Inter | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-14T17:00:00.000Z"
         },
         {
           "id": "ucl-6-14",
@@ -19052,14 +19099,24 @@
           "week": 6,
           "home": "PSV",
           "away": "Atlético Madrid",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "yfm2NcSKTDM",
+          "videoTitle": "PSV - Atlético Madrid | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-14T15:30:00.000Z"
         },
         {
           "id": "ucl-6-18",
           "week": 6,
           "home": "VfB Stuttgart",
           "away": "Lille",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "-AvqXYh-h9s",
+          "videoTitle": "VfB Stuttgart - Lille | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "upcoming",
+          "videoUpcoming": true,
+          "videoScheduledAt": "2026-12-14T14:00:00.000Z"
         },
         {
           "id": "ucl-7-1",
