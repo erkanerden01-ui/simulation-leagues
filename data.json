@@ -7471,11 +7471,160 @@
           "week": 14,
           "home": "Gençlerbirliği",
           "away": "Eyüpspor",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "IL2IhmZpwno",
           "videoTitle": "Gençlerbirliği - Eyüpspor | FC 27 Süper Lig Simülasyonu | 14. Hafta",
           "videoPublication": "unknown",
-          "videoScheduledAt": "2026-12-11T12:00:00.000Z"
+          "videoScheduledAt": "2026-12-11T12:00:00.000Z",
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "playerStats": [
+            {
+              "team": "Eyüpspor",
+              "player": "Yusuf Barası",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Gençlerbirliği",
+              "player": "Tiago Gouveia",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Gençlerbirliği",
+              "player": "Adama Traore",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Eyüpspor",
+              "player": "Seyfettin Anıl Yaşar",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Eyüpspor",
+              "player": "Charles Raux-Yao",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Gençlerbirliği",
+              "player": "Sékou Koïta",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Gençlerbirliği",
+              "player": "Pedro Mendes",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Eyüpspor",
+              "player": "Lenny Pintor",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Eyüpspor",
+              "player": "Taşkın İlter",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Eyüpspor",
+              "scorerTeam": "Eyüpspor",
+              "scorer": "Yusuf Barası",
+              "assist": null,
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "Gençlerbirliği",
+              "scorerTeam": "Gençlerbirliği",
+              "scorer": "Tiago Gouveia",
+              "assist": "Adama Traore",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Eyüpspor",
+              "scorerTeam": "Eyüpspor",
+              "scorer": "Seyfettin Anıl Yaşar",
+              "assist": "Charles Raux-Yao",
+              "type": "Normal",
+              "score": "1-2"
+            },
+            {
+              "team": "Gençlerbirliği",
+              "scorerTeam": "Gençlerbirliği",
+              "scorer": "Sékou Koïta",
+              "assist": "Pedro Mendes",
+              "type": "Normal",
+              "score": "2-2"
+            },
+            {
+              "team": "Eyüpspor",
+              "scorerTeam": "Eyüpspor",
+              "scorer": "Lenny Pintor",
+              "assist": "Taşkın İlter",
+              "type": "Normal",
+              "score": "2-3"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 4,
+          "unassisted": 1,
+          "rosterSnapshots": {
+            "Gençlerbirliği": [
+              "Tiago Gouveia",
+              "Adama Traore",
+              "Sékou Koïta",
+              "Pedro Mendes",
+              "Franco Daryl Tongya",
+              "Oğuzhan Ülgün",
+              "Abdurrahim Dursun",
+              "Arda Çağan Çelik",
+              "Berk Deniz Çukurcu",
+              "Cheikh Niasse",
+              "Dimitrios Goutas",
+              "Fıratcan Üzüm",
+              "Furkan Ayaz Özcan",
+              "Gökhan Akkan",
+              "İrfan Can Eğribayat",
+              "Kevin Rodrigues",
+              "Metehan Baltacı",
+              "Muhammet Ensar Çavuşoğlu"
+            ],
+            "Eyüpspor": [
+              "Yusuf Barası",
+              "Seyfettin Anıl Yaşar",
+              "Charles Raux-Yao",
+              "Lenny Pintor",
+              "Taşkın İlter",
+              "Bilal Boutobba",
+              "Abdelhamid Sabiri",
+              "Ahmed Abdullahi",
+              "Konrad Michalak",
+              "El Yamiq",
+              "Hamza Akman",
+              "David Costa",
+              "Ömer Ahmet Ceyhan",
+              "Horatiu Moldovan",
+              "Talha Ülvan",
+              "Simone Giordano",
+              "Chandrel Massanga",
+              "Zak Kennedy Jules"
+            ]
+          },
+          "recordedAt": "2026-12-12T18:14:25.709Z",
+          "recordedBy": "match-editor"
         },
         {
           "id": "sl-14-7",
@@ -9286,6 +9435,13 @@
           "count": 3
         },
         {
+          "team": "Eyüpspor",
+          "player": "Lenny Pintor",
+          "goals": 3,
+          "assists": 1,
+          "count": 3
+        },
+        {
           "team": "Gaziantep FK",
           "player": "Trivante Vincent Stewart",
           "goals": 3,
@@ -9302,6 +9458,13 @@
         {
           "team": "Samsunspor",
           "player": "Emre Kılınç",
+          "goals": 3,
+          "assists": 0,
+          "count": 3
+        },
+        {
+          "team": "Eyüpspor",
+          "player": "Yusuf Barası",
           "goals": 3,
           "assists": 0,
           "count": 3
@@ -9391,13 +9554,6 @@
           "count": 2
         },
         {
-          "team": "Eyüpspor",
-          "player": "Lenny Pintor",
-          "goals": 2,
-          "assists": 1,
-          "count": 2
-        },
-        {
           "team": "Başakşehir",
           "player": "Umut Bozok",
           "goals": 2,
@@ -9475,13 +9631,6 @@
           "count": 2
         },
         {
-          "team": "Eyüpspor",
-          "player": "Yusuf Barası",
-          "goals": 2,
-          "assists": 0,
-          "count": 2
-        },
-        {
           "team": "Alanyaspor",
           "player": "Ianis Hagi",
           "goals": 2,
@@ -9498,6 +9647,13 @@
         {
           "team": "Beşiktaş",
           "player": "Salih Özcan",
+          "goals": 2,
+          "assists": 0,
+          "count": 2
+        },
+        {
+          "team": "Gençlerbirliği",
+          "player": "Sékou Koïta",
           "goals": 2,
           "assists": 0,
           "count": 2
@@ -9720,6 +9876,20 @@
           "count": 1
         },
         {
+          "team": "Gençlerbirliği",
+          "player": "Pedro Mendes",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Gençlerbirliği",
+          "player": "Tiago Gouveia",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "Gaziantep FK",
           "player": "Abena",
           "goals": 1,
@@ -9832,22 +10002,8 @@
           "count": 1
         },
         {
-          "team": "Gençlerbirliği",
-          "player": "Pedro Mendes",
-          "goals": 1,
-          "assists": 0,
-          "count": 1
-        },
-        {
           "team": "Beşiktaş",
           "player": "Rashica",
-          "goals": 1,
-          "assists": 0,
-          "count": 1
-        },
-        {
-          "team": "Gençlerbirliği",
-          "player": "Sékou Koïta",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -9883,6 +10039,13 @@
         {
           "team": "Trabzonspor",
           "player": "Ruslan Malinovskyi",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Eyüpspor",
+          "player": "Seyfettin Anıl Yaşar",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -10149,6 +10312,13 @@
           "count": 3
         },
         {
+          "team": "Eyüpspor",
+          "player": "Charles Raux-Yao",
+          "goals": 0,
+          "assists": 3,
+          "count": 3
+        },
+        {
           "team": "Kasımpaşa",
           "player": "Adrian Benedyczak",
           "goals": 13,
@@ -10303,13 +10473,6 @@
           "count": 2
         },
         {
-          "team": "Eyüpspor",
-          "player": "Charles Raux-Yao",
-          "goals": 0,
-          "assists": 2,
-          "count": 2
-        },
-        {
           "team": "Konyaspor",
           "player": "Deniz Türüç",
           "goals": 0,
@@ -10416,6 +10579,13 @@
         },
         {
           "team": "Eyüpspor",
+          "player": "Lenny Pintor",
+          "goals": 3,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Eyüpspor",
           "player": "Ahmed Abdullahi",
           "goals": 2,
           "assists": 1,
@@ -10424,13 +10594,6 @@
         {
           "team": "Trabzonspor",
           "player": "Franculino",
-          "goals": 2,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Eyüpspor",
-          "player": "Lenny Pintor",
           "goals": 2,
           "assists": 1,
           "count": 1
@@ -10550,6 +10713,20 @@
         {
           "team": "Çaykur Rizespor",
           "player": "Adedire Mebude",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Gençlerbirliği",
+          "player": "Tiago Gouveia",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Gençlerbirliği",
+          "player": "Pedro Mendes",
           "goals": 1,
           "assists": 1,
           "count": 1
@@ -10758,13 +10935,6 @@
           "count": 1
         },
         {
-          "team": "Gençlerbirliği",
-          "player": "Tiago Gouveia",
-          "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Çaykur Rizespor",
           "player": "V. Mihăilă",
           "goals": 0,
@@ -10805,6 +10975,20 @@
           "goals": 0,
           "assists": 1,
           "count": 1
+        },
+        {
+          "team": "Gençlerbirliği",
+          "player": "Adama Traore",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Eyüpspor",
+          "player": "Taşkın İlter",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
         }
       ],
       "statsWeek": 14,
@@ -10823,7 +11007,7 @@
         "11": 36,
         "12": 37,
         "13": 27,
-        "14": 20
+        "14": 24
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -10894,9 +11078,9 @@
           "assists": 27
         },
         "14": {
-          "matches": 7,
-          "goals": 29,
-          "assists": 20
+          "matches": 8,
+          "goals": 34,
+          "assists": 24
         }
       },
       "source": {
