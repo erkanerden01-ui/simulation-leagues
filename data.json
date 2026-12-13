@@ -8119,7 +8119,10 @@
           "week": 15,
           "home": "Eyüpspor",
           "away": "Galatasaray",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "OvZUk2KH7ok",
+          "videoTitle": "Eyüpspor - Galatasaray | FC 27 Süper Lig Simülasyonu | 15. Hafta",
+          "videoPublication": "unknown"
         },
         {
           "id": "sl-15-4",
@@ -8133,7 +8136,10 @@
           "week": 15,
           "home": "Fenerbahçe",
           "away": "Trabzonspor",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "mUea7U-9zkM",
+          "videoTitle": "Fenerbahçe - Trabzonspor | FC 27 Süper Lig Simülasyonu | 15. Hafta",
+          "videoPublication": "unknown"
         },
         {
           "id": "sl-15-6",
@@ -18973,8 +18979,7 @@
           "status": "scheduled",
           "videoId": "_Ndn460hVgA",
           "videoTitle": "Aston Villa - PSG | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
+          "videoPublication": "unknown",
           "videoScheduledAt": "2026-12-13T15:00:00.000Z"
         },
         {
@@ -19149,8 +19154,7 @@
           "status": "scheduled",
           "videoId": "fUb-IlFGFvI",
           "videoTitle": "Manchester United - RB Leipzig | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
+          "videoPublication": "unknown",
           "videoScheduledAt": "2026-12-13T17:00:00.000Z"
         },
         {
@@ -19161,8 +19165,7 @@
           "status": "scheduled",
           "videoId": "rM7dLi0oIzc",
           "videoTitle": "Napoli - Club Brugge | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
-          "videoPublication": "upcoming",
-          "videoUpcoming": true,
+          "videoPublication": "unknown",
           "videoScheduledAt": "2026-12-13T19:00:00.000Z"
         },
         {
@@ -19534,7 +19537,10 @@
           "week": 6,
           "home": "RC Lens",
           "away": "Bodø/Glimt",
-          "status": "scheduled"
+          "status": "scheduled",
+          "videoId": "733iYA-KFS8",
+          "videoTitle": "RC Lens - Bodø/Glimt | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
+          "videoPublication": "unknown"
         },
         {
           "id": "ucl-6-17",
