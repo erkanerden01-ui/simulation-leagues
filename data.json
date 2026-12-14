@@ -117,7 +117,7 @@
         }
       },
       "expectedMatches": 9,
-      "snapshotWeek": 14,
+      "snapshotWeek": 15,
       "snapshot": null,
       "matches": [
         {
@@ -8136,10 +8136,141 @@
           "week": 15,
           "home": "Fenerbahçe",
           "away": "Trabzonspor",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "mUea7U-9zkM",
           "videoTitle": "Fenerbahçe - Trabzonspor | FC 27 Süper Lig Simülasyonu | 15. Hafta",
-          "videoPublication": "unknown"
+          "videoPublication": "unknown",
+          "homeGoals": 0,
+          "awayGoals": 3,
+          "playerStats": [
+            {
+              "team": "Trabzonspor",
+              "player": "Ernest Muçi",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Mohamed Salah",
+              "goals": 1,
+              "assists": 2
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Fabinho Tavares",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Ernest Muçi",
+              "assist": "Mohamed Salah",
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Mohamed Salah",
+              "assist": "Fabinho Tavares",
+              "type": "Normal",
+              "score": "0-2"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Ernest Muçi",
+              "assist": "Mohamed Salah",
+              "type": "Normal",
+              "score": "0-3"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 3,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Fenerbahçe": [
+              "Oğuz Aydın",
+              "Romelu Lukaku",
+              "İrfan Can Kahveci",
+              "Kerem Aktürkoğlu",
+              "Mason Greenwood",
+              "Vedat Muriqi",
+              "Dorgeles Nene",
+              "Mattéo Guendouzi",
+              "Asensio",
+              "Mert Müldür",
+              "Bartuğ Elmaz",
+              "Archie Brown",
+              "İsmail Yüksek",
+              "Mert Hakan Yandaş",
+              "Tarık Çetin",
+              "Yiğit Efe Demir",
+              "Nathan Aké",
+              "Kojo Oppong",
+              "Levent Mercan",
+              "Jayden Oosterwolde",
+              "Nelson Semedo",
+              "Amara Diouf",
+              "Ederson Santana de Moraes",
+              "Mert Günok",
+              "Milan Skriniar",
+              "Alaettin Ekici",
+              "Kuzey Sapaz",
+              "Ognjen Mimovic",
+              "N'Golo Kanté",
+              "Çağrı Balta",
+              "Yasir Caklı",
+              "Çağan Sarıdikmen",
+              "Bedirhan Korkmaz",
+              "Gökmen Özdemir",
+              "Efe Fettahoğlu",
+              "Emin Sayar",
+              "Güner Ekici",
+              "Emirhan Ateş"
+            ],
+            "Trabzonspor": [
+              "Ernest Muçi",
+              "Paul Onuachu",
+              "Mohamed Salah",
+              "Franculino",
+              "Aral Şimşir",
+              "Noah Saviolo",
+              "C. Nwaiwu",
+              "Metehan Mimaroğlu",
+              "Mustafa Eskihellaç",
+              "Ozan Tufan",
+              "Ahmet Doğan Yıldırım",
+              "Andre Onana",
+              "Onuralp Çevikkan",
+              "Erol Can Çolak",
+              "Samet Akaydin",
+              "Stefan Savic",
+              "Wagner Pina",
+              "Cenk Özkacar",
+              "Arseniy Batagov",
+              "Sidny Lopes Cabral",
+              "Batista Mendy",
+              "Okay Yokuşlu",
+              "Fabinho Tavares",
+              "Benjamin Bouchouari",
+              "Ruslan Malinovskyi",
+              "Tim Jabol-Folcarelli",
+              "Melih Kabasakal",
+              "Cihan Çanak",
+              "Umut Nayir",
+              "Ali Habeşoğlu"
+            ]
+          },
+          "recordedAt": "2026-12-14T20:21:49.647Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "sl-15-6",
@@ -9404,6 +9535,13 @@
           "count": 10
         },
         {
+          "team": "Trabzonspor",
+          "player": "Ernest Muçi",
+          "goals": 9,
+          "assists": 6,
+          "count": 9
+        },
+        {
           "team": "Fenerbahçe",
           "player": "Mason Greenwood",
           "goals": 9,
@@ -9416,6 +9554,13 @@
           "goals": 9,
           "assists": 2,
           "count": 9
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Mohamed Salah",
+          "goals": 8,
+          "assists": 7,
+          "count": 8
         },
         {
           "team": "Başakşehir",
@@ -9447,23 +9592,9 @@
         },
         {
           "team": "Trabzonspor",
-          "player": "Ernest Muçi",
-          "goals": 7,
-          "assists": 6,
-          "count": 7
-        },
-        {
-          "team": "Trabzonspor",
           "player": "Paul Onuachu",
           "goals": 7,
           "assists": 6,
-          "count": 7
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Mohamed Salah",
-          "goals": 7,
-          "assists": 5,
           "count": 7
         },
         {
@@ -10246,6 +10377,13 @@
           "count": 8
         },
         {
+          "team": "Trabzonspor",
+          "player": "Mohamed Salah",
+          "goals": 8,
+          "assists": 7,
+          "count": 7
+        },
+        {
           "team": "Fenerbahçe",
           "player": "Oğuz Aydın",
           "goals": 5,
@@ -10261,14 +10399,14 @@
         },
         {
           "team": "Trabzonspor",
-          "player": "Paul Onuachu",
-          "goals": 7,
+          "player": "Ernest Muçi",
+          "goals": 9,
           "assists": 6,
           "count": 6
         },
         {
           "team": "Trabzonspor",
-          "player": "Ernest Muçi",
+          "player": "Paul Onuachu",
           "goals": 7,
           "assists": 6,
           "count": 6
@@ -10284,13 +10422,6 @@
           "team": "Başakşehir",
           "player": "Andreas Skov Olsen",
           "goals": 8,
-          "assists": 5,
-          "count": 5
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Mohamed Salah",
-          "goals": 7,
           "assists": 5,
           "count": 5
         },
@@ -10493,6 +10624,13 @@
         {
           "team": "Eyüpspor",
           "player": "Charles Raux-Yao",
+          "goals": 0,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Fabinho Tavares",
           "goals": 0,
           "assists": 3,
           "count": 3
@@ -10710,13 +10848,6 @@
         {
           "team": "Galatasaray",
           "player": "İlkay Gündoğan",
-          "goals": 0,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Fabinho Tavares",
           "goals": 0,
           "assists": 2,
           "count": 2
@@ -11184,7 +11315,7 @@
           "count": 1
         }
       ],
-      "statsWeek": 14,
+      "statsWeek": 15,
       "statsComplete": true,
       "weeklyAssists": {
         "1": 11,
@@ -11200,7 +11331,8 @@
         "11": 36,
         "12": 37,
         "13": 27,
-        "14": 30
+        "14": 30,
+        "15": 3
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -11274,6 +11406,11 @@
           "matches": 9,
           "goals": 42,
           "assists": 30
+        },
+        "15": {
+          "matches": 1,
+          "goals": 3,
+          "assists": 3
         }
       },
       "source": {
