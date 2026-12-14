@@ -4,11 +4,19 @@ const ORIGIN="https://erkanerden01-ui.github.io";
 const TYPES=new Set(["Normal","Penaltı","Frikik","Kendi kalesine"]);
 class Problem extends Error {constructor(status,message){super(message);this.status=status}}
 function check(v,message,status=400){if(!v)throw new Problem(status,message)}
+function editableMatch(m){return m?.status==="finished"&&m.goalEventsComplete===true&&Array.isArray(m.goalEvents)&&m.goalEvents.length===m.homeGoals+m.awayGoals}
+function editBase(m){return JSON.stringify([m.revision||0,m.homeGoals,m.awayGoals,m.goalOrderKnown===true,(m.goalEvents||[]).map(e=>[e.team,e.scorer,e.assist??null,e.type]),(m.missedPenalties||[]).map(e=>[e.team,e.player])])}
 function applyResult(data,rosters,input,recordedAt){
  check(input&&input.season===data.season&&["sl","ucl"].includes(input.league),"Geçersiz sezon veya lig.");
  const l=data.leagues[input.league],m=l.matches.find(m=>m.id===input.matchId);
  check(m&&m.week===input.week&&m.home===input.home&&m.away===input.away,"Fikstür eşleşmiyor.",409);
- check(["scheduled","unverified"].includes(m.status),"Bu maç zaten kaydedilmiş veya değiştirilemez.",409);
+ const editing=m.status==="finished";
+ if(editing){
+   check(input.edit===true&&editableMatch(m),"Bu maç düzenlemeye açık değil veya ayrıntılı gol arşivi eksik.",409);
+   check(typeof input.editBase==="string"&&input.editBase===editBase(m),"Maç başka bir işlemle değişti. Güncel kaydı açıp düzenlemeyi yeniden başlatın.",409);
+   check(Array.isArray(input.missedPenalties),"Düzenlemede kaçan penaltı listesi gerekli.");
+ }else check(input.edit!==true&&["scheduled","unverified"].includes(m.status),"Bu maç zaten kaydedilmiş veya değiştirilemez.",409);
+ const ordered=!editing||m.goalOrderKnown===true||m.homeGoals+m.awayGoals===0;
  const snapshots={};
  for(const t of [m.home,m.away]){
    const r=rosters.teams[t],s=input.rosterSnapshots?.[t];
@@ -20,15 +28,15 @@ function applyResult(data,rosters,input,recordedAt){
  const stats=new Map();
  function add(team,player,kind){const key=JSON.stringify([team,player]),r=stats.get(key)||{team,player,goals:0,assists:0};r[kind]++;stats.set(key,r)}
  const events=input.goalEvents.map(e=>{
-   check(e&&[m.home,m.away].includes(e.team)&&TYPES.has(e.type),"Geçersiz gol olayı.");
+   check(e&&[m.home,m.away].includes(e.team)&&(TYPES.has(e.type)||(editing&&e.type==="Belirtilmedi")),"Geçersiz gol olayı.");
    const own=e.type==="Kendi kalesine",scorerTeam=own?(e.team===m.home?m.away:m.home):e.team;
    check(snapshots[scorerTeam].includes(e.scorer),"Golcü seçili kadroda değil.");
    const assist=e.assist??null;
-   check(assist===null||(e.type==="Normal"&&snapshots[e.team].includes(assist)&&assist!==e.scorer),"Geçersiz asist.");
+   check(assist===null||((e.type==="Normal"||editing&&e.type==="Belirtilmedi")&&snapshots[e.team].includes(assist)&&assist!==e.scorer),"Geçersiz asist.");
    if(e.team===m.home)homeGoals++;else awayGoals++;
    if(own)ownGoals++;else add(e.team,e.scorer,"goals");
    if(assist!==null){assists++;add(e.team,assist,"assists")}
-   return {team:e.team,scorerTeam,scorer:e.scorer,assist,type:e.type,score:homeGoals+"-"+awayGoals};
+   return {team:e.team,scorerTeam,scorer:e.scorer,assist,type:e.type,score:ordered?homeGoals+"-"+awayGoals:null};
  });
  check(input.homeGoals===homeGoals&&input.awayGoals===awayGoals,"Skor ve gol olayları uyuşmuyor.");
  let missedPenalties;
@@ -36,7 +44,7 @@ function applyResult(data,rosters,input,recordedAt){
    check(Array.isArray(input.missedPenalties)&&input.missedPenalties.length<=100,"Geçersiz kaçan penaltı listesi.");
    missedPenalties=input.missedPenalties.map(e=>{check(e&&[m.home,m.away].includes(e.team)&&typeof e.player==="string"&&snapshots[e.team].includes(e.player),"Penaltıyı kullanan oyuncu takım kadrosunda değil.");return {team:e.team,player:e.player,outcome:"missed",source:"match-editor"};});
  }
- Object.assign(m,{status:"finished",homeGoals,awayGoals,playerStats:[...stats.values()],goalEvents:events,goalEventsComplete:true,goalOrderKnown:true,ownGoals,assists,unassisted:events.length-assists,rosterSnapshots:snapshots,recordedAt,recordedBy:"match-editor"});
+ Object.assign(m,{status:"finished",homeGoals,awayGoals,playerStats:[...stats.values()],goalEvents:events,goalEventsComplete:true,goalOrderKnown:ordered,ownGoals,assists,unassisted:events.length-assists,rosterSnapshots:snapshots,recordedAt:m.recordedAt||recordedAt,recordedBy:m.recordedBy||"match-editor",revision:(m.revision||0)+1,...(editing?{updatedAt:recordedAt,updatedBy:"match-editor"}:{})});
  if(missedPenalties!==undefined)m.missedPenalties=missedPenalties;
  const finished=l.matches.filter(x=>x.status==="finished"&&Number.isInteger(x.homeGoals)&&Number.isInteger(x.awayGoals));
  const totals=new Map();
@@ -48,7 +56,7 @@ function applyResult(data,rosters,input,recordedAt){
    const oldOrder=new Map((l[kind]||[]).map((p,i)=>[JSON.stringify([p.team,p.player]),i])),other=kind==="goals"?"assists":"goals";
    l[kind]=[...totals.values()].filter(v=>v[kind]>0).map(v=>({...v,count:v[kind]})).sort((a,b)=>b.count-a.count||(input.league==="ucl"?a.player.localeCompare(b.player,"tr"):b[other]-a[other])||(oldOrder.get(JSON.stringify([a.team,a.player]))??9999)-(oldOrder.get(JSON.stringify([b.team,b.player]))??9999)||a.player.localeCompare(b.player,"tr"));
  }
- l.statsWeek=Math.max(...finished.map(x=>x.week));l.snapshotWeek=l.statsWeek;
+ l.statsWeek=Math.max(...finished.map(x=>x.week));if(!l.snapshot)l.snapshotWeek=l.statsWeek;
  const weekMatches=finished.filter(x=>x.week===m.week),weekGoals=weekMatches.reduce((s,x)=>s+x.homeGoals+x.awayGoals,0),weekAssists=weekMatches.reduce((s,x)=>s+(x.assists??x.playerStats.reduce((n,p)=>n+p.assists,0)),0);
  if(Array.isArray(l.weeklyStats)){
    const existing=l.weeklyStats.find(x=>x.week===m.week)||{};
@@ -80,7 +88,7 @@ export default {async fetch(req,env){
    check(env.GITHUB_TOKEN&&env.EDITOR_KEY,"Servis henüz yapılandırılmadı.",503);
    check(await equalKey(req.headers.get("Authorization")?.replace(/^Bearer /,""),env.EDITOR_KEY),"Bağlantı geçersiz veya iptal edilmiş.",401);
    const branch=await gh(env,"/git/ref/heads/"+BRANCH),head=branch.object.sha;
-   if(path==="/check")return json({ok:true,fullRoster:true,missedPenalties:true});
+   if(path==="/check")return json({ok:true,fullRoster:true,missedPenalties:true,editMatches:true});
    check(Number(req.headers.get("Content-Length")||0)<=65536,"İstek çok büyük.",413);
    const raw=await req.text();check(raw.length<=65536,"İstek çok büyük.",413);
    let input;try{input=JSON.parse(raw)}catch{throw new Problem(400,"Geçersiz kayıt.")}
@@ -110,8 +118,8 @@ export default {async fetch(req,env){
    check(pattern.test(html),"Site veri şablonu değişmiş; kayıt durduruldu.",409);
    const nextHtml=html.replace(pattern,()=>'<script id="data" type="application/json">\n'+next.replace(/</g,"\\u003c")+"</script>");
    const tree=await gh(env,"/git/trees","POST",{base_tree:commit.tree.sha,tree:[{path:"data.json",mode:"100644",type:"blob",content:next},{path:"index.html",mode:"100644",type:"blob",content:nextHtml}]});
-   const saved=await gh(env,"/git/commits","POST",{message:"Match result: "+m.id+" "+m.homeGoals+"-"+m.awayGoals,tree:tree.sha,parents:[head]});
+   const saved=await gh(env,"/git/commits","POST",{message:(input.edit===true?"Correct match result: ":"Match result: ")+m.id+" "+m.homeGoals+"-"+m.awayGoals,tree:tree.sha,parents:[head]});
    await gh(env,"/git/refs/heads/"+BRANCH,"PATCH",{sha:saved.sha,force:false});
-   return json({ok:true,matchId:m.id,score:[m.homeGoals,m.awayGoals],commit:saved.sha});
+   return json({ok:true,matchId:m.id,score:[m.homeGoals,m.awayGoals],match:m,commit:saved.sha});
  }catch(e){return json({ok:false,error:e instanceof Problem?e.message:"Kayıt tamamlanamadı. Lütfen tekrar deneyin."},e instanceof Problem?e.status:500)}
 }};
