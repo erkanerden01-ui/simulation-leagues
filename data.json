@@ -20232,11 +20232,156 @@
           "week": 6,
           "home": "LASK",
           "away": "Fenerbahçe",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "EwZ5ZhrvcVA",
           "videoTitle": "LASK - Fenerbahçe | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
           "videoPublication": "unknown",
-          "videoScheduledAt": "2026-12-10T20:30:00.000Z"
+          "videoScheduledAt": "2026-12-10T20:30:00.000Z",
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "playerStats": [
+            {
+              "team": "LASK",
+              "player": "Kasper Jørgensen",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "LASK",
+              "player": "Robert Ljubičić",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Fenerbahçe",
+              "player": "Vedat Muriqi",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Fenerbahçe",
+              "player": "Mason Greenwood",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Fenerbahçe",
+              "player": "Mattéo Guendouzi",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "LASK",
+              "scorerTeam": "LASK",
+              "scorer": "Kasper Jørgensen",
+              "assist": "Robert Ljubičić",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Fenerbahçe",
+              "scorerTeam": "Fenerbahçe",
+              "scorer": "Vedat Muriqi",
+              "assist": "Mason Greenwood",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Fenerbahçe",
+              "scorerTeam": "Fenerbahçe",
+              "scorer": "Vedat Muriqi",
+              "assist": "Mattéo Guendouzi",
+              "type": "Normal",
+              "score": "1-2"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 3,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "LASK": [
+              "Kasper Jørgensen",
+              "Samuel Adeniran",
+              "Sascha Horvath",
+              "Robert Ljubičić",
+              "Saša Kalajdžić",
+              "Kryštof Daněk",
+              "Moses Usor",
+              "Lukas Jungwirth",
+              "Tobias Schützenauer",
+              "George Bello",
+              "Miguel Freckleton",
+              "Xavier Mbuyamba",
+              "Andrés Andrade",
+              "Manoël Verhaeghe",
+              "Daniel Elfadli",
+              "Yvan Dibango",
+              "João Victor Tornich",
+              "Melayro Bogarde",
+              "Alessandro Schöpf",
+              "Christoph Lang",
+              "Florian Flecker",
+              "Nael Kane",
+              "Christof Katzmayr",
+              "Fabian Schillinger",
+              "Jakob Wansch",
+              "Ryan Rodriguez German",
+              "Luca Ortner",
+              "Armin Midzic",
+              "Jonas Ilk",
+              "Alan Wimmer",
+              "Matthias Hartl",
+              "Paul Krapf"
+            ],
+            "Fenerbahçe": [
+              "Oğuz Aydın",
+              "Romelu Lukaku",
+              "İrfan Can Kahveci",
+              "Kerem Aktürkoğlu",
+              "Mason Greenwood",
+              "Vedat Muriqi",
+              "Dorgeles Nene",
+              "Mattéo Guendouzi",
+              "Asensio",
+              "Mert Müldür",
+              "Bartuğ Elmaz",
+              "Archie Brown",
+              "İsmail Yüksek",
+              "Mert Hakan Yandaş",
+              "Tarık Çetin",
+              "Yiğit Efe Demir",
+              "Nathan Aké",
+              "Kojo Oppong",
+              "Levent Mercan",
+              "Jayden Oosterwolde",
+              "Nelson Semedo",
+              "Amara Diouf",
+              "Ederson Santana de Moraes",
+              "Mert Günok",
+              "Milan Skriniar",
+              "Alaettin Ekici",
+              "Kuzey Sapaz",
+              "Ognjen Mimovic",
+              "N'Golo Kanté",
+              "Çağrı Balta",
+              "Yasir Caklı",
+              "Çağan Sarıdikmen",
+              "Bedirhan Korkmaz",
+              "Gökmen Özdemir",
+              "Efe Fettahoğlu",
+              "Emin Sayar",
+              "Güner Ekici",
+              "Emirhan Ateş"
+            ]
+          },
+          "recordedAt": "2026-12-14T20:15:30.054Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "ucl-6-15",
@@ -21402,6 +21547,13 @@
           "count": 4
         },
         {
+          "team": "Fenerbahçe",
+          "player": "Vedat Muriqi",
+          "goals": 4,
+          "assists": 1,
+          "count": 4
+        },
+        {
           "team": "Galatasaray",
           "player": "Victor Osimhen",
           "goals": 4,
@@ -21469,6 +21621,13 @@
           "player": "Karim Adeyemi",
           "goals": 3,
           "assists": 2,
+          "count": 3
+        },
+        {
+          "team": "LASK",
+          "player": "Kasper Jørgensen",
+          "goals": 3,
+          "assists": 0,
           "count": 3
         },
         {
@@ -21640,13 +21799,6 @@
           "count": 2
         },
         {
-          "team": "LASK",
-          "player": "Kasper Jørgensen",
-          "goals": 2,
-          "assists": 0,
-          "count": 2
-        },
-        {
           "team": "Fenerbahçe",
           "player": "Kerem Aktürkoğlu",
           "goals": 2,
@@ -21763,13 +21915,6 @@
           "player": "Troy Parrott",
           "goals": 2,
           "assists": 0,
-          "count": 2
-        },
-        {
-          "team": "Fenerbahçe",
-          "player": "Vedat Muriqi",
-          "goals": 2,
-          "assists": 1,
           "count": 2
         },
         {
@@ -22434,7 +22579,7 @@
           "team": "LASK",
           "player": "Robert Ljubičić",
           "goals": 1,
-          "assists": 0,
+          "assists": 1,
           "count": 1
         },
         {
@@ -23637,6 +23782,20 @@
           "count": 1
         },
         {
+          "team": "Fenerbahçe",
+          "player": "Mason Greenwood",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Fenerbahçe",
+          "player": "Mattéo Guendouzi",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "RC Lens",
           "player": "Matthieu Udol",
           "goals": 0,
@@ -23798,6 +23957,13 @@
           "count": 1
         },
         {
+          "team": "LASK",
+          "player": "Robert Ljubičić",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "Barcelona",
           "player": "Rodri",
           "goals": 0,
@@ -23926,7 +24092,7 @@
         {
           "team": "Fenerbahçe",
           "player": "Vedat Muriqi",
-          "goals": 2,
+          "goals": 4,
           "assists": 1,
           "count": 1
         },
@@ -24002,9 +24168,9 @@
         },
         {
           "week": 6,
-          "matches": 13,
-          "goals": 62,
-          "assists": 47,
+          "matches": 14,
+          "goals": 65,
+          "assists": 50,
           "penalties": 6,
           "ownGoals": 1
         }
@@ -24032,7 +24198,7 @@
         },
         {
           "week": 6,
-          "assists": 47
+          "assists": 50
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
