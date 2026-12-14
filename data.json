@@ -18976,11 +18976,145 @@
           "week": 6,
           "home": "Aston Villa",
           "away": "PSG",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "_Ndn460hVgA",
           "videoTitle": "Aston Villa - PSG | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
           "videoPublication": "unknown",
-          "videoScheduledAt": "2026-12-13T15:00:00.000Z"
+          "videoScheduledAt": "2026-12-13T15:00:00.000Z",
+          "homeGoals": 0,
+          "awayGoals": 3,
+          "playerStats": [
+            {
+              "team": "PSG",
+              "player": "Ousmane Dembélé",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "PSG",
+              "player": "Warren Zaïre-Emery",
+              "goals": 0,
+              "assists": 2
+            },
+            {
+              "team": "PSG",
+              "player": "Maghnes Akliouche",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "PSG",
+              "player": "Nuno Mendes",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "PSG",
+              "scorerTeam": "PSG",
+              "scorer": "Ousmane Dembélé",
+              "assist": "Warren Zaïre-Emery",
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "PSG",
+              "scorerTeam": "PSG",
+              "scorer": "Ousmane Dembélé",
+              "assist": "Warren Zaïre-Emery",
+              "type": "Normal",
+              "score": "0-2"
+            },
+            {
+              "team": "PSG",
+              "scorerTeam": "PSG",
+              "scorer": "Maghnes Akliouche",
+              "assist": "Nuno Mendes",
+              "type": "Normal",
+              "score": "0-3"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 3,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Aston Villa": [
+              "Nicolas Jackson",
+              "Emiliano Buendía",
+              "Ross Barkley",
+              "Alysson",
+              "Mbaye",
+              "Boubacar Kamara",
+              "Zion Suzuki",
+              "Marco Bizot",
+              "James Wright",
+              "Matty Cash",
+              "Victor Lindelöf",
+              "Taylor Harwood-Bellis",
+              "Tyrone Mings",
+              "Matteo Ruggeri",
+              "Pau Torres",
+              "Ian Maatsen",
+              "Aaron Wan-Bissaka",
+              "Modou Kéba Cissé",
+              "John McGinn",
+              "Alejandro Garnacho",
+              "Amadou Onana",
+              "Lamare Bogarde",
+              "Leon Goretzka",
+              "João Gomes",
+              "Johan Manzambi",
+              "George Hemmings",
+              "Tammy Abraham",
+              "Brian Madjo",
+              "Triston Rowe",
+              "Bradley Burrowes",
+              "Luka Lynch",
+              "Lennon Moss",
+              "Cole Brannigan",
+              "Rodrigo Fortes",
+              "Vinnie Hayward",
+              "Keilan Quinn",
+              "Woody Burgess",
+              "Jahmi Kellyman",
+              "Olly Lloyd",
+              "Lennon Melhuish"
+            ],
+            "PSG": [
+              "Ousmane Dembélé",
+              "Ferran Torres",
+              "Maghnes Akliouche",
+              "João Neves",
+              "Khvicha Kvaratskhelia",
+              "Désiré Doué",
+              "Dro Fernández",
+              "Nuno Mendes",
+              "Fabián Ruiz",
+              "Achraf Hakimi",
+              "Warren Zaïre-Emery",
+              "Lucas Chevalier",
+              "Matvei Safonov",
+              "Alessandro Longoni",
+              "Lucas Beraldo",
+              "Marquinhos",
+              "Illia Zabarnyi",
+              "Lucas Digne",
+              "Lucas Hernández",
+              "Willian Pacho",
+              "David Boly",
+              "Vitinha",
+              "Senny Mayulu",
+              "Mika Godts",
+              "Quentin Ndjantou"
+            ]
+          },
+          "recordedAt": "2026-12-14T19:22:58.793Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "ucl-6-6",
@@ -20672,6 +20806,13 @@
           "count": 6
         },
         {
+          "team": "PSG",
+          "player": "Ousmane Dembélé",
+          "goals": 6,
+          "assists": 3,
+          "count": 6
+        },
+        {
           "team": "Borussia Dortmund",
           "player": "Serhou Guirassy",
           "goals": 6,
@@ -20788,13 +20929,6 @@
           "player": "Nicolò Tresoldi",
           "goals": 4,
           "assists": 1,
-          "count": 4
-        },
-        {
-          "team": "PSG",
-          "player": "Ousmane Dembélé",
-          "goals": 4,
-          "assists": 3,
           "count": 4
         },
         {
@@ -21071,6 +21205,13 @@
           "count": 2
         },
         {
+          "team": "PSG",
+          "player": "Maghnes Akliouche",
+          "goals": 2,
+          "assists": 3,
+          "count": 2
+        },
+        {
           "team": "Arsenal",
           "player": "Martin Ødegaard",
           "goals": 2,
@@ -21095,7 +21236,7 @@
           "team": "PSG",
           "player": "Nuno Mendes",
           "goals": 2,
-          "assists": 0,
+          "assists": 1,
           "count": 2
         },
         {
@@ -21603,13 +21744,6 @@
           "count": 1
         },
         {
-          "team": "PSG",
-          "player": "Maghnes Akliouche",
-          "goals": 1,
-          "assists": 3,
-          "count": 1
-        },
-        {
           "team": "AS Roma",
           "player": "Manu Koné",
           "goals": 1,
@@ -22013,7 +22147,7 @@
         {
           "team": "PSG",
           "player": "Maghnes Akliouche",
-          "goals": 1,
+          "goals": 2,
           "assists": 3,
           "count": 3
         },
@@ -22027,7 +22161,7 @@
         {
           "team": "PSG",
           "player": "Ousmane Dembélé",
-          "goals": 4,
+          "goals": 6,
           "assists": 3,
           "count": 3
         },
@@ -22042,6 +22176,13 @@
           "team": "Napoli",
           "player": "Rasmus Højlund",
           "goals": 2,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "PSG",
+          "player": "Warren Zaïre-Emery",
+          "goals": 0,
           "assists": 3,
           "count": 3
         },
@@ -23040,6 +23181,13 @@
           "count": 1
         },
         {
+          "team": "PSG",
+          "player": "Nuno Mendes",
+          "goals": 2,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "Slavia Prag",
           "player": "Oscar Kubrak (?)",
           "goals": 0,
@@ -23236,13 +23384,6 @@
           "count": 1
         },
         {
-          "team": "PSG",
-          "player": "Warren Zaïre-Emery",
-          "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Slavia Prag",
           "player": "Wiktor Nowak",
           "goals": 2,
@@ -23307,9 +23448,9 @@
         },
         {
           "week": 6,
-          "matches": 9,
-          "goals": 42,
-          "assists": 29,
+          "matches": 10,
+          "goals": 45,
+          "assists": 32,
           "penalties": 5,
           "ownGoals": 1
         }
@@ -23337,7 +23478,7 @@
         },
         {
           "week": 6,
-          "assists": 29
+          "assists": 32
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
