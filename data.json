@@ -19298,12 +19298,9 @@
           "unassisted": 1,
           "rosterSnapshots": {
             "Arsenal": [
-              "Martin Ødegaard",
-              "Noni Madueke",
-              "Viktor Gyökeres",
-              "Christos Tzolis",
               "Gabriel Magalhães",
               "Bukayo Saka",
+              "Viktor Gyökeres",
               "Declan Rice",
               "Eberechi Eze",
               "Myles Lewis-Skelly",
@@ -19315,16 +19312,31 @@
               "Ben White",
               "Piero Hincapié",
               "Jurriën Timber",
-              "Ezri Konsa"
+              "Ezri Konsa",
+              "Riccardo Calafiori",
+              "Martin Ødegaard",
+              "Noni Madueke",
+              "Mikel Merino",
+              "Kai Havertz",
+              "Martín Zubimendi",
+              "Bruno Guimarães",
+              "Max Dowman",
+              "Christos Tzolis",
+              "Ethan Nwaneri",
+              "Ceadach O'Neill",
+              "Louis Zečević-John",
+              "Marley Frohock",
+              "Bowen Phillips",
+              "Jayden Oba"
             ],
             "Real Madrid": [
               "Kylian Mbappé",
-              "Arda Güler",
               "Jude Bellingham",
               "Vinícius Júnior",
               "Yan Diomande",
               "Eduardo Camavinga",
               "Aurélien Tchouaméni",
+              "Arda Güler",
               "Bernardo Silva",
               "Thibaut Courtois",
               "Andriy Lunin",
@@ -19335,11 +19347,30 @@
               "Konaté",
               "Cucurella",
               "Á. Carreras",
-              "Rüdiger"
+              "Rüdiger",
+              "F. Mendy",
+              "Dumfries",
+              "Valverde",
+              "Thiago",
+              "Endrick",
+              "Rodrygo",
+              "C. Espí",
+              "Brahim"
             ]
           },
           "recordedAt": "2026-12-12T20:43:17.011Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "updatedAt": "2026-12-14T13:01:44.962Z",
+          "updatedBy": "match-editor",
+          "missedPenalties": [
+            {
+              "team": "Arsenal",
+              "player": "Viktor Gyökeres",
+              "outcome": "missed",
+              "source": "match-editor"
+            }
+          ]
         },
         {
           "id": "ucl-6-13",
