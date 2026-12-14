@@ -19377,12 +19377,204 @@
           "week": 6,
           "home": "Borussia Dortmund",
           "away": "Inter",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "YxuAybmdVL4",
           "videoTitle": "Borussia Dortmund - Inter | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
           "videoPublication": "upcoming",
           "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-14T17:00:00.000Z"
+          "videoScheduledAt": "2026-12-14T17:00:00.000Z",
+          "homeGoals": 5,
+          "awayGoals": 3,
+          "playerStats": [
+            {
+              "team": "Borussia Dortmund",
+              "player": "Serhou Guirassy",
+              "goals": 2,
+              "assists": 1
+            },
+            {
+              "team": "Inter",
+              "player": "Marcus Thuram",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Inter",
+              "player": "Petar Sučić",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Borussia Dortmund",
+              "player": "Carney Chukwuemeka",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Borussia Dortmund",
+              "player": "Ramy Bensebaini",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Inter",
+              "player": "Federico Dimarco",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Borussia Dortmund",
+              "player": "Ethan Nwaneri",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Borussia Dortmund",
+              "player": "Fábio Silva",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Borussia Dortmund",
+              "player": "Felix Nmecha",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Borussia Dortmund",
+              "scorerTeam": "Borussia Dortmund",
+              "scorer": "Serhou Guirassy",
+              "assist": null,
+              "type": "Frikik",
+              "score": "1-0"
+            },
+            {
+              "team": "Inter",
+              "scorerTeam": "Inter",
+              "scorer": "Marcus Thuram",
+              "assist": "Petar Sučić",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Borussia Dortmund",
+              "scorerTeam": "Borussia Dortmund",
+              "scorer": "Serhou Guirassy",
+              "assist": "Carney Chukwuemeka",
+              "type": "Normal",
+              "score": "2-1"
+            },
+            {
+              "team": "Borussia Dortmund",
+              "scorerTeam": "Borussia Dortmund",
+              "scorer": "Ramy Bensebaini",
+              "assist": "Serhou Guirassy",
+              "type": "Normal",
+              "score": "3-1"
+            },
+            {
+              "team": "Inter",
+              "scorerTeam": "Inter",
+              "scorer": "Marcus Thuram",
+              "assist": null,
+              "type": "Normal",
+              "score": "3-2"
+            },
+            {
+              "team": "Inter",
+              "scorerTeam": "Inter",
+              "scorer": "Federico Dimarco",
+              "assist": null,
+              "type": "Normal",
+              "score": "3-3"
+            },
+            {
+              "team": "Borussia Dortmund",
+              "scorerTeam": "Borussia Dortmund",
+              "scorer": "Ethan Nwaneri",
+              "assist": "Fábio Silva",
+              "type": "Normal",
+              "score": "4-3"
+            },
+            {
+              "team": "Borussia Dortmund",
+              "scorerTeam": "Borussia Dortmund",
+              "scorer": "Felix Nmecha",
+              "assist": "Ethan Nwaneri",
+              "type": "Normal",
+              "score": "5-3"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 5,
+          "unassisted": 3,
+          "rosterSnapshots": {
+            "Borussia Dortmund": [
+              "Serhou Guirassy",
+              "Joey Veerman",
+              "Julian Ryerson",
+              "Gregor Kobel",
+              "Patrick Drewes",
+              "Alexander Meyer",
+              "Waldemar Anton",
+              "Nico Schlotterbeck",
+              "Ramy Bensebaini",
+              "Joane Gadou",
+              "Daniel Svensson",
+              "Kauã Prates",
+              "Filippo Mane",
+              "Jobe Bellingham",
+              "Felix Nmecha",
+              "Carney Chukwuemeka",
+              "Ethan Nwaneri",
+              "Marcel Sabitzer",
+              "Enzo Dos Santos",
+              "Maximilian Beier",
+              "Konstantinos Karetsas",
+              "Fábio Silva",
+              "Samuele Inácio",
+              "Silas Ostrzinski",
+              "Jan Luca Riedl",
+              "Miguel Adje",
+              "Luca Reggiani",
+              "Mussa Kaba",
+              "Mathis Albert"
+            ],
+            "Inter": [
+              "Lautaro Martínez",
+              "Andy Diouf",
+              "Hakan Çalhanoğlu",
+              "Federico Dimarco",
+              "Ange-Yoan Bonny",
+              "Esposito",
+              "Nicolò Barella",
+              "Marcus Thuram",
+              "Josep Martínez",
+              "Raffaele Di Gennaro",
+              "Ivan Provedel",
+              "John Stones",
+              "Manuel Akanji",
+              "Benjamin Pavard",
+              "Carlos Augusto",
+              "Yann Bisseck",
+              "Alessandro Bastoni",
+              "Djed Spence",
+              "Aleksandar Stanković",
+              "Piotr Zieliński",
+              "Petar Sučić",
+              "Curtis Jones",
+              "Henrikh Mkhitaryan",
+              "Luis Henrique"
+            ]
+          },
+          "recordedAt": "2026-12-14T18:36:35.612Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "ucl-6-14",
@@ -19911,6 +20103,20 @@
           "count": 6
         },
         {
+          "team": "Inter",
+          "player": "Marcus Thuram",
+          "goals": 6,
+          "assists": 1,
+          "count": 6
+        },
+        {
+          "team": "Borussia Dortmund",
+          "player": "Serhou Guirassy",
+          "goals": 6,
+          "assists": 1,
+          "count": 6
+        },
+        {
           "team": "Arsenal",
           "player": "Viktor Gyökeres",
           "goals": 6,
@@ -20016,13 +20222,6 @@
           "count": 4
         },
         {
-          "team": "Inter",
-          "player": "Marcus Thuram",
-          "goals": 4,
-          "assists": 1,
-          "count": 4
-        },
-        {
           "team": "Club Brugge",
           "player": "Nicolò Tresoldi",
           "goals": 4,
@@ -20034,13 +20233,6 @@
           "player": "Ousmane Dembélé",
           "goals": 4,
           "assists": 3,
-          "count": 4
-        },
-        {
-          "team": "Borussia Dortmund",
-          "player": "Serhou Guirassy",
-          "goals": 4,
-          "assists": 0,
           "count": 4
         },
         {
@@ -20583,8 +20775,29 @@
           "count": 1
         },
         {
+          "team": "Borussia Dortmund",
+          "player": "Ethan Nwaneri",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "PSG",
           "player": "Fabián Ruiz",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Inter",
+          "player": "Federico Dimarco",
+          "goals": 1,
+          "assists": 2,
+          "count": 1
+        },
+        {
+          "team": "Borussia Dortmund",
+          "player": "Felix Nmecha",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -20957,7 +21170,7 @@
           "team": "Inter",
           "player": "Petar Sučić",
           "goals": 1,
-          "assists": 2,
+          "assists": 3,
           "count": 1
         },
         {
@@ -20970,6 +21183,13 @@
         {
           "team": "Galatasaray",
           "player": "Rafael Leão",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Borussia Dortmund",
+          "player": "Ramy Bensebaini",
           "goals": 1,
           "assists": 0,
           "count": 1
@@ -21201,6 +21421,13 @@
           "count": 3
         },
         {
+          "team": "Inter",
+          "player": "Petar Sučić",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
           "team": "Real Betis",
           "player": "Abdessamad Ezzalzouli",
           "goals": 1,
@@ -21287,7 +21514,7 @@
         {
           "team": "Inter",
           "player": "Federico Dimarco",
-          "goals": 0,
+          "goals": 1,
           "assists": 2,
           "count": 2
         },
@@ -21448,13 +21675,6 @@
         {
           "team": "Porto",
           "player": "Pepê",
-          "goals": 1,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Inter",
-          "player": "Petar Sučić",
           "goals": 1,
           "assists": 2,
           "count": 2
@@ -21656,6 +21876,13 @@
           "count": 1
         },
         {
+          "team": "Borussia Dortmund",
+          "player": "Carney Chukwuemeka",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "RB Leipzig",
           "player": "Christopher Nkunku",
           "goals": 1,
@@ -21733,8 +21960,22 @@
           "count": 1
         },
         {
+          "team": "Borussia Dortmund",
+          "player": "Ethan Nwaneri",
+          "goals": 1,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "AS Roma",
           "player": "Evan N'Dicka",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Borussia Dortmund",
+          "player": "Fábio Silva",
           "goals": 0,
           "assists": 1,
           "count": 1
@@ -22050,7 +22291,7 @@
         {
           "team": "Inter",
           "player": "Marcus Thuram",
-          "goals": 4,
+          "goals": 6,
           "assists": 1,
           "count": 1
         },
@@ -22272,6 +22513,13 @@
           "count": 1
         },
         {
+          "team": "Borussia Dortmund",
+          "player": "Serhou Guirassy",
+          "goals": 6,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "RC Lens",
           "player": "Skoras",
           "goals": 0,
@@ -22420,9 +22668,9 @@
         },
         {
           "week": 6,
-          "matches": 4,
-          "goals": 16,
-          "assists": 10,
+          "matches": 5,
+          "goals": 24,
+          "assists": 15,
           "penalties": 3,
           "ownGoals": 1
         }
@@ -22450,7 +22698,7 @@
         },
         {
           "week": 6,
-          "assists": 10
+          "assists": 15
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
