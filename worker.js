@@ -1,6 +1,6 @@
 // Deploy as a Cloudflare Worker (ES module). All credentials are secret bindings.
 const REPO="erkanerden01-ui/simulation-leagues", BRANCH="main";
-const ORIGIN="https://erkanerden01-ui.github.io";
+const ORIGINS=new Set(["https://erkanerden01-ui.github.io","https://simulation-leagues.pages.dev"]);
 const TYPES=new Set(["Normal","Penaltı","Frikik","Kendi kalesine"]);
 class Problem extends Error {constructor(status,message){super(message);this.status=status}}
 function check(v,message,status=400){if(!v)throw new Problem(status,message)}
@@ -77,18 +77,19 @@ async function gh(env,path,method="GET",body,raw=false){
  if(!res.ok)throw new Problem(res.status===409||res.status===422?409:502,"GitHub kaydı tamamlanamadı. Sonuçları yenileyip tekrar deneyin.");
  return raw?res.text():res.json();
 }
-const cors={"Access-Control-Allow-Origin":ORIGIN,"Access-Control-Allow-Methods":"POST, OPTIONS","Access-Control-Allow-Headers":"Authorization, Content-Type","Cache-Control":"no-store","Vary":"Origin","X-Content-Type-Options":"nosniff"};
-function json(value,status=200){return new Response(JSON.stringify(value),{status,headers:{...cors,"Content-Type":"application/json; charset=utf-8"}})}
+const cors={"Access-Control-Allow-Methods":"POST, OPTIONS","Access-Control-Allow-Headers":"Authorization, Content-Type","Cache-Control":"no-store","Vary":"Origin","X-Content-Type-Options":"nosniff"};
 export default {async fetch(req,env){
+ const origin=req.headers.get("Origin"),headers={...cors,...(ORIGINS.has(origin)?{"Access-Control-Allow-Origin":origin}:{})};
+ const json=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:{...headers,"Content-Type":"application/json; charset=utf-8"}});
  try{
-   check(req.headers.get("Origin")===ORIGIN,"Erişim reddedildi.",403);
-   if(req.method==="OPTIONS")return new Response(null,{status:204,headers:cors});
+   check(ORIGINS.has(origin),"Erişim reddedildi.",403);
+   if(req.method==="OPTIONS")return new Response(null,{status:204,headers});
    const path=new URL(req.url).pathname;
    check(req.method==="POST"&&["/check","/submit","/roster"].includes(path),"Bulunamadı.",404);
    check(env.GITHUB_TOKEN&&env.EDITOR_KEY,"Servis henüz yapılandırılmadı.",503);
    check(await equalKey(req.headers.get("Authorization")?.replace(/^Bearer /,""),env.EDITOR_KEY),"Bağlantı geçersiz veya iptal edilmiş.",401);
-   const branch=await gh(env,"/git/ref/heads/"+BRANCH),head=branch.object.sha;
    if(path==="/check")return json({ok:true,fullRoster:true,missedPenalties:true,editMatches:true});
+   const branch=await gh(env,"/git/ref/heads/"+BRANCH),head=branch.object.sha;
    check(Number(req.headers.get("Content-Length")||0)<=65536,"İstek çok büyük.",413);
    const raw=await req.text();check(raw.length<=65536,"İstek çok büyük.",413);
    let input;try{input=JSON.parse(raw)}catch{throw new Problem(400,"Geçersiz kayıt.")}
