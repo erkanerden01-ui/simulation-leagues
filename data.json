@@ -19044,12 +19044,194 @@
           "week": 6,
           "home": "AS Roma",
           "away": "Sporting CP",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "s4wod0rfMaI",
           "videoTitle": "AS Roma - Sporting CP | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
           "videoPublication": "upcoming",
           "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-14T18:30:00.000Z"
+          "videoScheduledAt": "2026-12-14T18:30:00.000Z",
+          "homeGoals": 5,
+          "awayGoals": 3,
+          "playerStats": [
+            {
+              "team": "Sporting CP",
+              "player": "Luis Guilherme",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Sporting CP",
+              "player": "Maximiliano Araújo",
+              "goals": 0,
+              "assists": 3
+            },
+            {
+              "team": "AS Roma",
+              "player": "Rodrigo Mora",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "AS Roma",
+              "player": "Matías Soulé",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Sporting CP",
+              "player": "Luis Suárez",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "AS Roma",
+              "player": "Donyell Malen",
+              "goals": 2,
+              "assists": 1
+            },
+            {
+              "team": "AS Roma",
+              "player": "Paulo Dybala",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "AS Roma",
+              "player": "Bryan Cristante",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Sporting CP",
+              "scorerTeam": "Sporting CP",
+              "scorer": "Luis Guilherme",
+              "assist": "Maximiliano Araújo",
+              "type": "Normal",
+              "score": "0-1"
+            },
+            {
+              "team": "AS Roma",
+              "scorerTeam": "AS Roma",
+              "scorer": "Rodrigo Mora",
+              "assist": "Matías Soulé",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Sporting CP",
+              "scorerTeam": "Sporting CP",
+              "scorer": "Luis Suárez",
+              "assist": "Maximiliano Araújo",
+              "type": "Normal",
+              "score": "1-2"
+            },
+            {
+              "team": "Sporting CP",
+              "scorerTeam": "Sporting CP",
+              "scorer": "Luis Guilherme",
+              "assist": "Maximiliano Araújo",
+              "type": "Normal",
+              "score": "1-3"
+            },
+            {
+              "team": "AS Roma",
+              "scorerTeam": "AS Roma",
+              "scorer": "Donyell Malen",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "2-3"
+            },
+            {
+              "team": "AS Roma",
+              "scorerTeam": "AS Roma",
+              "scorer": "Paulo Dybala",
+              "assist": "Donyell Malen",
+              "type": "Normal",
+              "score": "3-3"
+            },
+            {
+              "team": "AS Roma",
+              "scorerTeam": "AS Roma",
+              "scorer": "Paulo Dybala",
+              "assist": "Rodrigo Mora",
+              "type": "Normal",
+              "score": "4-3"
+            },
+            {
+              "team": "AS Roma",
+              "scorerTeam": "AS Roma",
+              "scorer": "Donyell Malen",
+              "assist": "Bryan Cristante",
+              "type": "Normal",
+              "score": "5-3"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 7,
+          "unassisted": 1,
+          "rosterSnapshots": {
+            "AS Roma": [
+              "Donyell Malen",
+              "Matías Soulé",
+              "Wesley",
+              "Nahuel Molina",
+              "Mario Hermoso",
+              "Manu Koné",
+              "Niccolò Pisilli",
+              "Evan N'Dicka",
+              "Daniele Ghilardi",
+              "Lorenzo Pellegrini",
+              "Paulo Dybala",
+              "Pierluigi Gollini",
+              "Mile Svilar",
+              "Giorgio De Marzi",
+              "Devyne Rensch",
+              "Konstantinos Koulierakis",
+              "Gianluca Mancini",
+              "Leonardo Balerdi",
+              "Emanuele Lulli",
+              "Bryan Cristante",
+              "Marten de Roon",
+              "Santiago Castro",
+              "Antonio Arena",
+              "Rodrigo Mora"
+            ],
+            "Sporting CP": [
+              "Luis Suárez",
+              "Geny Catamo",
+              "Nestory Irankunda",
+              "Rodrigo Salazar",
+              "Doumbia",
+              "J. Simões",
+              "Fotis Ioannidis",
+              "Jesse Derry",
+              "Rui Silva",
+              "Kaique Pereira",
+              "Diego Callai",
+              "Sergi Altimira",
+              "Zeno Debast",
+              "Giorgos Vagiannidis",
+              "Moncef Zekri",
+              "Iván Fresneda",
+              "Gonçalo Inácio",
+              "Ibrahima Ba",
+              "Eduardo Quaresma",
+              "Silas Andersen",
+              "Maximiliano Araújo",
+              "Pedro Lima",
+              "Samuel Justo",
+              "Nuno Santos",
+              "Luis Guilherme"
+            ]
+          },
+          "recordedAt": "2026-12-14T19:53:55.498Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "ucl-6-5",
@@ -20879,6 +21061,20 @@
           "count": 6
         },
         {
+          "team": "AS Roma",
+          "player": "Donyell Malen",
+          "goals": 6,
+          "assists": 2,
+          "count": 6
+        },
+        {
+          "team": "Sporting CP",
+          "player": "Luis Suárez",
+          "goals": 6,
+          "assists": 1,
+          "count": 6
+        },
+        {
           "team": "Inter",
           "player": "Marcus Thuram",
           "goals": 6,
@@ -20949,13 +21145,6 @@
           "count": 5
         },
         {
-          "team": "Sporting CP",
-          "player": "Luis Suárez",
-          "goals": 5,
-          "assists": 1,
-          "count": 5
-        },
-        {
           "team": "Slavia Prag",
           "player": "Mojmír Chytil",
           "goals": 5,
@@ -20995,13 +21184,6 @@
           "player": "Deniz Undav",
           "goals": 4,
           "assists": 0,
-          "count": 4
-        },
-        {
-          "team": "AS Roma",
-          "player": "Donyell Malen",
-          "goals": 4,
-          "assists": 1,
           "count": 4
         },
         {
@@ -21271,6 +21453,13 @@
           "count": 2
         },
         {
+          "team": "Sporting CP",
+          "player": "Luis Guilherme",
+          "goals": 2,
+          "assists": 0,
+          "count": 2
+        },
+        {
           "team": "Como",
           "player": "Luis Milla",
           "goals": 2,
@@ -21315,6 +21504,13 @@
         {
           "team": "PSG",
           "player": "Nuno Mendes",
+          "goals": 2,
+          "assists": 1,
+          "count": 2
+        },
+        {
+          "team": "AS Roma",
+          "player": "Paulo Dybala",
           "goals": 2,
           "assists": 1,
           "count": 2
@@ -21855,7 +22051,7 @@
           "team": "AS Roma",
           "player": "Matías Soulé",
           "goals": 1,
-          "assists": 2,
+          "assists": 3,
           "count": 1
         },
         {
@@ -22024,6 +22220,13 @@
           "player": "Robert Ljubičić",
           "goals": 1,
           "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "AS Roma",
+          "player": "Rodrigo Mora",
+          "goals": 1,
+          "assists": 1,
           "count": 1
         },
         {
@@ -22232,6 +22435,20 @@
           "count": 3
         },
         {
+          "team": "AS Roma",
+          "player": "Matías Soulé",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Sporting CP",
+          "player": "Maximiliano Araújo",
+          "goals": 0,
+          "assists": 3,
+          "count": 3
+        },
+        {
           "team": "Sporting CP",
           "player": "Nestory Irankunda",
           "goals": 1,
@@ -22333,6 +22550,13 @@
           "team": "Arsenal",
           "player": "Declan Rice",
           "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "AS Roma",
+          "player": "Donyell Malen",
+          "goals": 6,
           "assists": 2,
           "count": 2
         },
@@ -22487,13 +22711,6 @@
           "team": "Manchester United",
           "player": "Matheus Cunha",
           "goals": 2,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "AS Roma",
-          "player": "Matías Soulé",
-          "goals": 1,
           "assists": 2,
           "count": 2
         },
@@ -22736,6 +22953,13 @@
           "count": 1
         },
         {
+          "team": "AS Roma",
+          "player": "Bryan Cristante",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
           "team": "Manchester United",
           "player": "Bryan Mbeumo",
           "goals": 7,
@@ -22781,13 +23005,6 @@
           "team": "Liverpool",
           "player": "Dominik Szoboszlai",
           "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "AS Roma",
-          "player": "Donyell Malen",
-          "goals": 4,
           "assists": 1,
           "count": 1
         },
@@ -23137,7 +23354,7 @@
         {
           "team": "Sporting CP",
           "player": "Luis Suárez",
-          "goals": 5,
+          "goals": 6,
           "assists": 1,
           "count": 1
         },
@@ -23305,7 +23522,7 @@
         {
           "team": "AS Roma",
           "player": "Paulo Dybala",
-          "goals": 0,
+          "goals": 2,
           "assists": 1,
           "count": 1
         },
@@ -23334,6 +23551,13 @@
           "team": "Barcelona",
           "player": "Rodri",
           "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "AS Roma",
+          "player": "Rodrigo Mora",
+          "goals": 1,
           "assists": 1,
           "count": 1
         },
@@ -23528,10 +23752,10 @@
         },
         {
           "week": 6,
-          "matches": 11,
-          "goals": 45,
-          "assists": 32,
-          "penalties": 5,
+          "matches": 12,
+          "goals": 53,
+          "assists": 39,
+          "penalties": 6,
           "ownGoals": 1
         }
       ],
@@ -23558,7 +23782,7 @@
         },
         {
           "week": 6,
-          "assists": 32
+          "assists": 39
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
