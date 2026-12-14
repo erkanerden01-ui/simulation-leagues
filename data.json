@@ -19521,31 +19521,45 @@
           "rosterSnapshots": {
             "Liverpool": [
               "Bradley Barcola",
-              "Florian Wirtz",
-              "Kostas Tsimikas",
-              "Alexis Mac Allister",
               "Alexander Isak",
-              "Joe Gomez",
+              "Alexis Mac Allister",
               "Víctor Muñoz",
               "Virgil van Dijk",
               "Lewis Koumas",
               "Rio Ngumoha",
-              "Jérémy Jacquet",
               "Dominik Szoboszlai",
               "Ryan Gravenberch",
               "Treymaurice Nyoni",
               "Alisson Becker",
               "Giorgi Mamardashvili",
               "Freddie Woodman",
-              "Milos Kerkez"
+              "Joe Gomez",
+              "Jérémy Jacquet",
+              "Milos Kerkez",
+              "Conor Bradley",
+              "Giovanni Leoni",
+              "Kostas Tsimikas",
+              "Jeremie Frimpong",
+              "Ronald Araújo",
+              "Luke Chambers",
+              "Florian Wirtz",
+              "James McConnell",
+              "Cody Gakpo",
+              "Hugo Ekitiké",
+              "Wataru Endo",
+              "Federico Chiesa",
+              "Isaac Mabaya",
+              "Vitezslav Jaros",
+              "Jayden Danns",
+              "Harvey Davies"
             ],
             "Porto": [
               "Samu",
-              "Pepê",
               "Borja Sainz",
-              "Gabri Veiga",
+              "Pepê",
               "Jakub Kiwior",
               "Victor Froholdt",
+              "Gabri Veiga",
               "Santiago Giménez",
               "Luís Gomes",
               "Pablo Rosario",
@@ -19557,11 +19571,29 @@
               "Nehuén Pérez",
               "Alberto Costa",
               "Souza",
-              "Martim Fernandes"
+              "Martim Fernandes",
+              "Francisco Moura",
+              "Inbeom Hwang",
+              "Alan Varela",
+              "Seko Fofana",
+              "William Gomes",
+              "André Silva",
+              "Oskar Pietuszewski"
             ]
           },
           "recordedAt": "2026-12-12T20:32:12.428Z",
-          "recordedBy": "match-editor"
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "updatedAt": "2026-12-14T13:02:22.235Z",
+          "updatedBy": "match-editor",
+          "missedPenalties": [
+            {
+              "team": "Liverpool",
+              "player": "Florian Wirtz",
+              "outcome": "missed",
+              "source": "match-editor"
+            }
+          ]
         },
         {
           "id": "ucl-6-16",
