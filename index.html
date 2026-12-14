@@ -22974,14 +22974,22 @@ function rank(kind,n,w=latestRankWeek(league)){const rows=dashRankRows(league,ki
 function rankPanel(k,n,more=false,w=dashWeek(league,k)){return `<section class="panel compact-ranking-panel">${head(k==='goals'?'Gol krallığı':'Asist krallığı',more?link(k,'Tümü'):weekStepper('ranking-week-'+k,dashWeeks(league,k),w,(k==='goals'?'Gol':'Asist')+' krallığı haftası'))}<div class="detail-week-bar"><span>Önceki haftaya göre</span><div class="movement-legend"><span class="up">${uiIcon("up")} Yükseldi</span><span class="down">${uiIcon("down")} Düştü</span><span class="same">${uiIcon("same")} Aynı</span><span>${uiIcon("none")} Önceki sıra yok</span></div></div><div class="compact-ranking-list" role="region" aria-label="${k==='goals'?'Gol':'Asist'} sıralaması" tabindex="0">${rank(k,n,w)}</div></section>`}
 function metric(label,num,sub){return `<div class="metric" data-adv-tone="${advancedTone(label)}"><div class="eyebrow">${label}</div><div class="num">${esc(num)}</div><small>${esc(sub)}</small></div>`}
 const dashboardWeeks={},dashboardMobile={league:'sl'};let pendingMatchWeek=null,standingsWeeks={};
+function currentLeagueWeek(d,key){
+ const all=d.leagues[key].matches||[],weeks=[...new Set(all.map(m=>m.week))].sort((a,b)=>a-b);
+ if(!weeks.length)return 0;
+ const latest=Math.max(0,...all.filter(fin).map(m=>m.week));
+ const active=weeks.find(w=>w>=latest&&all.some(m=>m.week===w&&!fin(m)));
+ return active??weeks.at(-1);
+}
 function dashWeeks(key,kind){
  const l=D.leagues[key], all=l.matches||[];
  const rows=kind==="matches"?all:all.filter(fin);
- return [...new Set(rows.map(m=>m.week))].sort((a,b)=>a-b);
+ const weeks=rows.map(m=>m.week);if(kind==="standings"){const current=currentLeagueWeek(D,key);if(current)weeks.push(current)}
+ return [...new Set(weeks)].sort((a,b)=>a-b);
 }
 function dashWeek(key,kind){
  const id=key+"-"+kind, weeks=dashWeeks(key,kind);
- const latest=Math.max(0,...D.leagues[key].matches.filter(fin).map(m=>m.week));
+ const latest=kind==="standings"||kind==="matches"?currentLeagueWeek(D,key):Math.max(0,...D.leagues[key].matches.filter(fin).map(m=>m.week));
  if(!weeks.includes(dashboardWeeks[id]))dashboardWeeks[id]=weeks.includes(latest)?latest:weeks.at(-1)||0;
  return dashboardWeeks[id];
 }
@@ -23019,13 +23027,13 @@ function dashBody(key,kind,w){
  return kind==="standings"?dashTable(key,w):kind==="matches"?dashMatches(key,w):dashRanking(key,kind,w);
 }
 function leagueBand(key){
- const l=D.leagues[key],finished=l.matches.filter(fin),latest=Math.max(0,...finished.map(m=>m.week)),name=key==="sl"?"Trendyol Süper Lig":"UEFA Şampiyonlar Ligi";
+ const l=D.leagues[key],latest=currentLeagueWeek(D,key),name=key==="sl"?"Trendyol Süper Lig":"UEFA Şampiyonlar Ligi";
  return '<div class="league-band" data-league="'+key+'" style="--da:'+esc(l.accent)+'"><div class="band-main"><span class="band-symbol" aria-hidden="true">'+competitionMark(key)+'</span><span class="band-name">'+name+'</span></div><div class="band-meta"><span><b>'+latest+'. hafta</b></span></div><a class="band-link" href="#'+key+'/standings" aria-label="'+name+' ayrıntıları">Lig merkezi ›</a></div>';
 }
 function weekStepper(id,weeks,selected,label,compact=false){const i=weeks.indexOf(selected),disabled=weeks.length===0;return '<div class="week-stepper'+(compact?' compact':'')+'" id="'+esc(id)+'" role="group" aria-label="'+esc(label)+'"><button type="button" id="'+esc(id)+'-prev" aria-label="Önceki hafta" title="Önceki hafta"'+(disabled||i<=0?' disabled':'')+'><span aria-hidden="true">‹</span></button><span id="'+esc(id)+'-value" class="week-stepper-value" aria-live="polite">'+(i<0?'—':esc(selected)+(compact?'. hf':'. hafta'))+'</span><button type="button" id="'+esc(id)+'-next" aria-label="Sonraki hafta" title="Sonraki hafta"'+(disabled||i<0||i>=weeks.length-1?' disabled':'')+'><span aria-hidden="true">›</span></button></div>'}
 function bindWeekStepper(id,weeks,selected,onChange,compact=false){let index=weeks.indexOf(selected);const prev=$(id+"-prev"),next=$(id+"-next"),value=$(id+"-value");if(!prev||!next||!value)return;const sync=()=>{prev.disabled=index<=0;next.disabled=index<0||index>=weeks.length-1;value.textContent=index<0?"—":weeks[index]+(compact?". hf":". hafta")};const move=delta=>{const i=index+delta;if(index<0||i<0||i>=weeks.length)return;index=i;sync();onChange(weeks[index])};prev.onclick=()=>move(-1);next.onclick=()=>move(1);sync()}
 function dashPanel(key,kind){
- const l=D.leagues[key],id=key+"-"+kind,w=dashWeek(key,kind),title={standings:"Puan durumu",matches:"Son maçlar",goals:"Gol krallığı",assists:"Asist krallığı"}[kind],name=key==="sl"?"Trendyol Süper Lig":"Şampiyonlar Ligi";
+ const l=D.leagues[key],id=key+"-"+kind,w=dashWeek(key,kind),title={standings:"Puan durumu",matches:"Fikstür",goals:"Gol krallığı",assists:"Asist krallığı"}[kind],name=key==="sl"?"Trendyol Süper Lig":"Şampiyonlar Ligi";
  const stepper=weekStepper("dash-select-"+id,dashWeeks(key,kind),w,name+" "+title+" hafta seçimi",true);
  return '<section class="panel dash-panel" data-league="'+key+'" data-kind="'+kind+'" style="--da:'+esc(l.accent)+'"><div class="dash-head"><div class="dash-title"><span class="panel-symbol" aria-hidden="true">'+uiIcon(kind)+'</span><h2>'+title+'</h2></div><div class="dash-tools">'+stepper+'<a class="dash-open" id="dash-open-'+id+'" href="#'+key+'/'+kind+'" title="Tam sayfayı aç" aria-label="'+esc(name+' '+title+' tam sayfa')+'"><span class="open-word">Tümü </span>↗</a></div></div><div class="dash-body" id="dash-body-'+id+'" tabindex="0" role="region" aria-label="'+esc(name+' '+title)+'">'+dashBody(key,kind,w)+'</div></section>';
 }
@@ -23348,7 +23356,7 @@ function renderClubCenter(){
  if($("club-reset-sim"))$("club-reset-sim").onclick=()=>{clubSave("sim",{});renderClubCenter()};
 }
 
-function route(){let [a,b]=location.hash.slice(1).split('/');let next=D.leagues[a]?a:'sl';if(next!==league)week=null;league=next;if(b==='goals'||b==='assists')b='rankings';tab=tabs.some(t=>t[0]===b)?b:'overview';if(tab==='matches'&&pendingMatchWeek?.league===league){week=pendingMatchWeek.week;pendingMatchWeek=null;}render()}window.addEventListener('hashchange',()=>{closeTeamFixture();closePlayerStats();route()});bindTeamFixture();bindPlayerStats();document.addEventListener('error',e=>{if(e.target?.matches?.('.match-thumbnail img')){const cover=e.target.closest('.match-thumbnail');if(cover)cover.hidden=true}},true);route();if(location.protocol==='https:'||location.protocol==='http:'){
+function route(){const previousTab=tab;let [a,b]=location.hash.slice(1).split('/');let next=D.leagues[a]?a:'sl';if(next!==league)week=null;league=next;if(b==='goals'||b==='assists')b='rankings';tab=tabs.some(t=>t[0]===b)?b:'overview';if(tab==='overview'&&previousTab!=='overview'){for(const k of ['sl','ucl'])for(const kind of ['standings','matches'])delete dashboardWeeks[k+'-'+kind]}if(tab==='matches'&&pendingMatchWeek?.league===league){week=pendingMatchWeek.week;pendingMatchWeek=null;}render()}window.addEventListener('hashchange',()=>{closeTeamFixture();closePlayerStats();route()});bindTeamFixture();bindPlayerStats();document.addEventListener('error',e=>{if(e.target?.matches?.('.match-thumbnail img')){const cover=e.target.closest('.match-thumbnail');if(cover)cover.hidden=true}},true);route();if(location.protocol==='https:'||location.protocol==='http:'){
  let checking=false;
  const newest=(d,k)=>Math.max(0,...d.leagues[k].matches.filter(fin).map(m=>m.week));
 function retainPublishedVideos(previous,incoming){for(const [key,l] of Object.entries(previous.leagues||{})){const verified=new Map(l.matches.filter(m=>m.videoId&&m.videoPublication==="published"&&!m.videoUpcoming).map(m=>[m.id,m.videoId]));for(const m of incoming.leagues?.[key]?.matches||[]){if(verified.has(m.id)&&verified.get(m.id)===m.videoId&&m.videoPublication!=="published"){m.videoPublication="published";delete m.videoUpcoming;delete m.videoScheduledAt}}}return incoming}
@@ -23364,7 +23372,9 @@ function retainPublishedVideos(previous,incoming){for(const [key,l] of Object.en
    if(count(d)<count(D)||links(d)<links(D))return;
    for(const k of ['sl','ucl']){
     const old=newest(D,k),next=newest(d,k);
-    if(next>old){for(const kind of ['standings','matches','goals','assists']){const id=k+'-'+kind;if(dashboardWeeks[id]===old)dashboardWeeks[id]=next}if(standingsWeeks[k]===old)standingsWeeks[k]=next;if(league===k&&week===old)week=next;}
+    const oldCurrent=currentLeagueWeek(D,k),nextCurrent=currentLeagueWeek(d,k);
+    if(nextCurrent!==oldCurrent){for(const kind of ['standings','matches'])dashboardWeeks[k+'-'+kind]=nextCurrent;if(standingsWeeks[k]===oldCurrent)standingsWeeks[k]=nextCurrent;if(league===k&&week===oldCurrent)week=nextCurrent;}
+    if(next>old){for(const kind of ['goals','assists']){const id=k+'-'+kind;if(dashboardWeeks[id]===old)dashboardWeeks[id]=next}if(league===k&&week===old)week=next;}
    }
    const positions={};document.querySelectorAll('.dash-body').forEach(el=>positions[el.id]=el.scrollTop);
    D=d;route();if(fixtureSelection&&$("team-fixture-dialog").open)renderTeamFixture(fixtureSelection.key,fixtureSelection.team,true);if(playerSelection&&$("player-stat-dialog").open)renderPlayerStats(playerSelection.key,playerSelection.team,playerSelection.player,true);for(const [id,top] of Object.entries(positions)){const el=$(id);if(el)el.scrollTop=top}
