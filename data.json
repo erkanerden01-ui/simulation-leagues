@@ -20307,12 +20307,112 @@
           "week": 6,
           "home": "Real Betis",
           "away": "Como",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "5rcncVRSvxI",
           "videoTitle": "Real Betis - Como 1907 | FC 27 Şampiyonlar Ligi Simülasyonu | 6. Hafta",
           "videoPublication": "upcoming",
           "videoUpcoming": true,
-          "videoScheduledAt": "2026-12-15T15:30:00.000Z"
+          "videoScheduledAt": "2026-12-15T15:30:00.000Z",
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "playerStats": [
+            {
+              "team": "Real Betis",
+              "player": "Isco",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Real Betis",
+              "player": "Antony",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Real Betis",
+              "scorerTeam": "Real Betis",
+              "scorer": "Isco",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "1-0"
+            },
+            {
+              "team": "Real Betis",
+              "scorerTeam": "Real Betis",
+              "scorer": "Antony",
+              "assist": "Isco",
+              "type": "Normal",
+              "score": "2-0"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 1,
+          "unassisted": 1,
+          "rosterSnapshots": {
+            "Real Betis": [
+              "Troy Parrott",
+              "Fran García",
+              "Antony",
+              "Juan Camilo Hernández",
+              "Abdessamad Ezzalzouli",
+              "Álvaro Vallés",
+              "Diego Conde",
+              "Héctor Bellerín",
+              "Diego Llorente",
+              "Natan",
+              "Marc Bartra",
+              "Ángel Ortiz",
+              "Valentín Gómez",
+              "Junior Firpo",
+              "Facundo Bernal",
+              "Pablo Fornals",
+              "Iker Losada",
+              "Álvaro Fidalgo",
+              "Rodrigo Riquelme",
+              "Nelson Deossa",
+              "Giovani Lo Celso",
+              "Marc Roca",
+              "Isco",
+              "Dani Ceballos",
+              "Aitor Ruibal"
+            ],
+            "Como": [
+              "Anastasios Douvikas",
+              "Nico Paz",
+              "Luis Milla",
+              "Assane Diao",
+              "Martin Baturina",
+              "Lucas Da Cunha",
+              "Jean Butez",
+              "Robert Sánchez",
+              "Marc-Oliver Kempf",
+              "Àlex Valle",
+              "Jacobo Ramón",
+              "Alberto Dossena",
+              "Kaiki Bruno",
+              "Yan Couto",
+              "Ivan Smolčić",
+              "Trevoh Chalobah",
+              "Máximo Perrone",
+              "Maxence Caqueret",
+              "Samuele Ricci",
+              "Mattia Liberali",
+              "Moise Kean",
+              "Lorenzo Ginelli",
+              "Federico Grilli",
+              "Riccardo Cassano",
+              "Matteo Papaccioli",
+              "Cristian Mazzara"
+            ]
+          },
+          "recordedAt": "2026-12-15T19:38:54.357Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "ucl-6-11",
@@ -22510,6 +22610,13 @@
           "count": 1
         },
         {
+          "team": "Real Betis",
+          "player": "Antony",
+          "goals": 1,
+          "assists": 2,
+          "count": 1
+        },
+        {
           "team": "Lille",
           "player": "Ayase Ueda",
           "goals": 1,
@@ -22745,6 +22852,13 @@
           "player": "Iliman Ndiaye",
           "goals": 1,
           "assists": 0,
+          "count": 1
+        },
+        {
+          "team": "Real Betis",
+          "player": "Isco",
+          "goals": 1,
+          "assists": 2,
           "count": 1
         },
         {
@@ -23375,7 +23489,7 @@
         {
           "team": "Real Betis",
           "player": "Antony",
-          "goals": 0,
+          "goals": 1,
           "assists": 2,
           "count": 2
         },
@@ -23480,6 +23594,13 @@
         {
           "team": "Sporting CP",
           "player": "Geny Catamo",
+          "goals": 1,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Real Betis",
+          "player": "Isco",
           "goals": 1,
           "assists": 2,
           "count": 2
@@ -24040,13 +24161,6 @@
         {
           "team": "Feyenoord",
           "player": "Ignacio Ferri",
-          "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Real Betis",
-          "player": "Isco",
           "goals": 0,
           "assists": 1,
           "count": 1
@@ -24669,10 +24783,10 @@
         },
         {
           "week": 6,
-          "matches": 15,
-          "goals": 70,
-          "assists": 54,
-          "penalties": 6,
+          "matches": 16,
+          "goals": 72,
+          "assists": 55,
+          "penalties": 7,
           "ownGoals": 1
         }
       ],
@@ -24699,7 +24813,7 @@
         },
         {
           "week": 6,
-          "assists": 54
+          "assists": 55
         }
       ],
       "source": "Simulation_Leagues_UCL_2026-27_1-4_Hafta_Tam_Arsiv(1).xlsx",
