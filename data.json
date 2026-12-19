@@ -9196,11 +9196,150 @@
           "week": 15,
           "home": "Çaykur Rizespor",
           "away": "Başakşehir",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "30CN6457V3Y",
           "videoTitle": "Çaykur Rizespor - Başakşehir | FC 27 Süper Lig Simülasyonu | 15. Hafta",
           "videoPublication": "unknown",
-          "videoScheduledAt": "2026-12-15T20:00:00.000Z"
+          "videoScheduledAt": "2026-12-15T20:00:00.000Z",
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "playerStats": [
+            {
+              "team": "Başakşehir",
+              "player": "Eldor Shomurodov",
+              "goals": 1,
+              "assists": 2
+            },
+            {
+              "team": "Başakşehir",
+              "player": "Davie Selke",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Başakşehir",
+              "player": "Andreas Skov Olsen",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Çaykur Rizespor",
+              "player": "Gennaro Borrelli",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Başakşehir",
+              "scorerTeam": "Başakşehir",
+              "scorer": "Eldor Shomurodov",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "0-1"
+            },
+            {
+              "team": "Başakşehir",
+              "scorerTeam": "Başakşehir",
+              "scorer": "Davie Selke",
+              "assist": "Eldor Shomurodov",
+              "type": "Normal",
+              "score": "0-2"
+            },
+            {
+              "team": "Başakşehir",
+              "scorerTeam": "Başakşehir",
+              "scorer": "Andreas Skov Olsen",
+              "assist": "Eldor Shomurodov",
+              "type": "Normal",
+              "score": "0-3"
+            },
+            {
+              "team": "Çaykur Rizespor",
+              "scorerTeam": "Çaykur Rizespor",
+              "scorer": "Gennaro Borrelli",
+              "assist": null,
+              "type": "Normal",
+              "score": "1-3"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 2,
+          "unassisted": 2,
+          "rosterSnapshots": {
+            "Çaykur Rizespor": [
+              "Ali Sowe",
+              "Ahmed Kutucu",
+              "Qazim Laçi",
+              "Emrecan Bulut",
+              "Ibrahim Olawoyin",
+              "Adedire Mebude",
+              "V. Mihăilă",
+              "Moussa Diakité",
+              "T. Şahin",
+              "Iustin Doicaru",
+              "Attila Mocsi",
+              "Can Bozdoğan",
+              "Dal Varesanovic",
+              "Efe Doğan",
+              "Emirhan Yılmaz",
+              "Gennaro Borrelli",
+              "Khusniddin Alikulov",
+              "Mithat Pala",
+              "Modibo Sagnan",
+              "Mustafa Coşkun Tosun",
+              "Siaka Bakayoko",
+              "Taylan Antalyalı",
+              "Tayyip Talha Sanuç",
+              "Umut Erdem",
+              "Yahia Fofana",
+              "Yakup Ayan",
+              "Zafer Görgen",
+              "Zakaria Ariss"
+            ],
+            "Başakşehir": [
+              "Eldor Shomurodov",
+              "Andreas Skov Olsen",
+              "Davie Selke",
+              "Ivan Brnić",
+              "Umut Bozok",
+              "Edin Višća",
+              "Michał Karbownik",
+              "Bantic",
+              "Jakub Kamiński",
+              "Volkan Babacan",
+              "Muhammed Şengezer",
+              "Luca Stancic",
+              "Ege Öztürk",
+              "Deniz Dilmen",
+              "Jerome Opoku",
+              "Onur Bulut",
+              "Hamza Güreler",
+              "Christopher Operi",
+              "Emin Bayram",
+              "Ömer Doğan",
+              "Ousseynou Ba",
+              "Yiğit Fidan",
+              "Saba Kharebashvili",
+              "Ömer Ali Şahiner",
+              "Efe Arda Koyuncu",
+              "Onur Ergün",
+              "Yusuf Sarı",
+              "Olivier Kemen",
+              "Abbosbek Fayzullaev",
+              "Jakub Kałuziński",
+              "Berkay Özcan",
+              "Umut Güneş",
+              "Batuhan Çelik",
+              "Bertuğ Yıldırım"
+            ]
+          },
+          "recordedAt": "2026-12-19T07:00:37.925Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "sl-15-9",
@@ -10604,10 +10743,24 @@
           "count": 10
         },
         {
+          "team": "Başakşehir",
+          "player": "Eldor Shomurodov",
+          "goals": 9,
+          "assists": 7,
+          "count": 9
+        },
+        {
           "team": "Trabzonspor",
           "player": "Ernest Muçi",
           "goals": 9,
           "assists": 6,
+          "count": 9
+        },
+        {
+          "team": "Başakşehir",
+          "player": "Andreas Skov Olsen",
+          "goals": 9,
+          "assists": 5,
           "count": 9
         },
         {
@@ -10622,20 +10775,6 @@
           "player": "Mohamed Salah",
           "goals": 8,
           "assists": 7,
-          "count": 8
-        },
-        {
-          "team": "Başakşehir",
-          "player": "Eldor Shomurodov",
-          "goals": 8,
-          "assists": 5,
-          "count": 8
-        },
-        {
-          "team": "Başakşehir",
-          "player": "Andreas Skov Olsen",
-          "goals": 8,
-          "assists": 5,
           "count": 8
         },
         {
@@ -10723,6 +10862,13 @@
           "count": 4
         },
         {
+          "team": "Başakşehir",
+          "player": "Davie Selke",
+          "goals": 4,
+          "assists": 4,
+          "count": 4
+        },
+        {
           "team": "Samsunspor",
           "player": "Mohamed Bayo",
           "goals": 4,
@@ -10788,13 +10934,6 @@
         {
           "team": "Amed SK",
           "player": "Dia Saba",
-          "goals": 3,
-          "assists": 4,
-          "count": 3
-        },
-        {
-          "team": "Başakşehir",
-          "player": "Davie Selke",
           "goals": 3,
           "assists": 4,
           "count": 3
@@ -11463,6 +11602,13 @@
           "goals": 1,
           "assists": 0,
           "count": 1
+        },
+        {
+          "team": "Çaykur Rizespor",
+          "player": "Gennaro Borrelli",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
         }
       ],
       "assists": [
@@ -11479,6 +11625,13 @@
           "goals": 1,
           "assists": 8,
           "count": 8
+        },
+        {
+          "team": "Başakşehir",
+          "player": "Eldor Shomurodov",
+          "goals": 9,
+          "assists": 7,
+          "count": 7
         },
         {
           "team": "Trabzonspor",
@@ -11524,15 +11677,8 @@
         },
         {
           "team": "Başakşehir",
-          "player": "Eldor Shomurodov",
-          "goals": 8,
-          "assists": 5,
-          "count": 5
-        },
-        {
-          "team": "Başakşehir",
           "player": "Andreas Skov Olsen",
-          "goals": 8,
+          "goals": 9,
           "assists": 5,
           "count": 5
         },
@@ -11600,15 +11746,15 @@
           "count": 4
         },
         {
-          "team": "Amed SK",
-          "player": "Dia Saba",
-          "goals": 3,
+          "team": "Başakşehir",
+          "player": "Davie Selke",
+          "goals": 4,
           "assists": 4,
           "count": 4
         },
         {
-          "team": "Başakşehir",
-          "player": "Davie Selke",
+          "team": "Amed SK",
+          "player": "Dia Saba",
           "goals": 3,
           "assists": 4,
           "count": 4
@@ -12478,7 +12624,7 @@
         "12": 37,
         "13": 27,
         "14": 30,
-        "15": 30
+        "15": 32
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -12554,9 +12700,9 @@
           "assists": 30
         },
         "15": {
-          "matches": 8,
-          "goals": 32,
-          "assists": 30
+          "matches": 9,
+          "goals": 36,
+          "assists": 32
         }
       },
       "source": {
