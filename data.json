@@ -9207,10 +9207,153 @@
           "week": 15,
           "home": "Gaziantep FK",
           "away": "Beşiktaş",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "W98BDGjT8J8",
           "videoTitle": "Gaziantep FK - Beşiktaş | FC 27 Süper Lig Simülasyonu | 15. Hafta",
-          "videoPublication": "published"
+          "videoPublication": "published",
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "playerStats": [
+            {
+              "team": "Gaziantep FK",
+              "player": "Ogün Özçiçek",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Gaziantep FK",
+              "player": "Deian Sorescu",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Orkun Kökçü",
+              "goals": 1,
+              "assists": 1
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Dušan Vlahović",
+              "goals": 0,
+              "assists": 2
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Václav Černý",
+              "goals": 2,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Gaziantep FK",
+              "scorerTeam": "Gaziantep FK",
+              "scorer": "Ogün Özçiçek",
+              "assist": "Deian Sorescu",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Orkun Kökçü",
+              "assist": "Dušan Vlahović",
+              "type": "Normal",
+              "score": "1-1"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Václav Černý",
+              "assist": "Dušan Vlahović",
+              "type": "Normal",
+              "score": "1-2"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Václav Černý",
+              "assist": "Orkun Kökçü",
+              "type": "Normal",
+              "score": "1-3"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 4,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Gaziantep FK": [
+              "Alexandru Maxim",
+              "Trivante Vincent Stewart",
+              "Deian Sorescu",
+              "Halil Dervişoğlu",
+              "V. Gidado",
+              "Abena",
+              "Drissa Camara",
+              "Juninho Bacuna",
+              "Luis Perez",
+              "Arda Kızıldağ",
+              "Efe Sarikaya",
+              "Ulrich Meleke",
+              "Kacper Kozlowski",
+              "Mirza Cihan",
+              "Karamba Gassama",
+              "Serdar Dursun",
+              "Abakar Sylla",
+              "Sontje Hansen",
+              "Kerim Calhanoglu",
+              "Kacper Tobiasz",
+              "Enver Kulasin",
+              "Nazim Sangare",
+              "Ataberk Dadakdeniz",
+              "Ali Osman Kalin",
+              "Ogün Özçiçek",
+              "Sabahattin Destici",
+              "Cemilhan Aslan",
+              "İbrahim Kağan Alkış",
+              "Fuat Bavuk"
+            ],
+            "Beşiktaş": [
+              "Dušan Vlahović",
+              "Leandro Trossard",
+              "Václav Černý",
+              "Oh Hyeon Gyu",
+              "Orkun Kökçü",
+              "Ernest Poku",
+              "Emirhan Topçu",
+              "Rashica",
+              "J. Olaitan",
+              "Wilfred Ndidi",
+              "Emir Yaşar",
+              "Doğan Alemdar",
+              "Alexander Nübel",
+              "Amir Murillo",
+              "Rıdvan Yılmaz",
+              "Yasin Özcan",
+              "Tiago Djalo",
+              "Mustafa Azem Yortaç",
+              "Ümit Akdağ",
+              "Kassoum Ouattara",
+              "Emmanuel Agbadou",
+              "Taylan Bulut",
+              "Cumali Gürsel",
+              "Ozan Sevim",
+              "Salih Özcan",
+              "Fabio Miretti",
+              "İlhan Fakılı",
+              "Kartal Kayra Yılmaz",
+              "Mustafa Erhan Hekimoğlu",
+              "Ahmet Sami Bircan",
+              "Semih Kılıçsoy"
+            ]
+          },
+          "recordedAt": "2026-12-19T06:56:04.474Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "sl-16-1",
@@ -10443,7 +10586,7 @@
           "team": "Beşiktaş",
           "player": "Dušan Vlahović",
           "goals": 10,
-          "assists": 2,
+          "assists": 4,
           "count": 10
         },
         {
@@ -10589,6 +10732,13 @@
         {
           "team": "Çorum FK",
           "player": "Alexandros Kyziridis",
+          "goals": 4,
+          "assists": 3,
+          "count": 4
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Václav Černý",
           "goals": 4,
           "assists": 3,
           "count": 4
@@ -10756,7 +10906,7 @@
         },
         {
           "team": "Beşiktaş",
-          "player": "Václav Černý",
+          "player": "Orkun Kökçü",
           "goals": 2,
           "assists": 3,
           "count": 2
@@ -10979,15 +11129,15 @@
           "count": 1
         },
         {
-          "team": "Göztepe",
-          "player": "André Henrique",
+          "team": "Gaziantep FK",
+          "player": "Deian Sorescu",
           "goals": 1,
-          "assists": 2,
+          "assists": 3,
           "count": 1
         },
         {
-          "team": "Gaziantep FK",
-          "player": "Deian Sorescu",
+          "team": "Göztepe",
+          "player": "André Henrique",
           "goals": 1,
           "assists": 2,
           "count": 1
@@ -11023,13 +11173,6 @@
         {
           "team": "Çorum FK",
           "player": "Mame Thiam",
-          "goals": 1,
-          "assists": 2,
-          "count": 1
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Orkun Kökçü",
           "goals": 1,
           "assists": 2,
           "count": 1
@@ -11313,6 +11456,13 @@
           "goals": 1,
           "assists": 0,
           "count": 1
+        },
+        {
+          "team": "Gaziantep FK",
+          "player": "Ogün Özçiçek",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
         }
       ],
       "assists": [
@@ -11436,6 +11586,13 @@
           "count": 4
         },
         {
+          "team": "Beşiktaş",
+          "player": "Dušan Vlahović",
+          "goals": 10,
+          "assists": 4,
+          "count": 4
+        },
+        {
           "team": "Fenerbahçe",
           "player": "Mason Greenwood",
           "goals": 9,
@@ -11548,6 +11705,13 @@
           "count": 3
         },
         {
+          "team": "Beşiktaş",
+          "player": "Václav Černý",
+          "goals": 4,
+          "assists": 3,
+          "count": 3
+        },
+        {
           "team": "Çorum FK",
           "player": "Cengiz Ünder",
           "goals": 2,
@@ -11556,7 +11720,7 @@
         },
         {
           "team": "Beşiktaş",
-          "player": "Václav Černý",
+          "player": "Orkun Kökçü",
           "goals": 2,
           "assists": 3,
           "count": 3
@@ -11604,6 +11768,13 @@
           "count": 3
         },
         {
+          "team": "Gaziantep FK",
+          "player": "Deian Sorescu",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
           "team": "Eyüpspor",
           "player": "Charles Raux-Yao",
           "goals": 0,
@@ -11621,13 +11792,6 @@
           "team": "Kasımpaşa",
           "player": "Adrian Benedyczak",
           "goals": 14,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Dušan Vlahović",
-          "goals": 10,
           "assists": 2,
           "count": 2
         },
@@ -11723,13 +11887,6 @@
           "count": 2
         },
         {
-          "team": "Gaziantep FK",
-          "player": "Deian Sorescu",
-          "goals": 1,
-          "assists": 2,
-          "count": 2
-        },
-        {
           "team": "Çaykur Rizespor",
           "player": "Ibrahim Olawoyin",
           "goals": 1,
@@ -11760,13 +11917,6 @@
         {
           "team": "Çorum FK",
           "player": "Mame Thiam",
-          "goals": 1,
-          "assists": 2,
-          "count": 2
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Orkun Kökçü",
           "goals": 1,
           "assists": 2,
           "count": 2
@@ -12328,7 +12478,7 @@
         "12": 37,
         "13": 27,
         "14": 30,
-        "15": 26
+        "15": 30
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -12404,9 +12554,9 @@
           "assists": 30
         },
         "15": {
-          "matches": 7,
-          "goals": 28,
-          "assists": 26
+          "matches": 8,
+          "goals": 32,
+          "assists": 30
         }
       },
       "source": {
