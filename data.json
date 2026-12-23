@@ -10769,10 +10769,193 @@
           "week": 16,
           "home": "Trabzonspor",
           "away": "Kocaelispor",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "j3NgizZ2RPw",
           "videoTitle": "Trabzonspor - Kocaelispor | FC 27 Süper Lig Simülasyonu | 16. Hafta",
-          "videoPublication": "unknown"
+          "videoPublication": "unknown",
+          "homeGoals": 6,
+          "awayGoals": 1,
+          "playerStats": [
+            {
+              "team": "Trabzonspor",
+              "player": "Aral Şimşir",
+              "goals": 3,
+              "assists": 1
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Stefan Savic",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Ozan Tufan",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Ruslan Malinovskyi",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Mohamed Salah",
+              "goals": 0,
+              "assists": 3
+            },
+            {
+              "team": "Kocaelispor",
+              "player": "Florian Ayé",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Kocaelispor",
+              "player": "Bruno Petkovic",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Trabzonspor",
+              "player": "Ali Habeşoğlu",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Aral Şimşir",
+              "assist": "Stefan Savic",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Aral Şimşir",
+              "assist": "Ozan Tufan",
+              "type": "Normal",
+              "score": "2-0"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Ruslan Malinovskyi",
+              "assist": "Mohamed Salah",
+              "type": "Normal",
+              "score": "3-0"
+            },
+            {
+              "team": "Kocaelispor",
+              "scorerTeam": "Kocaelispor",
+              "scorer": "Florian Ayé",
+              "assist": "Bruno Petkovic",
+              "type": "Normal",
+              "score": "3-1"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Ruslan Malinovskyi",
+              "assist": "Mohamed Salah",
+              "type": "Normal",
+              "score": "4-1"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Ali Habeşoğlu",
+              "assist": "Aral Şimşir",
+              "type": "Normal",
+              "score": "5-1"
+            },
+            {
+              "team": "Trabzonspor",
+              "scorerTeam": "Trabzonspor",
+              "scorer": "Aral Şimşir",
+              "assist": "Mohamed Salah",
+              "type": "Normal",
+              "score": "6-1"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 7,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Trabzonspor": [
+              "Ernest Muçi",
+              "Paul Onuachu",
+              "Mohamed Salah",
+              "Franculino",
+              "Aral Şimşir",
+              "Noah Saviolo",
+              "C. Nwaiwu",
+              "Metehan Mimaroğlu",
+              "Mustafa Eskihellaç",
+              "Ozan Tufan",
+              "Ahmet Doğan Yıldırım",
+              "Andre Onana",
+              "Onuralp Çevikkan",
+              "Erol Can Çolak",
+              "Samet Akaydin",
+              "Stefan Savic",
+              "Wagner Pina",
+              "Cenk Özkacar",
+              "Arseniy Batagov",
+              "Sidny Lopes Cabral",
+              "Batista Mendy",
+              "Okay Yokuşlu",
+              "Fabinho Tavares",
+              "Benjamin Bouchouari",
+              "Ruslan Malinovskyi",
+              "Tim Jabol-Folcarelli",
+              "Melih Kabasakal",
+              "Cihan Çanak",
+              "Umut Nayir",
+              "Ali Habeşoğlu"
+            ],
+            "Kocaelispor": [
+              "Daniel Agyei",
+              "Gonçalo Santos Sousa",
+              "Makana Rudi Baku",
+              "Florian Ayé",
+              "Berkan Kutlu",
+              "Metehan Altunbaş",
+              "Aleksandar Jovanovic",
+              "Anfernee Jamal Dijksteel",
+              "Muharrem Cinan",
+              "Tanguy Zoukrou",
+              "Emir Ortakaya",
+              "Matej Maglica",
+              "Tobias Gulliksen",
+              "Bruno Petkovic",
+              "Manuel Luis Da Silva Cafumana",
+              "Hulusi Destici",
+              "Mahamadou Susoho Sisoho",
+              "Bedirhan Yıldız",
+              "Massadio Haidara",
+              "Uğur Kaan Yıldız",
+              "Haydar Karataş",
+              "Onurcan Piri",
+              "Mustafa Ege Bilim",
+              "Onur Öztonga",
+              "Rigoberto Rivas",
+              "Tayfur Bingöl",
+              "Serhat Öztaşdelen",
+              "Talha Polat"
+            ]
+          },
+          "recordedAt": "2026-12-23T20:49:17.518Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "sl-17-1",
@@ -11991,7 +12174,14 @@
           "team": "Trabzonspor",
           "player": "Mohamed Salah",
           "goals": 8,
-          "assists": 7,
+          "assists": 10,
+          "count": 8
+        },
+        {
+          "team": "Kocaelispor",
+          "player": "Florian Ayé",
+          "goals": 8,
+          "assists": 3,
           "count": 8
         },
         {
@@ -12018,13 +12208,6 @@
         {
           "team": "Fenerbahçe",
           "player": "Kerem Aktürkoğlu",
-          "goals": 7,
-          "assists": 3,
-          "count": 7
-        },
-        {
-          "team": "Kocaelispor",
-          "player": "Florian Ayé",
           "goals": 7,
           "assists": 3,
           "count": 7
@@ -12149,6 +12332,13 @@
           "count": 4
         },
         {
+          "team": "Trabzonspor",
+          "player": "Aral Şimşir",
+          "goals": 4,
+          "assists": 2,
+          "count": 4
+        },
+        {
           "team": "Samsunspor",
           "player": "Tanguy Coulibaly",
           "goals": 4,
@@ -12249,6 +12439,13 @@
         {
           "team": "Eyüpspor",
           "player": "Yusuf Barası",
+          "goals": 3,
+          "assists": 0,
+          "count": 3
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Ruslan Malinovskyi",
           "goals": 3,
           "assists": 0,
           "count": 3
@@ -12436,6 +12633,13 @@
           "count": 2
         },
         {
+          "team": "Trabzonspor",
+          "player": "Ali Habeşoğlu",
+          "goals": 2,
+          "assists": 0,
+          "count": 2
+        },
+        {
           "team": "Fenerbahçe",
           "player": "İrfan Can Kahveci",
           "goals": 1,
@@ -12520,6 +12724,13 @@
           "count": 1
         },
         {
+          "team": "Kocaelispor",
+          "player": "Bruno Petkovic",
+          "goals": 1,
+          "assists": 3,
+          "count": 1
+        },
+        {
           "team": "Göztepe",
           "player": "André Henrique",
           "goals": 1,
@@ -12562,22 +12773,8 @@
           "count": 1
         },
         {
-          "team": "Kocaelispor",
-          "player": "Bruno Petkovic",
-          "goals": 1,
-          "assists": 2,
-          "count": 1
-        },
-        {
           "team": "Kasımpaşa",
           "player": "Ali Yavuz Kol",
-          "goals": 1,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Aral Şimşir",
           "goals": 1,
           "assists": 1,
           "count": 1
@@ -12800,20 +12997,6 @@
           "count": 1
         },
         {
-          "team": "Trabzonspor",
-          "player": "Ali Habeşoğlu",
-          "goals": 1,
-          "assists": 0,
-          "count": 1
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Ruslan Malinovskyi",
-          "goals": 1,
-          "assists": 0,
-          "count": 1
-        },
-        {
           "team": "Eyüpspor",
           "player": "Seyfettin Anıl Yaşar",
           "goals": 1,
@@ -12858,6 +13041,13 @@
       ],
       "assists": [
         {
+          "team": "Trabzonspor",
+          "player": "Mohamed Salah",
+          "goals": 8,
+          "assists": 10,
+          "count": 10
+        },
+        {
           "team": "Galatasaray",
           "player": "Aleksey Batrakov",
           "goals": 6,
@@ -12884,13 +13074,6 @@
           "goals": 5,
           "assists": 8,
           "count": 8
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Mohamed Salah",
-          "goals": 8,
-          "assists": 7,
-          "count": 7
         },
         {
           "team": "Çorum FK",
@@ -13089,15 +13272,15 @@
           "count": 3
         },
         {
-          "team": "Fenerbahçe",
-          "player": "Kerem Aktürkoğlu",
-          "goals": 7,
+          "team": "Kocaelispor",
+          "player": "Florian Ayé",
+          "goals": 8,
           "assists": 3,
           "count": 3
         },
         {
-          "team": "Kocaelispor",
-          "player": "Florian Ayé",
+          "team": "Fenerbahçe",
+          "player": "Kerem Aktürkoğlu",
           "goals": 7,
           "assists": 3,
           "count": 3
@@ -13208,6 +13391,13 @@
           "count": 3
         },
         {
+          "team": "Kocaelispor",
+          "player": "Bruno Petkovic",
+          "goals": 1,
+          "assists": 3,
+          "count": 3
+        },
+        {
           "team": "Eyüpspor",
           "player": "Charles Raux-Yao",
           "goals": 0,
@@ -13245,6 +13435,13 @@
         {
           "team": "Eyüpspor",
           "player": "Bilal Boutobba",
+          "goals": 4,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Aral Şimşir",
           "goals": 4,
           "assists": 2,
           "count": 2
@@ -13341,13 +13538,6 @@
           "count": 2
         },
         {
-          "team": "Kocaelispor",
-          "player": "Bruno Petkovic",
-          "goals": 1,
-          "assists": 2,
-          "count": 2
-        },
-        {
           "team": "Erzurum FK",
           "player": "Guram Giorbelidze",
           "goals": 0,
@@ -13413,6 +13603,13 @@
         {
           "team": "Galatasaray",
           "player": "Ismail Jakobs",
+          "goals": 0,
+          "assists": 2,
+          "count": 2
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Ozan Tufan",
           "goals": 0,
           "assists": 2,
           "count": 2
@@ -13497,13 +13694,6 @@
         {
           "team": "Kasımpaşa",
           "player": "Ali Yavuz Kol",
-          "goals": 1,
-          "assists": 1,
-          "count": 1
-        },
-        {
-          "team": "Trabzonspor",
-          "player": "Aral Şimşir",
           "goals": 1,
           "assists": 1,
           "count": 1
@@ -13754,13 +13944,6 @@
           "count": 1
         },
         {
-          "team": "Trabzonspor",
-          "player": "Ozan Tufan",
-          "goals": 0,
-          "assists": 1,
-          "count": 1
-        },
-        {
           "team": "Konyaspor",
           "player": "R. Tóth",
           "goals": 0,
@@ -13913,6 +14096,13 @@
           "goals": 0,
           "assists": 1,
           "count": 1
+        },
+        {
+          "team": "Trabzonspor",
+          "player": "Stefan Savic",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
         }
       ],
       "statsWeek": 16,
@@ -13933,7 +14123,7 @@
         "13": 27,
         "14": 30,
         "15": 32,
-        "16": 29
+        "16": 36
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -14014,9 +14204,9 @@
           "assists": 32
         },
         "16": {
-          "matches": 8,
-          "goals": 37,
-          "assists": 29
+          "matches": 9,
+          "goals": 44,
+          "assists": 36
         }
       },
       "source": {
