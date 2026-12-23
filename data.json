@@ -10392,10 +10392,132 @@
           "week": 16,
           "home": "Beşiktaş",
           "away": "Çaykur Rizespor",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "FwYs_wPp1WY",
           "videoTitle": "Beşiktaş - Çaykur Rizespor | FC 27 Süper Lig Simülasyonu | 16. Hafta",
-          "videoPublication": "unknown"
+          "videoPublication": "unknown",
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "playerStats": [
+            {
+              "team": "Beşiktaş",
+              "player": "Václav Černý",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Dušan Vlahović",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Beşiktaş",
+              "player": "Orkun Kökçü",
+              "goals": 1,
+              "assists": 0
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Václav Černý",
+              "assist": null,
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Václav Černý",
+              "assist": "Dušan Vlahović",
+              "type": "Normal",
+              "score": "2-0"
+            },
+            {
+              "team": "Beşiktaş",
+              "scorerTeam": "Beşiktaş",
+              "scorer": "Orkun Kökçü",
+              "assist": null,
+              "type": "Penaltı",
+              "score": "3-0"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 1,
+          "unassisted": 2,
+          "rosterSnapshots": {
+            "Beşiktaş": [
+              "Dušan Vlahović",
+              "Leandro Trossard",
+              "Václav Černý",
+              "Oh Hyeon Gyu",
+              "Orkun Kökçü",
+              "Ernest Poku",
+              "Emirhan Topçu",
+              "Rashica",
+              "J. Olaitan",
+              "Wilfred Ndidi",
+              "Emir Yaşar",
+              "Doğan Alemdar",
+              "Alexander Nübel",
+              "Amir Murillo",
+              "Rıdvan Yılmaz",
+              "Yasin Özcan",
+              "Tiago Djalo",
+              "Mustafa Azem Yortaç",
+              "Ümit Akdağ",
+              "Kassoum Ouattara",
+              "Emmanuel Agbadou",
+              "Taylan Bulut",
+              "Cumali Gürsel",
+              "Ozan Sevim",
+              "Salih Özcan",
+              "Fabio Miretti",
+              "İlhan Fakılı",
+              "Kartal Kayra Yılmaz",
+              "Mustafa Erhan Hekimoğlu",
+              "Ahmet Sami Bircan",
+              "Semih Kılıçsoy"
+            ],
+            "Çaykur Rizespor": [
+              "Ali Sowe",
+              "Ahmed Kutucu",
+              "Qazim Laçi",
+              "Emrecan Bulut",
+              "Ibrahim Olawoyin",
+              "Adedire Mebude",
+              "V. Mihăilă",
+              "Moussa Diakité",
+              "T. Şahin",
+              "Iustin Doicaru",
+              "Attila Mocsi",
+              "Can Bozdoğan",
+              "Dal Varesanovic",
+              "Efe Doğan",
+              "Emirhan Yılmaz",
+              "Gennaro Borrelli",
+              "Khusniddin Alikulov",
+              "Mithat Pala",
+              "Modibo Sagnan",
+              "Mustafa Coşkun Tosun",
+              "Siaka Bakayoko",
+              "Taylan Antalyalı",
+              "Tayyip Talha Sanuç",
+              "Umut Erdem",
+              "Yahia Fofana",
+              "Yakup Ayan",
+              "Zafer Görgen",
+              "Zakaria Ariss"
+            ]
+          },
+          "recordedAt": "2026-12-23T20:33:03.274Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "sl-16-7",
@@ -11616,7 +11738,7 @@
           "team": "Beşiktaş",
           "player": "Dušan Vlahović",
           "goals": 10,
-          "assists": 4,
+          "assists": 5,
           "count": 10
         },
         {
@@ -11718,6 +11840,13 @@
           "count": 6
         },
         {
+          "team": "Beşiktaş",
+          "player": "Václav Černý",
+          "goals": 6,
+          "assists": 3,
+          "count": 6
+        },
+        {
           "team": "Kocaelispor",
           "player": "Makana Rudi Baku",
           "goals": 6,
@@ -11781,13 +11910,6 @@
           "count": 4
         },
         {
-          "team": "Beşiktaş",
-          "player": "Václav Černý",
-          "goals": 4,
-          "assists": 3,
-          "count": 4
-        },
-        {
           "team": "Fenerbahçe",
           "player": "Vedat Muriqi",
           "goals": 4,
@@ -11839,6 +11961,13 @@
         {
           "team": "Göztepe",
           "player": "Alexis Antunes",
+          "goals": 3,
+          "assists": 3,
+          "count": 3
+        },
+        {
+          "team": "Beşiktaş",
+          "player": "Orkun Kökçü",
           "goals": 3,
           "assists": 3,
           "count": 3
@@ -11923,13 +12052,6 @@
         {
           "team": "Çorum FK",
           "player": "Cengiz Ünder",
-          "goals": 2,
-          "assists": 3,
-          "count": 2
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Orkun Kökçü",
           "goals": 2,
           "assists": 3,
           "count": 2
@@ -12588,6 +12710,13 @@
           "count": 5
         },
         {
+          "team": "Beşiktaş",
+          "player": "Dušan Vlahović",
+          "goals": 10,
+          "assists": 5,
+          "count": 5
+        },
+        {
           "team": "Fenerbahçe",
           "player": "Romelu Lukaku",
           "goals": 6,
@@ -12640,13 +12769,6 @@
           "team": "Fenerbahçe",
           "player": "Mason Greenwood",
           "goals": 11,
-          "assists": 4,
-          "count": 4
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Dušan Vlahović",
-          "goals": 10,
           "assists": 4,
           "count": 4
         },
@@ -12749,6 +12871,13 @@
           "count": 3
         },
         {
+          "team": "Beşiktaş",
+          "player": "Václav Černý",
+          "goals": 6,
+          "assists": 3,
+          "count": 3
+        },
+        {
           "team": "Samsunspor",
           "player": "Mohamed Bayo",
           "goals": 4,
@@ -12758,13 +12887,6 @@
         {
           "team": "Çorum FK",
           "player": "Alexandros Kyziridis",
-          "goals": 4,
-          "assists": 3,
-          "count": 3
-        },
-        {
-          "team": "Beşiktaş",
-          "player": "Václav Černý",
           "goals": 4,
           "assists": 3,
           "count": 3
@@ -12784,15 +12906,15 @@
           "count": 3
         },
         {
-          "team": "Çorum FK",
-          "player": "Cengiz Ünder",
-          "goals": 2,
+          "team": "Beşiktaş",
+          "player": "Orkun Kökçü",
+          "goals": 3,
           "assists": 3,
           "count": 3
         },
         {
-          "team": "Beşiktaş",
-          "player": "Orkun Kökçü",
+          "team": "Çorum FK",
+          "player": "Cengiz Ünder",
           "goals": 2,
           "assists": 3,
           "count": 3
@@ -13565,7 +13687,7 @@
         "13": 27,
         "14": 30,
         "15": 32,
-        "16": 25
+        "16": 26
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -13646,9 +13768,9 @@
           "assists": 32
         },
         "16": {
-          "matches": 5,
-          "goals": 30,
-          "assists": 25
+          "matches": 6,
+          "goals": 33,
+          "assists": 26
         }
       },
       "source": {
