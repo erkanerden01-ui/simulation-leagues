@@ -10524,10 +10524,124 @@
           "week": 16,
           "home": "Gençlerbirliği",
           "away": "Çorum FK",
-          "status": "scheduled",
+          "status": "finished",
           "videoId": "pXbr43c36bE",
           "videoTitle": "Gençlerbirliği - Çorum FK | FC 27 Süper Lig Simülasyonu | 16. Hafta",
-          "videoPublication": "unknown"
+          "videoPublication": "unknown",
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "playerStats": [
+            {
+              "team": "Gençlerbirliği",
+              "player": "Salih Uçan",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Gençlerbirliği",
+              "player": "Pedro Pereira",
+              "goals": 0,
+              "assists": 1
+            },
+            {
+              "team": "Çorum FK",
+              "player": "Alexandros Kyziridis",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "team": "Çorum FK",
+              "player": "Markus Karlsbakk",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "goalEvents": [
+            {
+              "team": "Gençlerbirliği",
+              "scorerTeam": "Gençlerbirliği",
+              "scorer": "Salih Uçan",
+              "assist": "Pedro Pereira",
+              "type": "Normal",
+              "score": "1-0"
+            },
+            {
+              "team": "Çorum FK",
+              "scorerTeam": "Çorum FK",
+              "scorer": "Alexandros Kyziridis",
+              "assist": "Markus Karlsbakk",
+              "type": "Normal",
+              "score": "1-1"
+            }
+          ],
+          "goalEventsComplete": true,
+          "goalOrderKnown": true,
+          "ownGoals": 0,
+          "assists": 2,
+          "unassisted": 0,
+          "rosterSnapshots": {
+            "Gençlerbirliği": [
+              "Franco Daryl Tongya",
+              "Pedro Mendes",
+              "Sékou Koïta",
+              "Oğuzhan Ülgün",
+              "Tiago Gouveia",
+              "Abdurrahim Dursun",
+              "Adama Traore",
+              "Arda Çağan Çelik",
+              "Berk Deniz Çukurcu",
+              "Cheikh Niasse",
+              "Dimitrios Goutas",
+              "Fıratcan Üzüm",
+              "Furkan Ayaz Özcan",
+              "Gökhan Akkan",
+              "İrfan Can Eğribayat",
+              "Kevin Rodrigues",
+              "Metehan Baltacı",
+              "Muhammet Ensar Çavuşoğlu",
+              "Ousmane Diabate",
+              "Pedro Pereira",
+              "Prince Martor",
+              "Rafael Soares",
+              "Salih Uçan",
+              "Seyfi Toprak Kıskanç",
+              "Thalisson",
+              "Victor Orakpo",
+              "Yiğit Hamza Aydar",
+              "Zafer Göktuğ Erdem"
+            ],
+            "Çorum FK": [
+              "Jesús Andrés Ramírez",
+              "Cengiz Ünder",
+              "Alexandros Kyziridis",
+              "Youssoufa Moukoko",
+              "Ermin Mahmiç",
+              "Mohamed Diomande",
+              "E. Gürlük",
+              "Borza",
+              "Berat Özdemir",
+              "Mame Thiam",
+              "Marcos Felipe",
+              "Erhan Erentürk",
+              "Arif Şimşir",
+              "Çağlar Söyüncü",
+              "Serdar Saatçı",
+              "Alexandre Penetra",
+              "Hrvoje Smolcic",
+              "Arda Hilmi Şengül",
+              "Hüseyin Bulut",
+              "Cemali Sertel",
+              "Gökhan Sazdağı",
+              "Markus Karlsbakk",
+              "Ylber Ramadani",
+              "Ahmed Ildız",
+              "Fredy"
+            ]
+          },
+          "recordedAt": "2026-12-23T20:37:27.601Z",
+          "recordedBy": "match-editor",
+          "revision": 1,
+          "missedPenalties": []
         },
         {
           "id": "sl-16-8",
@@ -11882,6 +11996,13 @@
           "count": 5
         },
         {
+          "team": "Çorum FK",
+          "player": "Alexandros Kyziridis",
+          "goals": 5,
+          "assists": 3,
+          "count": 5
+        },
+        {
           "team": "Kocaelispor",
           "player": "Gonçalo Santos Sousa",
           "goals": 4,
@@ -11898,13 +12019,6 @@
         {
           "team": "Samsunspor",
           "player": "Mohamed Bayo",
-          "goals": 4,
-          "assists": 3,
-          "count": 4
-        },
-        {
-          "team": "Çorum FK",
-          "player": "Alexandros Kyziridis",
           "goals": 4,
           "assists": 3,
           "count": 4
@@ -12622,6 +12736,13 @@
           "goals": 1,
           "assists": 0,
           "count": 1
+        },
+        {
+          "team": "Gençlerbirliği",
+          "player": "Salih Uçan",
+          "goals": 1,
+          "assists": 0,
+          "count": 1
         }
       ],
       "assists": [
@@ -12878,15 +12999,15 @@
           "count": 3
         },
         {
-          "team": "Samsunspor",
-          "player": "Mohamed Bayo",
-          "goals": 4,
+          "team": "Çorum FK",
+          "player": "Alexandros Kyziridis",
+          "goals": 5,
           "assists": 3,
           "count": 3
         },
         {
-          "team": "Çorum FK",
-          "player": "Alexandros Kyziridis",
+          "team": "Samsunspor",
+          "player": "Mohamed Bayo",
           "goals": 4,
           "assists": 3,
           "count": 3
@@ -13667,6 +13788,20 @@
           "goals": 0,
           "assists": 1,
           "count": 1
+        },
+        {
+          "team": "Çorum FK",
+          "player": "Markus Karlsbakk",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
+        },
+        {
+          "team": "Gençlerbirliği",
+          "player": "Pedro Pereira",
+          "goals": 0,
+          "assists": 1,
+          "count": 1
         }
       ],
       "statsWeek": 16,
@@ -13687,7 +13822,7 @@
         "13": 27,
         "14": 30,
         "15": 32,
-        "16": 26
+        "16": 28
       },
       "notes": "1–12. haftaların 108 maç sonucu, 264 golü ve 238 asisti Excel arşivinden aktarılmıştır. 205 golün olay sırası kayıtlıdır; diğer 59 gol için yalnızca oyuncu toplamları biliniyor. 13. hafta fikstürü kısmen kayıtlıdır. Oyuncu isimleri kaynak dosyadaki şekliyle korunmuştur.",
       "fullHistory": true,
@@ -13768,9 +13903,9 @@
           "assists": 32
         },
         "16": {
-          "matches": 6,
-          "goals": 33,
-          "assists": 26
+          "matches": 7,
+          "goals": 35,
+          "assists": 28
         }
       },
       "source": {
