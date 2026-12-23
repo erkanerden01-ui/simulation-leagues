@@ -1,0 +1,2889 @@
+{
+  "days": {
+    "sl:2026-08-01": [],
+    "sl:2026-08-02": [],
+    "sl:2026-08-03": [],
+    "sl:2026-08-04": [],
+    "sl:2026-08-05": [],
+    "sl:2026-08-06": [],
+    "sl:2026-08-07": [],
+    "sl:2026-08-08": [],
+    "sl:2026-08-09": [],
+    "sl:2026-08-10": [],
+    "sl:2026-08-11": [],
+    "sl:2026-08-12": [],
+    "sl:2026-08-13": [],
+    "sl:2026-08-14": [
+      {
+        "away": "Çorum FK",
+        "awayGoals": 2,
+        "date": "2026-08-14T18:30Z",
+        "home": "Galatasaray",
+        "homeGoals": 2,
+        "id": "401888391",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-15": [
+      {
+        "away": "Trabzonspor",
+        "awayGoals": 1,
+        "date": "2026-08-15T16:00Z",
+        "home": "Kasimpasa",
+        "homeGoals": 1,
+        "id": "401888325",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Caykur Rizespor",
+        "awayGoals": 1,
+        "date": "2026-08-15T16:00Z",
+        "home": "Konyaspor",
+        "homeGoals": 0,
+        "id": "401888322",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Alanyaspor",
+        "awayGoals": 1,
+        "date": "2026-08-15T18:30Z",
+        "home": "Gaziantep FK",
+        "homeGoals": 1,
+        "id": "401888326",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 1,
+        "date": "2026-08-15T18:30Z",
+        "home": "Genclerbirligi",
+        "homeGoals": 2,
+        "id": "401888323",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-16": [
+      {
+        "away": "Kocaelispor",
+        "awayGoals": 0,
+        "date": "2026-08-16T16:00Z",
+        "home": "Istanbul Basaksehir",
+        "homeGoals": 2,
+        "id": "401888324",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Erzurum BB",
+        "awayGoals": 0,
+        "date": "2026-08-16T18:30Z",
+        "home": "Amed SFK",
+        "homeGoals": 3,
+        "id": "401888392",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Eyupspor",
+        "awayGoals": 0,
+        "date": "2026-08-16T18:30Z",
+        "home": "Besiktas",
+        "homeGoals": 1,
+        "id": "401888321",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-17": [
+      {
+        "away": "Goztepe",
+        "awayGoals": 3,
+        "date": "2026-08-17T18:30Z",
+        "home": "Samsunspor",
+        "homeGoals": 3,
+        "id": "401888320",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-18": [],
+    "sl:2026-08-19": [],
+    "sl:2026-08-20": [],
+    "sl:2026-08-21": [
+      {
+        "away": "Galatasaray",
+        "awayGoals": 4,
+        "date": "2026-08-21T18:30Z",
+        "home": "Erzurum BB",
+        "homeGoals": 0,
+        "id": "401888313",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-22": [
+      {
+        "away": "Samsunspor",
+        "awayGoals": 2,
+        "date": "2026-08-22T16:00Z",
+        "home": "Caykur Rizespor",
+        "homeGoals": 0,
+        "id": "401888316",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Kasimpasa",
+        "awayGoals": 1,
+        "date": "2026-08-22T16:00Z",
+        "home": "Çorum FK",
+        "homeGoals": 0,
+        "id": "401888390",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Konyaspor",
+        "awayGoals": 2,
+        "date": "2026-08-22T18:30Z",
+        "home": "Fenerbahce",
+        "homeGoals": 4,
+        "id": "401888314",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-23": [
+      {
+        "away": "Gaziantep FK",
+        "awayGoals": 1,
+        "date": "2026-08-23T16:00Z",
+        "home": "Eyupspor",
+        "homeGoals": 0,
+        "id": "401888318",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Istanbul Basaksehir",
+        "awayGoals": 1,
+        "date": "2026-08-23T16:00Z",
+        "home": "Trabzonspor",
+        "homeGoals": 2,
+        "id": "401888319",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Besiktas",
+        "awayGoals": 0,
+        "date": "2026-08-23T18:30Z",
+        "home": "Alanyaspor",
+        "homeGoals": 1,
+        "id": "401888317",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Genclerbirligi",
+        "awayGoals": 1,
+        "date": "2026-08-23T18:30Z",
+        "home": "Goztepe",
+        "homeGoals": 0,
+        "id": "401888315",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-24": [
+      {
+        "away": "Amed SFK",
+        "awayGoals": 0,
+        "date": "2026-08-24T18:30Z",
+        "home": "Kocaelispor",
+        "homeGoals": 2,
+        "id": "401888389",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-25": [],
+    "sl:2026-08-26": [],
+    "sl:2026-08-27": [],
+    "sl:2026-08-28": [
+      {
+        "away": "Erzurum BB",
+        "awayGoals": 1,
+        "date": "2026-08-28T18:30Z",
+        "home": "Genclerbirligi",
+        "homeGoals": 1,
+        "id": "401888309",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-29": [
+      {
+        "away": "Kocaelispor",
+        "awayGoals": 2,
+        "date": "2026-08-29T16:00Z",
+        "home": "Konyaspor",
+        "homeGoals": 1,
+        "id": "401888308",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Goztepe",
+        "awayGoals": 2,
+        "date": "2026-08-29T18:30Z",
+        "home": "Galatasaray",
+        "homeGoals": 3,
+        "id": "401888307",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Caykur Rizespor",
+        "awayGoals": 2,
+        "date": "2026-08-29T18:30Z",
+        "home": "Gaziantep FK",
+        "homeGoals": 1,
+        "id": "401888312",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-30": [
+      {
+        "away": "Alanyaspor",
+        "awayGoals": 1,
+        "date": "2026-08-30T16:00Z",
+        "home": "Eyupspor",
+        "homeGoals": 2,
+        "id": "401888311",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Kasimpasa",
+        "awayGoals": 1,
+        "date": "2026-08-30T18:30Z",
+        "home": "Istanbul Basaksehir",
+        "homeGoals": 1,
+        "id": "401888310",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 2,
+        "date": "2026-08-30T18:30Z",
+        "home": "Samsunspor",
+        "homeGoals": 0,
+        "id": "401888306",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-08-31": [
+      {
+        "away": "Trabzonspor",
+        "awayGoals": 1,
+        "date": "2026-08-31T18:30Z",
+        "home": "Amed SFK",
+        "homeGoals": 2,
+        "id": "401888388",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Çorum FK",
+        "awayGoals": 2,
+        "date": "2026-08-31T18:30Z",
+        "home": "Besiktas",
+        "homeGoals": 6,
+        "id": "401888387",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-01": [],
+    "sl:2026-09-02": [],
+    "sl:2026-09-03": [],
+    "sl:2026-09-04": [
+      {
+        "away": "Galatasaray",
+        "awayGoals": 3,
+        "date": "2026-09-04T17:00Z",
+        "home": "Istanbul Basaksehir",
+        "homeGoals": 2,
+        "id": "401888304",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-05": [
+      {
+        "away": "Konyaspor",
+        "awayGoals": 0,
+        "date": "2026-09-05T14:00Z",
+        "home": "Erzurum BB",
+        "homeGoals": 1,
+        "id": "401888299",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Besiktas",
+        "awayGoals": 2,
+        "date": "2026-09-05T17:00Z",
+        "home": "Fenerbahce",
+        "homeGoals": 1,
+        "id": "401888301",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-06": [
+      {
+        "away": "Eyupspor",
+        "awayGoals": 0,
+        "date": "2026-09-06T14:00Z",
+        "home": "Çorum FK",
+        "homeGoals": 3,
+        "id": "401888385",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Amed SFK",
+        "awayGoals": 2,
+        "date": "2026-09-06T14:00Z",
+        "home": "Kasimpasa",
+        "homeGoals": 2,
+        "id": "401888386",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Samsunspor",
+        "awayGoals": 0,
+        "date": "2026-09-06T17:00Z",
+        "home": "Kocaelispor",
+        "homeGoals": 1,
+        "id": "401888300",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Genclerbirligi",
+        "awayGoals": 0,
+        "date": "2026-09-06T17:00Z",
+        "home": "Trabzonspor",
+        "homeGoals": 5,
+        "id": "401888305",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-07": [
+      {
+        "away": "Alanyaspor",
+        "awayGoals": 1,
+        "date": "2026-09-07T17:00Z",
+        "home": "Caykur Rizespor",
+        "homeGoals": 0,
+        "id": "401888303",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Gaziantep FK",
+        "awayGoals": 4,
+        "date": "2026-09-07T17:00Z",
+        "home": "Goztepe",
+        "homeGoals": 2,
+        "id": "401888302",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-08": [],
+    "sl:2026-09-09": [],
+    "sl:2026-09-10": [],
+    "sl:2026-09-11": [
+      {
+        "away": "Erzurum BB",
+        "awayGoals": 0,
+        "date": "2026-09-11T17:00Z",
+        "home": "Besiktas",
+        "homeGoals": 3,
+        "id": "401888292",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-12": [
+      {
+        "away": "Caykur Rizespor",
+        "awayGoals": 2,
+        "date": "2026-09-12T14:00Z",
+        "home": "Eyupspor",
+        "homeGoals": 0,
+        "id": "401888297",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Çorum FK",
+        "awayGoals": 5,
+        "date": "2026-09-12T14:00Z",
+        "home": "Samsunspor",
+        "homeGoals": 1,
+        "id": "401888383",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Goztepe",
+        "awayGoals": 2,
+        "date": "2026-09-12T17:00Z",
+        "home": "Alanyaspor",
+        "homeGoals": 2,
+        "id": "401888296",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Trabzonspor",
+        "awayGoals": 0,
+        "date": "2026-09-12T17:00Z",
+        "home": "Konyaspor",
+        "homeGoals": 1,
+        "id": "401888294",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-13": [
+      {
+        "away": "Kasimpasa",
+        "awayGoals": 2,
+        "date": "2026-09-13T14:00Z",
+        "home": "Genclerbirligi",
+        "homeGoals": 1,
+        "id": "401888295",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Istanbul Basaksehir",
+        "awayGoals": 0,
+        "date": "2026-09-13T17:00Z",
+        "home": "Amed SFK",
+        "homeGoals": 5,
+        "id": "401888384",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Kocaelispor",
+        "awayGoals": 0,
+        "date": "2026-09-13T17:00Z",
+        "home": "Galatasaray",
+        "homeGoals": 1,
+        "id": "401888293",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-14": [
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 0,
+        "date": "2026-09-14T17:00Z",
+        "home": "Gaziantep FK",
+        "homeGoals": 0,
+        "id": "401888298",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-15": [],
+    "sl:2026-09-16": [],
+    "sl:2026-09-17": [],
+    "sl:2026-09-18": [
+      {
+        "away": "Konyaspor",
+        "awayGoals": 0,
+        "date": "2026-09-18T17:00Z",
+        "home": "Kasimpasa",
+        "homeGoals": 0,
+        "id": "401888290",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-19": [
+      {
+        "away": "Alanyaspor",
+        "awayGoals": 2,
+        "date": "2026-09-19T14:00Z",
+        "home": "Çorum FK",
+        "homeGoals": 1,
+        "id": "401888381",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Gaziantep FK",
+        "awayGoals": 0,
+        "date": "2026-09-19T14:00Z",
+        "home": "Kocaelispor",
+        "homeGoals": 2,
+        "id": "401888286",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Genclerbirligi",
+        "awayGoals": 0,
+        "date": "2026-09-19T17:00Z",
+        "home": "Istanbul Basaksehir",
+        "homeGoals": 4,
+        "id": "401888289",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Galatasaray",
+        "awayGoals": 0,
+        "date": "2026-09-19T17:00Z",
+        "home": "Trabzonspor",
+        "homeGoals": 4,
+        "id": "401888291",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-20": [
+      {
+        "away": "Samsunspor",
+        "awayGoals": 0,
+        "date": "2026-09-20T14:00Z",
+        "home": "Erzurum BB",
+        "homeGoals": 1,
+        "id": "401888285",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Eyupspor",
+        "awayGoals": 0,
+        "date": "2026-09-20T14:00Z",
+        "home": "Fenerbahce",
+        "homeGoals": 8,
+        "id": "401888287",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Besiktas",
+        "awayGoals": 2,
+        "date": "2026-09-20T17:00Z",
+        "home": "Amed SFK",
+        "homeGoals": 3,
+        "id": "401888382",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Caykur Rizespor",
+        "awayGoals": 2,
+        "date": "2026-09-20T17:00Z",
+        "home": "Goztepe",
+        "homeGoals": 2,
+        "id": "401888288",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-09-21": [],
+    "sl:2026-09-22": [],
+    "sl:2026-09-23": [],
+    "sl:2026-09-24": [],
+    "sl:2026-09-25": [],
+    "sl:2026-09-26": [],
+    "sl:2026-09-27": [],
+    "sl:2026-09-28": [],
+    "sl:2026-09-29": [],
+    "sl:2026-09-30": [],
+    "sl:2026-10-01": [],
+    "sl:2026-10-02": [],
+    "sl:2026-10-03": [],
+    "sl:2026-10-04": [],
+    "sl:2026-10-05": [],
+    "sl:2026-10-06": [],
+    "sl:2026-10-07": [],
+    "sl:2026-10-08": [],
+    "sl:2026-10-09": [
+      {
+        "away": "Kasimpasa",
+        "awayGoals": 1,
+        "date": "2026-10-09T17:00Z",
+        "home": "Galatasaray",
+        "homeGoals": 3,
+        "id": "401888280",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-10": [
+      {
+        "away": "Amed SFK",
+        "awayGoals": 2,
+        "date": "2026-10-10T10:30Z",
+        "home": "Genclerbirligi",
+        "homeGoals": 2,
+        "id": "401888379",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Erzurum BB",
+        "awayGoals": 0,
+        "date": "2026-10-10T13:00Z",
+        "home": "Alanyaspor",
+        "homeGoals": 0,
+        "id": "401888283",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Trabzonspor",
+        "awayGoals": 3,
+        "date": "2026-10-10T13:00Z",
+        "home": "Samsunspor",
+        "homeGoals": 0,
+        "id": "401888278",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 3,
+        "date": "2026-10-10T16:00Z",
+        "home": "Caykur Rizespor",
+        "homeGoals": 0,
+        "id": "401888282",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-11": [
+      {
+        "away": "Istanbul Basaksehir",
+        "awayGoals": 0,
+        "date": "2026-10-11T10:30Z",
+        "home": "Konyaspor",
+        "homeGoals": 0,
+        "id": "401888281",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Çorum FK",
+        "awayGoals": 3,
+        "date": "2026-10-11T13:00Z",
+        "home": "Gaziantep FK",
+        "homeGoals": 0,
+        "id": "401888380",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Kocaelispor",
+        "awayGoals": 1,
+        "date": "2026-10-11T16:00Z",
+        "home": "Besiktas",
+        "homeGoals": 2,
+        "id": "401888279",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-12": [
+      {
+        "away": "Goztepe",
+        "awayGoals": 4,
+        "date": "2026-10-12T17:00Z",
+        "home": "Eyupspor",
+        "homeGoals": 0,
+        "id": "401888284",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-13": [],
+    "sl:2026-10-14": [],
+    "sl:2026-10-15": [],
+    "sl:2026-10-16": [
+      {
+        "away": "Caykur Rizespor",
+        "awayGoals": 1,
+        "date": "2026-10-16T17:00Z",
+        "home": "Çorum FK",
+        "homeGoals": 2,
+        "id": "401888377",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-17": [
+      {
+        "away": "Eyupspor",
+        "awayGoals": 0,
+        "date": "2026-10-17T10:30Z",
+        "home": "Erzurum BB",
+        "homeGoals": 2,
+        "id": "401888271",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Konyaspor",
+        "awayGoals": 0,
+        "date": "2026-10-17T13:00Z",
+        "home": "Amed SFK",
+        "homeGoals": 1,
+        "id": "401888378",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Galatasaray",
+        "awayGoals": 1,
+        "date": "2026-10-17T13:00Z",
+        "home": "Genclerbirligi",
+        "homeGoals": 0,
+        "id": "401888274",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Alanyaspor",
+        "awayGoals": 0,
+        "date": "2026-10-17T16:00Z",
+        "home": "Fenerbahce",
+        "homeGoals": 3,
+        "id": "401888273",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-18": [
+      {
+        "away": "Samsunspor",
+        "awayGoals": 1,
+        "date": "2026-10-18T10:30Z",
+        "home": "Kasimpasa",
+        "homeGoals": 4,
+        "id": "401888276",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Goztepe",
+        "awayGoals": 2,
+        "date": "2026-10-18T13:00Z",
+        "home": "Kocaelispor",
+        "homeGoals": 1,
+        "id": "401888272",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Gaziantep FK",
+        "awayGoals": 1,
+        "date": "2026-10-18T16:00Z",
+        "home": "Istanbul Basaksehir",
+        "homeGoals": 2,
+        "id": "401888275",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-19": [
+      {
+        "away": "Besiktas",
+        "awayGoals": 0,
+        "date": "2026-10-19T17:00Z",
+        "home": "Trabzonspor",
+        "homeGoals": 2,
+        "id": "401888277",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-20": [],
+    "sl:2026-10-21": [],
+    "sl:2026-10-22": [],
+    "sl:2026-10-23": [
+      {
+        "away": "Kocaelispor",
+        "awayGoals": 2,
+        "date": "2026-10-23T17:00Z",
+        "home": "Alanyaspor",
+        "homeGoals": 1,
+        "id": "401888268",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-24": [
+      {
+        "away": "Kasimpasa",
+        "awayGoals": 1,
+        "date": "2026-10-24T10:30Z",
+        "home": "Eyupspor",
+        "homeGoals": 0,
+        "id": "401888269",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Erzurum BB",
+        "awayGoals": 3,
+        "date": "2026-10-24T13:00Z",
+        "home": "Gaziantep FK",
+        "homeGoals": 1,
+        "id": "401888270",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Amed SFK",
+        "awayGoals": 2,
+        "date": "2026-10-24T16:00Z",
+        "home": "Samsunspor",
+        "homeGoals": 1,
+        "id": "401888375",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-25": [
+      {
+        "away": "Genclerbirligi",
+        "awayGoals": 0,
+        "date": "2026-10-25T13:00Z",
+        "home": "Konyaspor",
+        "homeGoals": 2,
+        "id": "401888266",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Çorum FK",
+        "awayGoals": 0,
+        "date": "2026-10-25T16:00Z",
+        "home": "Goztepe",
+        "homeGoals": 2,
+        "id": "401888376",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-26": [
+      {
+        "away": "Istanbul Basaksehir",
+        "awayGoals": 0,
+        "date": "2026-10-26T16:00Z",
+        "home": "Besiktas",
+        "homeGoals": 2,
+        "id": "401888264",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Trabzonspor",
+        "awayGoals": 4,
+        "date": "2026-10-26T16:00Z",
+        "home": "Caykur Rizespor",
+        "homeGoals": 3,
+        "id": "401888267",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 1,
+        "date": "2026-10-26T18:30Z",
+        "home": "Galatasaray",
+        "homeGoals": 2,
+        "id": "401888265",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-27": [],
+    "sl:2026-10-28": [],
+    "sl:2026-10-29": [],
+    "sl:2026-10-30": [
+      {
+        "away": "Galatasaray",
+        "awayGoals": 4,
+        "date": "2026-10-30T17:00Z",
+        "home": "Konyaspor",
+        "homeGoals": 0,
+        "id": "401888259",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-10-31": [
+      {
+        "away": "Çorum FK",
+        "awayGoals": 3,
+        "date": "2026-10-31T10:30Z",
+        "home": "Erzurum BB",
+        "homeGoals": 1,
+        "id": "401888373",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Caykur Rizespor",
+        "awayGoals": 0,
+        "date": "2026-10-31T13:00Z",
+        "home": "Kocaelispor",
+        "homeGoals": 0,
+        "id": "401888257",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Goztepe",
+        "awayGoals": 2,
+        "date": "2026-10-31T16:00Z",
+        "home": "Fenerbahce",
+        "homeGoals": 1,
+        "id": "401888258",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-01": [
+      {
+        "away": "Eyupspor",
+        "awayGoals": 1,
+        "date": "2026-11-01T10:30Z",
+        "home": "Amed SFK",
+        "homeGoals": 5,
+        "id": "401888374",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Samsunspor",
+        "awayGoals": 2,
+        "date": "2026-11-01T13:00Z",
+        "home": "Istanbul Basaksehir",
+        "homeGoals": 5,
+        "id": "401888261",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Gaziantep FK",
+        "awayGoals": 0,
+        "date": "2026-11-01T13:00Z",
+        "home": "Trabzonspor",
+        "homeGoals": 2,
+        "id": "401888263",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Besiktas",
+        "awayGoals": 2,
+        "date": "2026-11-01T16:00Z",
+        "home": "Kasimpasa",
+        "homeGoals": 2,
+        "id": "401888262",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-02": [
+      {
+        "away": "Alanyaspor",
+        "awayGoals": 0,
+        "date": "2026-11-02T17:00Z",
+        "home": "Genclerbirligi",
+        "homeGoals": 5,
+        "id": "401888260",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-03": [],
+    "sl:2026-11-04": [],
+    "sl:2026-11-05": [],
+    "sl:2026-11-06": [
+      {
+        "away": "Kasimpasa",
+        "awayGoals": 2,
+        "date": "2026-11-06T17:00Z",
+        "home": "Gaziantep FK",
+        "homeGoals": 0,
+        "id": "401888256",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-07": [
+      {
+        "away": "Kocaelispor",
+        "awayGoals": 2,
+        "date": "2026-11-07T10:30Z",
+        "home": "Eyupspor",
+        "homeGoals": 0,
+        "id": "401888255",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Konyaspor",
+        "awayGoals": 0,
+        "date": "2026-11-07T13:00Z",
+        "home": "Samsunspor",
+        "homeGoals": 1,
+        "id": "401888250",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Amed SFK",
+        "awayGoals": 3,
+        "date": "2026-11-07T16:00Z",
+        "home": "Galatasaray",
+        "homeGoals": 4,
+        "id": "401888371",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Istanbul Basaksehir",
+        "awayGoals": 2,
+        "date": "2026-11-07T16:00Z",
+        "home": "Goztepe",
+        "homeGoals": 1,
+        "id": "401888252",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-08": [
+      {
+        "away": "Erzurum BB",
+        "awayGoals": 1,
+        "date": "2026-11-08T10:30Z",
+        "home": "Caykur Rizespor",
+        "homeGoals": 2,
+        "id": "401888253",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 5,
+        "date": "2026-11-08T13:00Z",
+        "home": "Çorum FK",
+        "homeGoals": 0,
+        "id": "401888372",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Trabzonspor",
+        "awayGoals": 2,
+        "date": "2026-11-08T15:30Z",
+        "home": "Alanyaspor",
+        "homeGoals": 0,
+        "id": "401888254",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Genclerbirligi",
+        "awayGoals": 0,
+        "date": "2026-11-08T18:00Z",
+        "home": "Besiktas",
+        "homeGoals": 3,
+        "id": "401888251",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-09": [],
+    "sl:2026-11-10": [],
+    "sl:2026-11-11": [],
+    "sl:2026-11-12": [],
+    "sl:2026-11-13": [],
+    "sl:2026-11-14": [],
+    "sl:2026-11-15": [],
+    "sl:2026-11-16": [],
+    "sl:2026-11-17": [],
+    "sl:2026-11-18": [],
+    "sl:2026-11-19": [],
+    "sl:2026-11-20": [],
+    "sl:2026-11-21": [
+      {
+        "away": "Gaziantep FK",
+        "awayGoals": 0,
+        "date": "2026-11-21T10:30Z",
+        "home": "Genclerbirligi",
+        "homeGoals": 1,
+        "id": "401888247",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Caykur Rizespor",
+        "awayGoals": 2,
+        "date": "2026-11-21T13:00Z",
+        "home": "Amed SFK",
+        "homeGoals": 0,
+        "id": "401888369",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Samsunspor",
+        "awayGoals": 1,
+        "date": "2026-11-21T13:00Z",
+        "home": "Galatasaray",
+        "homeGoals": 2,
+        "id": "401888245",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 2,
+        "date": "2026-11-21T16:00Z",
+        "home": "Kocaelispor",
+        "homeGoals": 2,
+        "id": "401888244",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-22": [
+      {
+        "away": "Goztepe",
+        "awayGoals": 1,
+        "date": "2026-11-22T10:30Z",
+        "home": "Erzurum BB",
+        "homeGoals": 0,
+        "id": "401888243",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Alanyaspor",
+        "awayGoals": 1,
+        "date": "2026-11-22T13:00Z",
+        "home": "Kasimpasa",
+        "homeGoals": 2,
+        "id": "401888248",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Besiktas",
+        "awayGoals": 4,
+        "date": "2026-11-22T13:00Z",
+        "home": "Konyaspor",
+        "homeGoals": 2,
+        "id": "401888246",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Eyupspor",
+        "awayGoals": 0,
+        "date": "2026-11-22T16:00Z",
+        "home": "Trabzonspor",
+        "homeGoals": 1,
+        "id": "401888249",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-23": [
+      {
+        "away": "Çorum FK",
+        "awayGoals": 2,
+        "date": "2026-11-23T17:00Z",
+        "home": "Istanbul Basaksehir",
+        "homeGoals": 4,
+        "id": "401888370",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-24": [],
+    "sl:2026-11-25": [],
+    "sl:2026-11-26": [],
+    "sl:2026-11-27": [
+      {
+        "away": "Konyaspor",
+        "awayGoals": 2,
+        "date": "2026-11-27T17:00Z",
+        "home": "Alanyaspor",
+        "homeGoals": 1,
+        "id": "401888241",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Kasimpasa",
+        "awayGoals": 2,
+        "date": "2026-11-27T17:00Z",
+        "home": "Caykur Rizespor",
+        "homeGoals": 3,
+        "id": "401888240",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-28": [
+      {
+        "away": "Genclerbirligi",
+        "awayGoals": 1,
+        "date": "2026-11-28T13:00Z",
+        "home": "Samsunspor",
+        "homeGoals": 3,
+        "id": "401888236",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Amed SFK",
+        "awayGoals": 2,
+        "date": "2026-11-28T16:00Z",
+        "home": "Gaziantep FK",
+        "homeGoals": 1,
+        "id": "401888368",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-29": [
+      {
+        "away": "Kocaelispor",
+        "awayGoals": 1,
+        "date": "2026-11-29T10:30Z",
+        "home": "Çorum FK",
+        "homeGoals": 0,
+        "id": "401888367",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Istanbul Basaksehir",
+        "awayGoals": 5,
+        "date": "2026-11-29T13:00Z",
+        "home": "Eyupspor",
+        "homeGoals": 1,
+        "id": "401888242",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Erzurum BB",
+        "awayGoals": 0,
+        "date": "2026-11-29T16:00Z",
+        "home": "Fenerbahce",
+        "homeGoals": 3,
+        "id": "401888238",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-11-30": [
+      {
+        "away": "Trabzonspor",
+        "awayGoals": 1,
+        "date": "2026-11-30T16:00Z",
+        "home": "Goztepe",
+        "homeGoals": 0,
+        "id": "401888239",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Galatasaray",
+        "awayGoals": 1,
+        "date": "2026-11-30T18:00Z",
+        "home": "Besiktas",
+        "homeGoals": 1,
+        "id": "401888237",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-01": [],
+    "sl:2026-12-02": [],
+    "sl:2026-12-03": [],
+    "sl:2026-12-04": [
+      {
+        "away": "Caykur Rizespor",
+        "awayGoals": 2,
+        "date": "2026-12-04T17:00Z",
+        "home": "Galatasaray",
+        "homeGoals": 3,
+        "id": "401888231",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-05": [
+      {
+        "away": "Gaziantep FK",
+        "awayGoals": 0,
+        "date": "2026-12-05T10:30Z",
+        "home": "Konyaspor",
+        "homeGoals": 2,
+        "id": "401888232",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Alanyaspor",
+        "awayGoals": 1,
+        "date": "2026-12-05T13:00Z",
+        "home": "Amed SFK",
+        "homeGoals": 1,
+        "id": "401888365",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 2,
+        "date": "2026-12-05T16:00Z",
+        "home": "Istanbul Basaksehir",
+        "homeGoals": 2,
+        "id": "401888234",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-06": [
+      {
+        "away": "Kocaelispor",
+        "awayGoals": 2,
+        "date": "2026-12-06T10:30Z",
+        "home": "Erzurum BB",
+        "homeGoals": 2,
+        "id": "401888229",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Samsunspor",
+        "awayGoals": 2,
+        "date": "2026-12-06T13:00Z",
+        "home": "Besiktas",
+        "homeGoals": 6,
+        "id": "401888230",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Eyupspor",
+        "awayGoals": 0,
+        "date": "2026-12-06T13:00Z",
+        "home": "Genclerbirligi",
+        "homeGoals": 0,
+        "id": "401888233",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Çorum FK",
+        "awayGoals": 0,
+        "date": "2026-12-06T16:00Z",
+        "home": "Trabzonspor",
+        "homeGoals": 3,
+        "id": "401888366",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-07": [
+      {
+        "away": "Goztepe",
+        "awayGoals": 1,
+        "date": "2026-12-07T17:00Z",
+        "home": "Kasimpasa",
+        "homeGoals": 1,
+        "id": "401888235",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-08": [],
+    "sl:2026-12-09": [],
+    "sl:2026-12-10": [],
+    "sl:2026-12-11": [
+      {
+        "away": "Amed SFK",
+        "awayGoals": 4,
+        "date": "2026-12-11T17:00Z",
+        "home": "Çorum FK",
+        "homeGoals": 0,
+        "id": "401888364",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-12": [
+      {
+        "away": "Kasimpasa",
+        "awayGoals": 1,
+        "date": "2026-12-12T10:30Z",
+        "home": "Erzurum BB",
+        "homeGoals": 0,
+        "id": "401888221",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Samsunspor",
+        "awayGoals": 2,
+        "date": "2026-12-12T13:00Z",
+        "home": "Alanyaspor",
+        "homeGoals": 1,
+        "id": "401888226",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Galatasaray",
+        "awayGoals": 4,
+        "date": "2026-12-12T16:00Z",
+        "home": "Eyupspor",
+        "homeGoals": 0,
+        "id": "401888227",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-13": [
+      {
+        "away": "Genclerbirligi",
+        "awayGoals": 1,
+        "date": "2026-12-13T10:30Z",
+        "home": "Kocaelispor",
+        "homeGoals": 2,
+        "id": "401888222",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Istanbul Basaksehir",
+        "awayGoals": 0,
+        "date": "2026-12-13T13:00Z",
+        "home": "Caykur Rizespor",
+        "homeGoals": 2,
+        "id": "401888225",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Konyaspor",
+        "awayGoals": 1,
+        "date": "2026-12-13T13:00Z",
+        "home": "Goztepe",
+        "homeGoals": 3,
+        "id": "401888224",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Trabzonspor",
+        "awayGoals": 1,
+        "date": "2026-12-13T16:00Z",
+        "home": "Fenerbahce",
+        "homeGoals": 3,
+        "id": "401888223",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-14": [
+      {
+        "away": "Besiktas",
+        "awayGoals": 3,
+        "date": "2026-12-14T17:00Z",
+        "home": "Gaziantep FK",
+        "homeGoals": 1,
+        "id": "401888228",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-15": [],
+    "sl:2026-12-16": [],
+    "sl:2026-12-17": [],
+    "sl:2026-12-18": [
+      {
+        "away": "Goztepe",
+        "awayGoals": 0,
+        "date": "2026-12-18T17:00Z",
+        "home": "Amed SFK",
+        "homeGoals": 3,
+        "id": "401888363",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 0,
+        "date": "2026-12-18T17:00Z",
+        "home": "Kasimpasa",
+        "homeGoals": 0,
+        "id": "401888219",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-19": [
+      {
+        "away": "Eyupspor",
+        "awayGoals": 0,
+        "date": "2026-12-19T10:30Z",
+        "home": "Konyaspor",
+        "homeGoals": 1,
+        "id": "401888217",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Erzurum BB",
+        "awayGoals": 1,
+        "date": "2026-12-19T13:00Z",
+        "home": "Istanbul Basaksehir",
+        "homeGoals": 1,
+        "id": "401888218",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Alanyaspor",
+        "awayGoals": 1,
+        "date": "2026-12-19T16:00Z",
+        "home": "Galatasaray",
+        "homeGoals": 1,
+        "id": "401888216",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-20": [
+      {
+        "away": "Çorum FK",
+        "awayGoals": 1,
+        "date": "2026-12-20T10:30Z",
+        "home": "Genclerbirligi",
+        "homeGoals": 2,
+        "id": "401888362",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Gaziantep FK",
+        "awayGoals": 1,
+        "date": "2026-12-20T13:00Z",
+        "home": "Samsunspor",
+        "homeGoals": 1,
+        "id": "401888214",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Caykur Rizespor",
+        "awayGoals": 0,
+        "date": "2026-12-20T16:00Z",
+        "home": "Besiktas",
+        "homeGoals": 3,
+        "id": "401888215",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-21": [
+      {
+        "away": "Kocaelispor",
+        "awayGoals": 1,
+        "date": "2026-12-21T17:00Z",
+        "home": "Trabzonspor",
+        "homeGoals": 0,
+        "id": "401888220",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "sl:2026-12-22": [],
+    "sl:2026-12-23": [],
+    "ucl:2026-08-01": [],
+    "ucl:2026-08-02": [],
+    "ucl:2026-08-03": [],
+    "ucl:2026-08-04": [],
+    "ucl:2026-08-05": [],
+    "ucl:2026-08-06": [],
+    "ucl:2026-08-07": [],
+    "ucl:2026-08-08": [],
+    "ucl:2026-08-09": [],
+    "ucl:2026-08-10": [],
+    "ucl:2026-08-11": [],
+    "ucl:2026-08-12": [],
+    "ucl:2026-08-13": [],
+    "ucl:2026-08-14": [],
+    "ucl:2026-08-15": [],
+    "ucl:2026-08-16": [],
+    "ucl:2026-08-17": [],
+    "ucl:2026-08-18": [],
+    "ucl:2026-08-19": [],
+    "ucl:2026-08-20": [],
+    "ucl:2026-08-21": [],
+    "ucl:2026-08-22": [],
+    "ucl:2026-08-23": [],
+    "ucl:2026-08-24": [],
+    "ucl:2026-08-25": [],
+    "ucl:2026-08-26": [],
+    "ucl:2026-08-27": [],
+    "ucl:2026-08-28": [],
+    "ucl:2026-08-29": [],
+    "ucl:2026-08-30": [],
+    "ucl:2026-08-31": [],
+    "ucl:2026-09-01": [],
+    "ucl:2026-09-02": [],
+    "ucl:2026-09-03": [],
+    "ucl:2026-09-04": [],
+    "ucl:2026-09-05": [],
+    "ucl:2026-09-06": [],
+    "ucl:2026-09-07": [],
+    "ucl:2026-09-08": [
+      {
+        "away": "LASK Linz",
+        "awayGoals": 0,
+        "date": "2026-09-08T16:45Z",
+        "home": "AEK Athens",
+        "homeGoals": 1,
+        "id": "401915452",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Aston Villa",
+        "awayGoals": 3,
+        "date": "2026-09-08T16:45Z",
+        "home": "Club Brugge",
+        "homeGoals": 2,
+        "id": "401915426",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Villarreal",
+        "awayGoals": 2,
+        "date": "2026-09-08T19:00Z",
+        "home": "Borussia Dortmund",
+        "homeGoals": 3,
+        "id": "401915449",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Manchester City",
+        "awayGoals": 2,
+        "date": "2026-09-08T19:00Z",
+        "home": "FC Porto",
+        "homeGoals": 0,
+        "id": "401915425",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Real Betis",
+        "awayGoals": 3,
+        "date": "2026-09-08T19:00Z",
+        "home": "Lille",
+        "homeGoals": 2,
+        "id": "401915450",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Internazionale",
+        "awayGoals": 1,
+        "date": "2026-09-08T19:00Z",
+        "home": "Real Madrid",
+        "homeGoals": 2,
+        "id": "401915451",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-09-09": [
+      {
+        "away": "Feyenoord Rotterdam",
+        "awayGoals": 1,
+        "date": "2026-09-09T16:45Z",
+        "home": "Barcelona",
+        "homeGoals": 5,
+        "id": "401915424",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Viking FK",
+        "awayGoals": 1,
+        "date": "2026-09-09T16:45Z",
+        "home": "VfB Stuttgart",
+        "homeGoals": 3,
+        "id": "401915448",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Atlético Madrid",
+        "awayGoals": 1,
+        "date": "2026-09-09T19:00Z",
+        "home": "Liverpool",
+        "homeGoals": 2,
+        "id": "401915446",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Arsenal",
+        "awayGoals": 1,
+        "date": "2026-09-09T19:00Z",
+        "home": "Napoli",
+        "homeGoals": 0,
+        "id": "401915423",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Slovan Bratislava",
+        "awayGoals": 1,
+        "date": "2026-09-09T19:00Z",
+        "home": "Paris Saint-Germain",
+        "homeGoals": 6,
+        "id": "401915445",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Galatasaray",
+        "awayGoals": 1,
+        "date": "2026-09-09T19:00Z",
+        "home": "Sporting CP",
+        "homeGoals": 3,
+        "id": "401915447",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-09-10": [
+      {
+        "away": "AS Roma",
+        "awayGoals": 1,
+        "date": "2026-09-10T16:45Z",
+        "home": "Fenerbahce",
+        "homeGoals": 1,
+        "id": "401915444",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Shakhtar Donetsk",
+        "awayGoals": 1,
+        "date": "2026-09-10T16:45Z",
+        "home": "PSV Eindhoven",
+        "homeGoals": 1,
+        "id": "401915422",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Bodo/Glimt",
+        "awayGoals": 0,
+        "date": "2026-09-10T19:00Z",
+        "home": "Bayern Munich",
+        "homeGoals": 5,
+        "id": "401915443",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "RB Leipzig",
+        "awayGoals": 1,
+        "date": "2026-09-10T19:00Z",
+        "home": "Como",
+        "homeGoals": 4,
+        "id": "401915441",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Sabah FK",
+        "awayGoals": 0,
+        "date": "2026-09-10T19:00Z",
+        "home": "Manchester United",
+        "homeGoals": 4,
+        "id": "401915442",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Lens",
+        "awayGoals": 3,
+        "date": "2026-09-10T19:00Z",
+        "home": "Slavia Prague",
+        "homeGoals": 2,
+        "id": "401915440",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-09-11": [],
+    "ucl:2026-09-12": [],
+    "ucl:2026-09-13": [],
+    "ucl:2026-09-14": [],
+    "ucl:2026-09-15": [],
+    "ucl:2026-09-16": [],
+    "ucl:2026-09-17": [],
+    "ucl:2026-09-18": [],
+    "ucl:2026-09-19": [],
+    "ucl:2026-09-20": [],
+    "ucl:2026-09-21": [],
+    "ucl:2026-09-22": [],
+    "ucl:2026-09-23": [],
+    "ucl:2026-09-24": [],
+    "ucl:2026-09-25": [],
+    "ucl:2026-09-26": [],
+    "ucl:2026-09-27": [],
+    "ucl:2026-09-28": [],
+    "ucl:2026-09-29": [],
+    "ucl:2026-09-30": [],
+    "ucl:2026-10-01": [],
+    "ucl:2026-10-02": [],
+    "ucl:2026-10-03": [],
+    "ucl:2026-10-04": [],
+    "ucl:2026-10-05": [],
+    "ucl:2026-10-06": [],
+    "ucl:2026-10-07": [],
+    "ucl:2026-10-08": [],
+    "ucl:2026-10-09": [],
+    "ucl:2026-10-10": [],
+    "ucl:2026-10-11": [],
+    "ucl:2026-10-12": [],
+    "ucl:2026-10-13": [
+      {
+        "away": "Sporting CP",
+        "awayGoals": 2,
+        "date": "2026-10-13T16:45Z",
+        "home": "Lens",
+        "homeGoals": 0,
+        "id": "401915418",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Slavia Prague",
+        "awayGoals": 0,
+        "date": "2026-10-13T16:45Z",
+        "home": "Sabah FK",
+        "homeGoals": 2,
+        "id": "401915436",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Lille",
+        "awayGoals": 0,
+        "date": "2026-10-13T19:00Z",
+        "home": "Arsenal",
+        "homeGoals": 3,
+        "id": "401915417",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Manchester United",
+        "awayGoals": 0,
+        "date": "2026-10-13T19:00Z",
+        "home": "Atlético Madrid",
+        "homeGoals": 2,
+        "id": "401915412",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Barcelona",
+        "awayGoals": 4,
+        "date": "2026-10-13T19:00Z",
+        "home": "Galatasaray",
+        "homeGoals": 1,
+        "id": "401915435",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Club Brugge",
+        "awayGoals": 4,
+        "date": "2026-10-13T19:00Z",
+        "home": "Internazionale",
+        "homeGoals": 3,
+        "id": "401915413",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "PSV Eindhoven",
+        "awayGoals": 0,
+        "date": "2026-10-13T19:00Z",
+        "home": "RB Leipzig",
+        "homeGoals": 1,
+        "id": "401915434",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Bayern Munich",
+        "awayGoals": 3,
+        "date": "2026-10-13T19:00Z",
+        "home": "Viking FK",
+        "homeGoals": 3,
+        "id": "401915411",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Napoli",
+        "awayGoals": 1,
+        "date": "2026-10-13T19:00Z",
+        "home": "Villarreal",
+        "homeGoals": 3,
+        "id": "401915410",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-10-14": [
+      {
+        "away": "Como",
+        "awayGoals": 2,
+        "date": "2026-10-14T16:45Z",
+        "home": "Feyenoord Rotterdam",
+        "homeGoals": 3,
+        "id": "401915416",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Liverpool",
+        "awayGoals": 6,
+        "date": "2026-10-14T16:45Z",
+        "home": "LASK Linz",
+        "homeGoals": 3,
+        "id": "401915415",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Real Madrid",
+        "awayGoals": 4,
+        "date": "2026-10-14T19:00Z",
+        "home": "AS Roma",
+        "homeGoals": 3,
+        "id": "401915414",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 0,
+        "date": "2026-10-14T19:00Z",
+        "home": "Aston Villa",
+        "homeGoals": 6,
+        "id": "401915409",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Borussia Dortmund",
+        "awayGoals": 0,
+        "date": "2026-10-14T19:00Z",
+        "home": "Bodo/Glimt",
+        "homeGoals": 1,
+        "id": "401915393",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Paris Saint-Germain",
+        "awayGoals": 4,
+        "date": "2026-10-14T19:00Z",
+        "home": "Manchester City",
+        "homeGoals": 2,
+        "id": "401915407",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "FC Porto",
+        "awayGoals": 2,
+        "date": "2026-10-14T19:00Z",
+        "home": "Real Betis",
+        "homeGoals": 3,
+        "id": "401915408",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "AEK Athens",
+        "awayGoals": 1,
+        "date": "2026-10-14T19:00Z",
+        "home": "Shakhtar Donetsk",
+        "homeGoals": 3,
+        "id": "401915406",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "VfB Stuttgart",
+        "awayGoals": 3,
+        "date": "2026-10-14T19:00Z",
+        "home": "Slovan Bratislava",
+        "homeGoals": 0,
+        "id": "401915405",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-10-15": [],
+    "ucl:2026-10-16": [],
+    "ucl:2026-10-17": [],
+    "ucl:2026-10-18": [],
+    "ucl:2026-10-19": [],
+    "ucl:2026-10-20": [
+      {
+        "away": "Slavia Prague",
+        "awayGoals": 2,
+        "date": "2026-10-20T16:45Z",
+        "home": "Fenerbahce",
+        "homeGoals": 2,
+        "id": "401915403",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Borussia Dortmund",
+        "awayGoals": 2,
+        "date": "2026-10-20T16:45Z",
+        "home": "Sabah FK",
+        "homeGoals": 1,
+        "id": "401915404",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Slovan Bratislava",
+        "awayGoals": 0,
+        "date": "2026-10-20T19:00Z",
+        "home": "AS Roma",
+        "homeGoals": 4,
+        "id": "401915402",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "PSV Eindhoven",
+        "awayGoals": 1,
+        "date": "2026-10-20T19:00Z",
+        "home": "FC Porto",
+        "homeGoals": 0,
+        "id": "401915398",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Villarreal",
+        "awayGoals": 3,
+        "date": "2026-10-20T19:00Z",
+        "home": "Liverpool",
+        "homeGoals": 4,
+        "id": "401915397",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "AEK Athens",
+        "awayGoals": 1,
+        "date": "2026-10-20T19:00Z",
+        "home": "Manchester City",
+        "homeGoals": 5,
+        "id": "401915401",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Bodo/Glimt",
+        "awayGoals": 3,
+        "date": "2026-10-20T19:00Z",
+        "home": "Napoli",
+        "homeGoals": 4,
+        "id": "401915400",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Barcelona",
+        "awayGoals": 2,
+        "date": "2026-10-20T19:00Z",
+        "home": "Paris Saint-Germain",
+        "homeGoals": 4,
+        "id": "401915399",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Atlético Madrid",
+        "awayGoals": 1,
+        "date": "2026-10-20T19:00Z",
+        "home": "VfB Stuttgart",
+        "homeGoals": 1,
+        "id": "401915392",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-10-21": [
+      {
+        "away": "Manchester United",
+        "awayGoals": 1,
+        "date": "2026-10-21T16:45Z",
+        "home": "Como",
+        "homeGoals": 4,
+        "id": "401915395",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Galatasaray",
+        "awayGoals": 4,
+        "date": "2026-10-21T16:45Z",
+        "home": "Lille",
+        "homeGoals": 2,
+        "id": "401915396",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Viking FK",
+        "awayGoals": 1,
+        "date": "2026-10-21T19:00Z",
+        "home": "Aston Villa",
+        "homeGoals": 3,
+        "id": "401915394",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Arsenal",
+        "awayGoals": 2,
+        "date": "2026-10-21T19:00Z",
+        "home": "Bayern Munich",
+        "homeGoals": 2,
+        "id": "401915312",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Lens",
+        "awayGoals": 0,
+        "date": "2026-10-21T19:00Z",
+        "home": "Club Brugge",
+        "homeGoals": 3,
+        "id": "401915388",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Shakhtar Donetsk",
+        "awayGoals": 0,
+        "date": "2026-10-21T19:00Z",
+        "home": "Internazionale",
+        "homeGoals": 1,
+        "id": "401915390",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Feyenoord Rotterdam",
+        "awayGoals": 0,
+        "date": "2026-10-21T19:00Z",
+        "home": "Real Betis",
+        "homeGoals": 1,
+        "id": "401915389",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "RB Leipzig",
+        "awayGoals": 1,
+        "date": "2026-10-21T19:00Z",
+        "home": "Real Madrid",
+        "homeGoals": 4,
+        "id": "401915313",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "LASK Linz",
+        "awayGoals": 3,
+        "date": "2026-10-21T19:00Z",
+        "home": "Sporting CP",
+        "homeGoals": 2,
+        "id": "401915391",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-10-22": [],
+    "ucl:2026-10-23": [],
+    "ucl:2026-10-24": [],
+    "ucl:2026-10-25": [],
+    "ucl:2026-10-26": [],
+    "ucl:2026-10-27": [],
+    "ucl:2026-10-28": [],
+    "ucl:2026-10-29": [],
+    "ucl:2026-10-30": [],
+    "ucl:2026-10-31": [],
+    "ucl:2026-11-01": [],
+    "ucl:2026-11-02": [],
+    "ucl:2026-11-03": [
+      {
+        "away": "VfB Stuttgart",
+        "awayGoals": 0,
+        "date": "2026-11-03T17:45Z",
+        "home": "Galatasaray",
+        "homeGoals": 2,
+        "id": "401915311",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Sporting CP",
+        "awayGoals": 1,
+        "date": "2026-11-03T17:45Z",
+        "home": "Shakhtar Donetsk",
+        "homeGoals": 0,
+        "id": "401915310",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Bayern Munich",
+        "awayGoals": 2,
+        "date": "2026-11-03T20:00Z",
+        "home": "Atlético Madrid",
+        "homeGoals": 0,
+        "id": "401915386",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Aston Villa",
+        "awayGoals": 0,
+        "date": "2026-11-03T20:00Z",
+        "home": "Barcelona",
+        "homeGoals": 3,
+        "id": "401915387",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Lille",
+        "awayGoals": 0,
+        "date": "2026-11-03T20:00Z",
+        "home": "Bodo/Glimt",
+        "homeGoals": 0,
+        "id": "401915384",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Internazionale",
+        "awayGoals": 3,
+        "date": "2026-11-03T20:00Z",
+        "home": "Feyenoord Rotterdam",
+        "homeGoals": 0,
+        "id": "401915307",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Slovan Bratislava",
+        "awayGoals": 0,
+        "date": "2026-11-03T20:00Z",
+        "home": "LASK Linz",
+        "homeGoals": 4,
+        "id": "401915385",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "AS Roma",
+        "awayGoals": 2,
+        "date": "2026-11-03T20:00Z",
+        "home": "Manchester United",
+        "homeGoals": 3,
+        "id": "401915308",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Paris Saint-Germain",
+        "awayGoals": 6,
+        "date": "2026-11-03T20:00Z",
+        "home": "Villarreal",
+        "homeGoals": 0,
+        "id": "401915309",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-11-04": [
+      {
+        "away": "Real Madrid",
+        "awayGoals": 3,
+        "date": "2026-11-04T17:45Z",
+        "home": "AEK Athens",
+        "homeGoals": 2,
+        "id": "401915383",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Liverpool",
+        "awayGoals": 2,
+        "date": "2026-11-04T17:45Z",
+        "home": "Fenerbahce",
+        "homeGoals": 3,
+        "id": "401915382",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Real Betis",
+        "awayGoals": 1,
+        "date": "2026-11-04T20:00Z",
+        "home": "Borussia Dortmund",
+        "homeGoals": 2,
+        "id": "401915304",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Napoli",
+        "awayGoals": 1,
+        "date": "2026-11-04T20:00Z",
+        "home": "FC Porto",
+        "homeGoals": 4,
+        "id": "401915301",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Como",
+        "awayGoals": 9,
+        "date": "2026-11-04T20:00Z",
+        "home": "Lens",
+        "homeGoals": 1,
+        "id": "401915305",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Club Brugge",
+        "awayGoals": 2,
+        "date": "2026-11-04T20:00Z",
+        "home": "PSV Eindhoven",
+        "homeGoals": 1,
+        "id": "401915303",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Manchester City",
+        "awayGoals": 3,
+        "date": "2026-11-04T20:00Z",
+        "home": "RB Leipzig",
+        "homeGoals": 2,
+        "id": "401915306",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Arsenal",
+        "awayGoals": 2,
+        "date": "2026-11-04T20:00Z",
+        "home": "Slavia Prague",
+        "homeGoals": 1,
+        "id": "401915381",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Sabah FK",
+        "awayGoals": 1,
+        "date": "2026-11-04T20:00Z",
+        "home": "Viking FK",
+        "homeGoals": 4,
+        "id": "401915302",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-11-05": [],
+    "ucl:2026-11-06": [],
+    "ucl:2026-11-07": [],
+    "ucl:2026-11-08": [],
+    "ucl:2026-11-09": [],
+    "ucl:2026-11-10": [],
+    "ucl:2026-11-11": [],
+    "ucl:2026-11-12": [],
+    "ucl:2026-11-13": [],
+    "ucl:2026-11-14": [],
+    "ucl:2026-11-15": [],
+    "ucl:2026-11-16": [],
+    "ucl:2026-11-17": [],
+    "ucl:2026-11-18": [],
+    "ucl:2026-11-19": [],
+    "ucl:2026-11-20": [],
+    "ucl:2026-11-21": [],
+    "ucl:2026-11-22": [],
+    "ucl:2026-11-23": [],
+    "ucl:2026-11-24": [
+      {
+        "away": "LASK Linz",
+        "awayGoals": 0,
+        "date": "2026-11-24T17:45Z",
+        "home": "Bodo/Glimt",
+        "homeGoals": 1,
+        "id": "401915380",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Aston Villa",
+        "awayGoals": 0,
+        "date": "2026-11-24T17:45Z",
+        "home": "Galatasaray",
+        "homeGoals": 1,
+        "id": "401915300",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Borussia Dortmund",
+        "awayGoals": 1,
+        "date": "2026-11-24T20:00Z",
+        "home": "Arsenal",
+        "homeGoals": 1,
+        "id": "401915295",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "AEK Athens",
+        "awayGoals": 0,
+        "date": "2026-11-24T20:00Z",
+        "home": "Como",
+        "homeGoals": 1,
+        "id": "401915296",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "FC Porto",
+        "awayGoals": 1,
+        "date": "2026-11-24T20:00Z",
+        "home": "Feyenoord Rotterdam",
+        "homeGoals": 0,
+        "id": "401915294",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Napoli",
+        "awayGoals": 2,
+        "date": "2026-11-24T20:00Z",
+        "home": "Manchester City",
+        "homeGoals": 2,
+        "id": "401915379",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Lens",
+        "awayGoals": 1,
+        "date": "2026-11-24T20:00Z",
+        "home": "RB Leipzig",
+        "homeGoals": 3,
+        "id": "401915299",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "PSV Eindhoven",
+        "awayGoals": 1,
+        "date": "2026-11-24T20:00Z",
+        "home": "Real Madrid",
+        "homeGoals": 5,
+        "id": "401915298",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Real Betis",
+        "awayGoals": 2,
+        "date": "2026-11-24T20:00Z",
+        "home": "Slovan Bratislava",
+        "homeGoals": 0,
+        "id": "401915297",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-11-25": [
+      {
+        "away": "Barcelona",
+        "awayGoals": 4,
+        "date": "2026-11-25T17:45Z",
+        "home": "Sabah FK",
+        "homeGoals": 1,
+        "id": "401915378",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Villarreal",
+        "awayGoals": 1,
+        "date": "2026-11-25T17:45Z",
+        "home": "Slavia Prague",
+        "homeGoals": 0,
+        "id": "401915293",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Viking FK",
+        "awayGoals": 0,
+        "date": "2026-11-25T20:00Z",
+        "home": "Atlético Madrid",
+        "homeGoals": 2,
+        "id": "401915291",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Liverpool",
+        "awayGoals": 3,
+        "date": "2026-11-25T20:00Z",
+        "home": "Club Brugge",
+        "homeGoals": 0,
+        "id": "401915292",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "VfB Stuttgart",
+        "awayGoals": 0,
+        "date": "2026-11-25T20:00Z",
+        "home": "Internazionale",
+        "homeGoals": 2,
+        "id": "401915376",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Bayern Munich",
+        "awayGoals": 1,
+        "date": "2026-11-25T20:00Z",
+        "home": "Lille",
+        "homeGoals": 2,
+        "id": "401915377",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "AS Roma",
+        "awayGoals": 2,
+        "date": "2026-11-25T20:00Z",
+        "home": "Paris Saint-Germain",
+        "homeGoals": 2,
+        "id": "401915374",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 1,
+        "date": "2026-11-25T20:00Z",
+        "home": "Shakhtar Donetsk",
+        "homeGoals": 0,
+        "id": "401915375",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Manchester United",
+        "awayGoals": 2,
+        "date": "2026-11-25T20:00Z",
+        "home": "Sporting CP",
+        "homeGoals": 2,
+        "id": "401915373",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-11-26": [],
+    "ucl:2026-11-27": [],
+    "ucl:2026-11-28": [],
+    "ucl:2026-11-29": [],
+    "ucl:2026-11-30": [],
+    "ucl:2026-12-01": [],
+    "ucl:2026-12-02": [],
+    "ucl:2026-12-03": [],
+    "ucl:2026-12-04": [],
+    "ucl:2026-12-05": [],
+    "ucl:2026-12-06": [],
+    "ucl:2026-12-07": [],
+    "ucl:2026-12-08": [
+      {
+        "away": "Feyenoord Rotterdam",
+        "awayGoals": 2,
+        "date": "2026-12-08T17:45Z",
+        "home": "Viking FK",
+        "homeGoals": 3,
+        "id": "401915290",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Sabah FK",
+        "awayGoals": 2,
+        "date": "2026-12-08T17:45Z",
+        "home": "Villarreal",
+        "homeGoals": 4,
+        "id": "401915372",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Galatasaray",
+        "awayGoals": 3,
+        "date": "2026-12-08T20:00Z",
+        "home": "AEK Athens",
+        "homeGoals": 3,
+        "id": "401915289",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Sporting CP",
+        "awayGoals": 0,
+        "date": "2026-12-08T20:00Z",
+        "home": "AS Roma",
+        "homeGoals": 0,
+        "id": "401915288",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Paris Saint-Germain",
+        "awayGoals": 1,
+        "date": "2026-12-08T20:00Z",
+        "home": "Aston Villa",
+        "homeGoals": 1,
+        "id": "401915286",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Manchester City",
+        "awayGoals": 1,
+        "date": "2026-12-08T20:00Z",
+        "home": "Barcelona",
+        "homeGoals": 2,
+        "id": "401915285",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Slavia Prague",
+        "awayGoals": 5,
+        "date": "2026-12-08T20:00Z",
+        "home": "Bayern Munich",
+        "homeGoals": 3,
+        "id": "401915284",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "RB Leipzig",
+        "awayGoals": 1,
+        "date": "2026-12-08T20:00Z",
+        "home": "Manchester United",
+        "homeGoals": 1,
+        "id": "401915371",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Club Brugge",
+        "awayGoals": 1,
+        "date": "2026-12-08T20:00Z",
+        "home": "Napoli",
+        "homeGoals": 2,
+        "id": "401915287",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-12-09": [
+      {
+        "away": "Como",
+        "awayGoals": 0,
+        "date": "2026-12-09T17:45Z",
+        "home": "Real Betis",
+        "homeGoals": 0,
+        "id": "401915283",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Shakhtar Donetsk",
+        "awayGoals": 3,
+        "date": "2026-12-09T17:45Z",
+        "home": "Slovan Bratislava",
+        "homeGoals": 0,
+        "id": "401915282",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Real Madrid",
+        "awayGoals": 4,
+        "date": "2026-12-09T20:00Z",
+        "home": "Arsenal",
+        "homeGoals": 2,
+        "id": "401915367",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Internazionale",
+        "awayGoals": 1,
+        "date": "2026-12-09T20:00Z",
+        "home": "Borussia Dortmund",
+        "homeGoals": 2,
+        "id": "401915368",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Fenerbahce",
+        "awayGoals": 2,
+        "date": "2026-12-09T20:00Z",
+        "home": "LASK Linz",
+        "homeGoals": 2,
+        "id": "401915281",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Bodo/Glimt",
+        "awayGoals": 0,
+        "date": "2026-12-09T20:00Z",
+        "home": "Lens",
+        "homeGoals": 4,
+        "id": "401915370",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "FC Porto",
+        "awayGoals": 2,
+        "date": "2026-12-09T20:00Z",
+        "home": "Liverpool",
+        "homeGoals": 1,
+        "id": "401915369",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Atlético Madrid",
+        "awayGoals": 1,
+        "date": "2026-12-09T20:00Z",
+        "home": "PSV Eindhoven",
+        "homeGoals": 1,
+        "id": "401915366",
+        "source": "ESPN",
+        "status": "finished"
+      },
+      {
+        "away": "Lille",
+        "awayGoals": 1,
+        "date": "2026-12-09T20:00Z",
+        "home": "VfB Stuttgart",
+        "homeGoals": 0,
+        "id": "401915365",
+        "source": "ESPN",
+        "status": "finished"
+      }
+    ],
+    "ucl:2026-12-10": [],
+    "ucl:2026-12-11": [],
+    "ucl:2026-12-12": [],
+    "ucl:2026-12-13": [],
+    "ucl:2026-12-14": [],
+    "ucl:2026-12-15": [],
+    "ucl:2026-12-16": [],
+    "ucl:2026-12-17": [],
+    "ucl:2026-12-18": [],
+    "ucl:2026-12-19": [],
+    "ucl:2026-12-20": [],
+    "ucl:2026-12-21": [],
+    "ucl:2026-12-22": [],
+    "ucl:2026-12-23": []
+  },
+  "season": "2026/27"
+}
