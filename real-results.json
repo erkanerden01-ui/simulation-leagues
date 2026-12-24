@@ -636,6 +636,54 @@
       "status": "finished",
       "week": 16
     },
+    "sl-16-6": {
+      "away": "Çaykur Rizespor",
+      "awayGoals": 0,
+      "date": "2026-12-20T16:00Z",
+      "home": "Beşiktaş",
+      "homeGoals": 3,
+      "id": "401888215",
+      "league": "sl",
+      "source": "ESPN",
+      "status": "finished",
+      "week": 16
+    },
+    "sl-16-7": {
+      "away": "Çorum FK",
+      "awayGoals": 1,
+      "date": "2026-12-20T10:30Z",
+      "home": "Gençlerbirliği",
+      "homeGoals": 2,
+      "id": "401888362",
+      "league": "sl",
+      "source": "ESPN",
+      "status": "finished",
+      "week": 16
+    },
+    "sl-16-8": {
+      "away": "Gaziantep FK",
+      "awayGoals": 1,
+      "date": "2026-12-20T13:00Z",
+      "home": "Samsunspor",
+      "homeGoals": 1,
+      "id": "401888214",
+      "league": "sl",
+      "source": "ESPN",
+      "status": "finished",
+      "week": 16
+    },
+    "sl-16-9": {
+      "away": "Kocaelispor",
+      "awayGoals": 1,
+      "date": "2026-12-21T17:00Z",
+      "home": "Trabzonspor",
+      "homeGoals": 0,
+      "id": "401888220",
+      "league": "sl",
+      "source": "ESPN",
+      "status": "finished",
+      "week": 16
+    },
     "sl-2-3": {
       "away": "Gençlerbirliği",
       "awayGoals": 1,
